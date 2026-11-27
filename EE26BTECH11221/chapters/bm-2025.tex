@@ -1,0 +1,830 @@
+
+%Question 1
+\begin{enumerate}[label=\thesubsection.\arabic*, ref=\thesubsection.\theenumi]
+\item The 12 musical notes are given as
+$C,C^\#,D,D^\#,E,F,F^\#,G,G^\#,A,A^\#,B$.
+Frequency of each note is $\sqrt[12]{2}$ times the frequency of the previous note.
+If the frequency of the note $C$ is 130.8 Hz, then the ratio of frequencies of notes
+$F^\#$ and $C$ is \hfill (BM 2025)
+%
+\begin{multicols}{4}
+\begin{enumerate}
+    \setlength{\itemsep}{0pt}
+    \item $\sqrt[6]{2}$
+    \item $\sqrt{2}$
+    \item $\sqrt[4]{2}$
+    \item $2$
+\end{enumerate}
+\end{multicols}
+\solution
+Let the respective frequencies be $f_i, 0 \le i \le 12$. They can be reprepresented as a G.P with common ratio $r = \sqrt[12]{2}$.  The desired ratio is
+%
+\begin{align}
+\frac{f_{6}}{f_0}
+= r^6
+=\sqrt{2}
+\end{align}
+The following code verifies the result.
+\begin{lstlisting}
+codes/bm1.py
+\end{lstlisting}
+% =========================================================
+% QUESTION 2
+% =========================================================
+\item The following figures show three curves generated using an
+iterative algorithm. The total length of the curve generated after
+``Iteration $n$'' is
+\hfill (BM 2025)
+
+% =========================================================
+% ITERATION 0
+% =========================================================
+\begin{tikzpicture}[scale=1.4]
+
+    \draw[thick] (0,0) -- (5,0);
+
+    \node[below] at (0,0) {Iteration 0:};
+    \node at (2.5,0.35) {$1$};
+    \node[below] at (1.5,-0.65) {Length of segment: 1};
+\end{tikzpicture}
+\vspace{1.2cm}
+% =========================================================
+% ITERATION 1
+% =========================================================
+\begin{tikzpicture}[scale=1.4]
+
+    \draw[thick]
+    (0,0)
+    -- (1,0)
+    -- (1,1.2)
+    -- (2,1.2)
+    -- (2,0)
+    -- (3,0);
+
+    \node[left] at (0,0) {Iteration 1:};
+
+    \node at (0.5,-0.35) {$\frac{1}{3}$};
+
+    \node[below] at (1.5,-0.65) {Length of each segment: 1/3};
+
+\end{tikzpicture}
+
+% =========================================================
+% ITERATION 2
+% =========================================================
+\begin{tikzpicture}[scale=1.4]
+    \draw[thick]
+    (0,0)
+    -- (0.4,0)
+    -- (0.4,0.45)
+    -- (0.8,0.45)
+    -- (0.8,0)
+    -- (1.2,0)
+    -- (1.2,0.45)
+    -- (1.6,0.45)
+    -- (1.6,0.9)
+    -- (2.0,0.9)
+    -- (2.0,1.35)
+    -- (2.4,1.35)
+    -- (2.4,0.9)
+    -- (2.8,0.9)
+    -- (2.8,1.35)
+    -- (3.2,1.35)
+    -- (3.2,0.9)
+    -- (3.6,0.9)
+    -- (3.6,0.45)
+    -- (4.0,0.45)
+    -- (4.0,0)
+    -- (4.4,0)
+    -- (4.4,0.45)
+    -- (4.8,0.45)
+    -- (4.8,0)
+    -- (5.2,0);
+
+    \node[left] at (0,0) {Iteration 2:};
+
+    \node at (0.6,-0.35) {$\frac{1}{9}$};
+
+    \node[below] at (1.5,-0.65) {Length of each segment: $\frac{1}{9}$};
+
+\end{tikzpicture}
+% =========================================================
+% OPTIONS
+% =========================================================
+\begin{multicols}{4}
+\begin{enumerate}
+\setlength{\itemsep}{0pt}
+\item $\left(\frac{5}{3}\right)^{\frac{n}{2}}$
+\item $\left(\frac{5}{3}\right)^n$
+\item $\left(\frac{5}{3}\right)^{2n}$
+\item $\left(\frac{5}{3}\right)^{n(2n-1)}$
+\end{enumerate}
+\end{multicols}
+% =========================================================
+% SOLUTION
+% =========================================================
+\solution
+The length is 
+$L_n=\left(\frac{5}{3}\right)^n$
+% =========================================================
+% QUESTION 3
+% =========================================================
+\item A stick of length one meter is broken at two locations at
+distances of $b_1$ and $b_2$ from the origin $(0)$, as shown in the
+figure. Note that $0<b_1<b_2<1$. Which one of the following is
+\text{NOT} a necessary condition for forming a triangle using the
+three pieces?
+\hfill (BM 2025)
+% =========================================================
+% FIGURE
+% =========================================================
+
+\begin{center}
+
+\begin{tikzpicture}[scale=1.5]
+
+    % Main stick
+    \draw[thick] (0,0) -- (6,0);
+
+    % Tick marks
+    \draw[thick] (0,-0.12) -- (0,0.12);
+    \draw[thick] (3, -0.12) -- (3,0.12);
+    \draw[thick] (5.2,-0.12) -- (5.2,0.12);
+    \draw[thick] (6,-0.12) -- (6,0.12);
+
+    % Labels
+    \node[below=0.15cm] at (0,0) {$0$};
+    \node[below=0.15cm] at (3,0) {$b_1$};
+    \node[below=0.15cm] at (5.2,0) {$b_2$};
+    \node[below=0.15cm] at (6,0) {$1$};
+
+\end{tikzpicture}
+
+\end{center}
+% =========================================================
+% OPTIONS
+% =========================================================
+\begin{multicols}{4}
+\begin{enumerate}
+\setlength{\itemsep}{0pt}
+    \item $b_1 < 0.5$
+    \item $b_2 > 0.5$
+    \item $b_2 < b_1 + 0.5$
+    \item $b_1+b_2 < 1$
+\end{enumerate}
+\end{multicols}
+% =========================================================
+% SOLUTION
+% =========================================================
+\solution
+The following code gives whether the triangle is feasible or not by considering $b_1, b_2$.
+\begin{lstlisting}
+Codes/bm3.py
+\end{lstlisting}
+% =========================================================
+% QUESTION 5
+% =========================================================
+\item For any continuous and differentiable function $f(x)$ with
+first derivative $f'(x) \neq 0$ for all values of $x$, which one of the
+following is ALWAYS TRUE for $a \neq b$?
+Here, $a$ and $b$ are finite and real.
+\hfill  (BM 2025)
+\begin{multicols}{4}
+\begin{enumerate}
+\setlength{\itemsep}{0pt}
+\item $f(a) > f(b)$
+\item $f(a) = f(b)$
+\item $f(a) \neq f(b)$
+\item $f(a) < f(b)$
+\end{enumerate}
+\end{multicols}
+% =========================================================
+% SOLUTION
+% =========================================================
+\solution
+	From \eqref{eq:EE26BTECH11221-rolle},
+\begin{align}
+f(a) \ne f(b).
+\end{align}
+% =========================================================
+% QUESTION 6
+% =========================================================
+\item The closed loop system shown below
+  in \figref{fig:EE26BTECH11221-unity-feedback-second}
+\underline{\hspace{1cm}}.
+\hfill  (BM 2025)
+	\begin{figure}[H]
+  \centering
+  \resizebox{0.75\columnwidth}{!}{%
+	  \input{EE26BTECH11221/figs/unity_feedback-second.tex}
+  }
+  \caption{Unity feedback system}
+  \label{fig:EE26BTECH11221-unity-feedback-second}
+\end{figure}
+%
+\begin{multicols}{2}
+\begin{enumerate}
+\setlength{\itemsep}{0pt}
+\item is overdamped
+\item is underdamped
+\item is critically damped
+\item has sustained oscillations
+\end{enumerate}
+\end{multicols}
+% =========================================================
+% SOLUTION TO QUESTION 6
+% =========================================================
+\solution
+From \eqref{eq:EE26BTECH11221-neg}
+
+Substitute $G(s)$:
+\begin{align}
+\frac{C(s)}{R(s)} &= \frac{\frac{25}{s(s+5)}}{1 + \frac{25}{s(s+5)}} \\
+&= \frac{25}{s^2 + 5s + 25}
+\end{align}
+\iffalse
+The characteristic equation in the Laplace domain is:
+\begin{align}
+s^2 + 5s + 25 = 0
+\end{align}
+
+Comparing this with the standard second-order system equation $s^2 + 2\zeta\omega_n s + \omega_n^2 = 0$:
+\begin{align}
+\omega_n^2 = 25 \implies \omega_n = 5
+\end{align}
+\begin{align}
+2\zeta\omega_n = 5 \implies 2\zeta(5)= 5 \implies \zeta = 0.5
+\end{align}
+
+Since $0 < \zeta < 1$, From \eqref{compare} the system is underdamped.
+\fi
+To find the impulse response in the time domain, 
+\begin{align}
+	C(s) &= \frac{25}{s^2 + 5s + 25}
+\\
+C(s) &= \frac{10}{\sqrt{3}} \cdot \frac{\frac{5\sqrt{3}}{2}}{\left(s + \frac{5}{2}\right)^2 + \left(\frac{5\sqrt{3}}{2}\right)^2}
+\end{align}
+	From \eqref{eq:EE26BTECH11202-Laplace_3}
+	and
+\eqref{eq:EE26BTECH11202-Laplace_5},
+\begin{align}
+c(t) = \frac{10}{\sqrt{3}} e^{-\frac{5}{2}t} \sin\left(\frac{5\sqrt{3}}{2}t\right) u(t) 
+\end{align}
+The following code generates
+    \eqref{fig:EE26BTECH11221-unity-feedback-second-underdamped}.  It is obvious that the system is underdamped.
+\begin{lstlisting}
+Codes/bm6.py
+\end{lstlisting}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\textwidth]{EE26BTECH11221/figs/bm6.png}
+    \caption{Underdamped system.}
+    \label{fig:EE26BTECH11221-unity-feedback-second-underdamped}
+\end{figure}
+% =========================================================
+% QUESTION 7
+% =========================================================
+\item The eigenvalues of the matrix
+\begin{align}
+\begin{pmatrix}
+\cos\theta & -\sin\theta\\
+\sin\theta & \cos\theta
+\end{pmatrix}
+\end{align}
+are \rule{2cm}{0.04mm}.
+\hfill  (BM 2025)
+\begin{multicols}{2}
+\begin{enumerate}
+\setlength{\itemsep}{0pt}
+\item $\cos\theta$ and $\sin\theta$
+\item $e^{i\theta}$ and $e^{-i\theta}$, where $i=\sqrt{-1}$
+\item $\cos\theta$ and $-\sin\theta$
+\item $\cos 2\theta$ and $\sin 2\theta$
+\end{enumerate}
+\end{multicols}
+% =========================================================
+% SOLUTION TO QUESTION 7
+% =========================================================
+\solution
+From 
+ \eqref{eq:EE26BTECH11213-char_poly_det}, the characteristic equation is
+\begin{align}
+\mydet{
+\lambda-\cos\theta & \sin\theta\\
+-\sin\theta & \lambda -\cos\theta
+} = 0
+\\
+\implies
+(\cos\theta-\lambda)^2+\sin^2\theta=0.
+\\
+\text{or, }
+\lambda
+=
+e^{\pm \j\theta}
+\end{align}
+The following code verifies the solution.
+\begin{lstlisting}
+Codes/bm7.py
+\end{lstlisting}
+% ============================================================
+% QUESTION 8
+% ============================================================
+
+\item If
+$
+f(x)=x-\frac{1}{x},
+$
+the value of
+$
+\lim_{\Delta x\to 0}
+\frac{f(1+\Delta x)-f(1)}{\Delta x}
+$
+is \rule{2cm}{0.04mm}.
+\hfill  (BM 2025)
+\begin{multicols}{4}
+\begin{enumerate}
+\setlength{\itemsep}{0pt}
+    \item $0$
+    \item $\dfrac{1}{2}$
+    \item $1$
+    \item $2$
+\end{enumerate}
+\end{multicols}
+%==============================================
+%==============================================
+\solution
+\begin{align}
+f'(x)=1+\frac{1}{x^2}
+\\
+\implies 
+f'(1)
+=
+2.
+\end{align}
+using \eqref{eq:derivative}.
+The following code 
+    generates \figref{fig:EE26BTECH11221-derivative}
+    to verify the result.
+\begin{lstlisting}
+Codes/bm8.py
+\end{lstlisting}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{EE26BTECH11221/figs/bm8a.png}
+    \caption{Derivative vs x; function vs x with tangent}
+    \label{fig:EE26BTECH11221-derivative}
+\end{figure}
+% =========================================================
+% QUESTION 9
+% =========================================================
+\item The elements of the dataset $\{-5, 1, a, 5, b\}$ are in ascending order. If both mean and median of the dataset are equal to $3$, what is the value of $b$?
+\hfill  (BM 2025)
+% =========================================================
+% OPTIONS
+% =========================================================
+\begin{multicols}{4}
+\begin{enumerate}
+\setlength{\itemsep}{0pt}
+    \item $7$
+    \item $11$
+    \item $9$
+    \item $12$
+\end{enumerate}
+\end{multicols}
+% =========================================================
+% SOLUTION
+% =========================================================
+\solution
+By definition, the median
+\begin{align}
+a = 3
+\end{align}
+and 
+the mean is
+\begin{align}
+	\frac{-5 + 1 + a + 5 + b}{5} &= 3
+	\\
+\implies b = 11
+\end{align}
+upon substituting $a = 3$. 
+The following code verifies the solution.
+\begin{lstlisting}
+Codes/bm9.py
+\end{lstlisting}
+% =========================================================
+% QUESTION 11
+% =========================================================
+\item A voltage source $V_s = 5\sin\left(100t + \frac{\pi}{2}\right)\text{ volts}$ is driving a current $I = 10\sin\left(100t + \frac{\pi}{6}\right)\text{ mA}$ through a circuit. The average power dissipated in the circuit is \rule{2cm}{0.04mm} $\text{mW}$.
+\hfill  (BM 2025)
+% =========================================================
+% OPTIONS
+% =========================================================
+\begin{multicols}{4}
+\begin{enumerate}
+\setlength{\itemsep}{0pt}
+    \item $0.0$
+    \item $12.5$
+    \item $25.0$
+    \item $50.0$
+\end{enumerate}
+\end{multicols}
+% =========================================================
+% SOLUTION
+% =========================================================
+\solution
+
+
+From the problem parameters:
+\begin{align}
+v(t) &= V_s(t) = 5 \sin\left(100t + \frac{\pi}{2}\right) \text{ V} \\
+i(t) &= I(t) = 10 \sin\left(100t + \frac{\pi}{6}\right) \text{ mA}
+\end{align}
+
+The angular frequency is $\omega = 100 \text{ rad/s}$, giving the time period:
+\begin{align}
+T &= \frac{2\pi}{\omega} = \frac{2\pi}{100} = \frac{\pi}{50} \text{ s}
+\end{align}
+
+
+\text{ Instantaneous Power Expression } p(t) = v(t)i(t)
+
+Multiplying the instantaneous voltage and current:
+\begin{align}
+p(t) &= v(t) \cdot i(t) \\
+&= \left[ 5 \sin\left(100t + \frac{\pi}{2}\right) \text{ V} \right] \cdot \left[ 10 \sin\left(100t + \frac{\pi}{6}\right) \text{ mA} \right] \\
+&= 50 \sin\left(100t + \frac{\pi}{2}\right) \sin\left(100t + \frac{\pi}{6}\right) \text{ mW}
+\end{align}
+
+Using the trigonometric identity $\sin A \sin B = \frac{1}{2} \left[ \cos(A - B) - \cos(A + B) \right]$:
+\begin{align}
+A - B &= \left(100t + \frac{\pi}{2}\right) - \left(100t + \frac{\pi}{6}\right) = \frac{\pi}{3} \\
+A + B &= \left(100t + \frac{\pi}{2}\right) + \left(100t + \frac{\pi}{6}\right) = 200t + \frac{2\pi}{3}
+\end{align}
+
+Substituting these into $p(t)$:
+\begin{align}
+p(t) &= 50 \cdot \frac{1}{2} \left[ \cos\left(\frac{\pi}{3}\right) - \cos\left(200t + \frac{2\pi}{3}\right) \right] \text{ mW} \\
+&= 25 \left[ \frac{1}{2} - \cos\left(200t + \frac{2\pi}{3}\right) \right] \text{ mW} \\
+&= 12.5 - 25 \cos\left(200t + \frac{2\pi}{3}\right) \text{ mW}
+\end{align}
+
+
+\text{ Average Power as Normalized Area Over One Period}
+
+The average power $P_{\text{avg}}$ is defined as the normalized area under the instantaneous power curve $p(t)$ over a period $T$:
+\begin{align}
+P_{\text{avg}} &= \frac{1}{T} \int_0^T p(t) \, dt \\
+&= \frac{1}{T} \int_0^T \left[ 12.5 - 25 \cos\left(200t + \frac{2\pi}{3}\right) \right] dt \\
+&= \frac{12.5}{T} \int_0^T dt - \frac{25}{T} \int_0^T \cos\left(200t + \frac{2\pi}{3}\right) dt
+\end{align}
+
+Since the integral of a sinusoidal function over its full period $T = \frac{2\pi}{100}$ is zero:
+\begin{align}
+\int_0^T \cos\left(200t + \frac{2\pi}{3}\right) dt &= 0
+\end{align}
+
+Evaluating the constant term integral:
+\begin{align}
+P_{\text{avg}} &= \frac{12.5}{T} \cdot T - 0 \\
+&= 12.5 \text{ mW}
+\end{align}
+
+
+
+
+Calculate the phase difference $\theta$:
+\begin{align}
+\theta &= \phi_v - \phi_i \\
+&= \frac{\pi}{2} - \frac{\pi}{6} \\
+&= \frac{\pi}{3} \text{ rad}
+\end{align}
+From \eqref{power}
+
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\textwidth]{EE26BTECH11221/figs/bm11.png}
+    \caption{Power vs time}
+    \label{power vs time}
+\end{figure}
+
+\text{The following code results the graph}
+
+
+\begin{lstlisting}
+Codes/bm11.py
+\end{lstlisting}
+
+% =========================================================
+% QUESTION 12
+% ========================================================
+\item $N$ independent trials of a binomial random variable yield an expectation value of $16$ and variance of $12$. What is the value of $N$?
+\hfill  (BM 2025)
+% =========================================================
+% OPTIONS
+% =========================================================
+\begin{multicols}{4}
+\begin{enumerate}
+\setlength{\itemsep}{0pt}
+    \item $80$
+    \item $60$
+    \item $45$
+    \item $64$
+\end{enumerate}
+\end{multicols}
+% =========================================================
+% SOLUTION
+% =========================================================
+\solution
+From \eqref{eq:EE26BTECH11221-binom-mean}
+and
+\eqref{eq:EE26BTECH11221-binom-variance},
+\begin{align}
+Np = 16,
+Np(1 - p) = 12
+\\
+\implies 
+p = \frac{1}{4},
+N = 64
+\end{align}
+\iffalse
+Substituting $\mu = 16, \sigma^2 = 12$ in 
+\eqref{eq:EE26BTECH11221-gaussian},
+\begin{align}
+f_Y(x) = \frac{1}{\sqrt{24\pi}} \exp\left( -\frac{(x - 16)^2}{24} \right)
+\end{align}
+\fi
+The following code generates 
+\figref{fig:EE26BTECH11221-clt}
+by substituting the above mean and variance 
+in
+\eqref{eq:EE26BTECH11221-gaussian},
+and 
+\eqref{eq:EE26BTECH11213-pmf-bern}.
+It can be seen that the Gaussian pdf acts as an envelope for the Binomaial pmf.  This is an example of the Central Limit Theorem.
+\begin{lstlisting}
+Codes/bm12.py
+\end{lstlisting}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\textwidth]{EE26BTECH11221/figs/11.png}
+    \caption{Binomial and Gaussian converge for larege $N$.}
+\label{fig:EE26BTECH11221-clt}
+\end{figure}
+% =========================================================
+% QUESTION 13
+% =========================================================
+\item Given a function $y(x)$ satisfying the differential equation
+\begin{align}
+\label{eq:EE26BTECH11213-laplace}
+y'' - 0.25y = 0,
+\end{align}
+with initial conditions $y(0) = 1$; $y'(0) = 1$, what is the value of $y(\log_e 100)$?
+Here, $y'$ and $y''$ are the first and second derivatives of $y$, respectively.
+\hfill  (BM 2025)
+% =========================================================
+% OPTIONS
+% =========================================================
+\begin{multicols}{4}
+\begin{enumerate}
+\setlength{\itemsep}{0pt}
+    \item $14.05$
+    \item $14.25$
+    \item $14.95$
+    \item $14.65$
+\end{enumerate}
+\end{multicols}
+% =========================================================
+% SOLUTION
+% =========================================================
+\solution
+Taking the Laplace Transform of
+\eqref{eq:EE26BTECH11213-laplace},
+from \eqref{eq:EE26BTECH11202-Laplace_2},
+\begin{align}
+	\sbrak{ s^2 Y(s) - s y(0) - y'(0)}  - 0.25 Y(s) = 0
+	\\
+\implies s^2 Y(s) - s - 1 - 0.25 Y(s) = 0
+\end{align}
+upon substituting initial conditions,
+yielding
+\begin{align}
+Y(s) &= \frac{s + 1}{s^2 - 0.25}\\
+     &= \frac{1.5}{s - 0.5} - \frac{0.5}{s + 0.5}
+     \\
+     \text{or, }
+y(x) &= 1.5 e^{0.5x} - 0.5 e^{-0.5x}.
+\\
+\therefore
+y\brak{\ln 100} &= 14.95
+\end{align}
+The following code generates 
+    \figref{fig:EE26BTECH11221-euler} where a comparison of 
+    the theoretical solution with the Euler's numerical approach is provided.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{EE26BTECH11221/figs/13.png}
+    \caption{Stem plot of Euler Reccurrence relation}
+    \label{fig:EE26BTECH11221-euler}
+\end{figure}
+%
+\begin{lstlisting}
+Codes/bm13.py
+\end{lstlisting}
+% =========================================================
+% QUESTION 15
+% =========================================================
+\item Which of the following is/are CORRECT about the value of $y = \log_e(-e^x)$, where $x$ is a real number.
+\hfill  (BM 2025)
+% =========================================================
+% OPTIONS
+% =========================================================
+%\begin{multicols}{2}
+\begin{enumerate}
+\setlength{\itemsep}{0pt}
+    \item $y$ is real valued
+    \item $y$ is complex valued
+    \item $y = x \pm i n \pi$, where $n$ is an odd integer and $i = \sqrt{-1}$
+    \item $y = x \pm i n \pi$, where $n$ is an even integer and $i = \sqrt{-1}$
+\end{enumerate}
+%\end{multicols}
+% =========================================================
+% SOLUTION
+% =========================================================
+\solution Taking the prinipal argument,
+\begin{align}
+e^{\j \pi} &= -1
+\implies
+e^{\j(2k+1)\pi} = -1,
+\\
+\text{or, }e^{\pm \j n \pi} &= -1, \text { n odd}
+\\
+\therefore
+y &= \ln \brak{e^{x \pm \j n \pi}} = 
+x \pm j n \pi,
+\end{align}
+% =========================================================
+
+% =========================================================
+% QUESTION 21
+% =========================================================
+
+\item For the RLC circuit shown below
+  in \figref{fig:EE26BTECH11221rlc},
+	the root mean square current ($I_{\text{rms}}$) at the resonance frequency is \rule{2cm}{0.04mm} amperes. 
+\hfill  (BM 2025)
+\begin{figure}[H]
+  \centering
+  \resizebox{0.75\columnwidth}{!}{%
+	  \input{EE26BTECH11221/figs/rlc.tex}
+  }
+  \caption{}
+  \label{fig:EE26BTECH11221rlc}
+\end{figure}
+% =========================================================
+% SOLUTION
+% =========================================================
+\solution
+Using the approach for
+\figref{fig:EE26BTECH11221-ckt},
+\begin{align}
+Z(\omega)&=R+j\left(\omega L-\frac{1}{\omega C}\right)\\
+\label{fig:EE26BTECH11221-res}
+\end{align}
+Resonance occurs when 
+\begin{align}
+\omega_0 L=\frac{1}{\omega_0 C}\,
+\implies \omega_0 =\frac{1}{\sqrt{LC}}\,
+\text{or, }f_0 =\frac{\omega_0}{2\pi}.
+\end{align}
+Therefore,
+\begin{align}
+I_{\text{rms}}(\omega_0)=\frac{V_{\text{rms}}}{R}
+= 4\text{ A}
+\end{align}
+The following code 
+\begin{lstlisting}
+Codes/bm21.py
+\end{lstlisting}
+      shows the impedance behaviour in \figref{fig:EE26BTECH11221resonance} at resonance using 
+\eqref{fig:EE26BTECH11221-res}.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\columnwidth]{EE26BTECH11221/figs/bm21.png}
+    \caption{Impedence mag vs angular frequency, Impedence phase angle vs angular frequency}
+    \label{fig:EE26BTECH11221resonance}
+\end{figure}
+% =========================================================
+% QUESTION 22
+% =========================================================
+\item Newton Raphson method is used to solve the equation $x^3 - 2x - 5 = 0$ with an initial guess $x_0 = 3$. What is $x_1$, the value after ONE iteration? \rule{2cm}{0.04mm} (rounded off to two decimal places)
+\hfill  (BM 2025)
+
+% =========================================================
+% SOLUTION
+% =========================================================
+
+\solution
+In \eqref{eq:EE26BTECH11213-newton_raphson}, substituting
+\begin{align}
+f(x) = x^3 - 2x - 5 = 0,
+f'(x) = 3x^2 - 2,
+\\
+x_{n+1} &= x_n - \frac{x_n^3 - 2x_n - 5}{3x_n^2 - 2}\\
+&= \frac{2x_n^3 + 5}{3x_n^2 - 2}
+\end{align}
+Choosing
+$x_0 = 3.0000 $
+in the above,
+\begin{align}
+x_1 = 2.3600 \,
+x_2 =  \approx 2.1272 \,
+x_3 =  \approx 2.0951 \,
+x_4 \approx 2.0946 \quad (\text{Converged Real Root } \alpha)
+\end{align}
+The following code 
+yields
+    \figref{fig:EE26BTECH11221raphson}.
+\begin{lstlisting}
+Codes/bm22a.py
+\end{lstlisting}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{EE26BTECH11221/figs/bm22.png}
+    \caption{Newton Raphson approach.}
+    \label{fig:EE26BTECH11221raphson}
+\end{figure}
+% =========================================================
+% QUESTION 23
+% =========================================================
+
+\item Strength ($\sigma$) of an implanted suture is given by the equation
+\begin{align}
+\sigma(t) = \sigma_0 - 2\log_e(t) \quad \text{for } t \ge 1,
+\end{align}
+where $\sigma_0$ represents the original strength and time $t$ is measured in weeks. If the strength of the suture is $2\text{ MPa}$ at $4$ weeks, what will be its strength (in $\text{MPa}$) at $8$ weeks? 
+\hfill  (BM 2025)
+
+% =========================================================
+% SOLUTION
+% =========================================================
+\solution
+\iffalse
+From the given information,
+Let $\sigma(t)$ denote the strength of the suture at time $t$ weeks:
+\begin{align}
+\sigma(t) = \sigma_0 - 2\ln(t)
+\end{align}
+
+We are given that at $t = 4$ weeks, the strength :
+
+Now, we need to find the strength at $t = 8$ weeks,
+\fi
+From \eqref{decay},
+\begin{align}
+\sigma(8) -\sigma(4) &= -2\ln\left(\frac{8}{4}\right)\\
+\implies 
+\sigma(8) &=
+ 2
+ -2\ln(2) \quad \because \sigma(4) = 2
+\end{align}
+%
+The following code plots
+    \figref{fig:EE26BTECH11221strength}.
+\begin{lstlisting}
+Codes/bm23.py
+\end{lstlisting}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\textwidth]{EE26BTECH11221/figs/bm23.png}
+    \caption{Strength vs Time}
+    \label{fig:EE26BTECH11221strength}
+\end{figure}
+%Question 27
+
+\item The determinant of a $3 \times 3$ matrix $\vec{M}$ is $8$. If every element of $\vec{M}$ is multiplied by $-2$, the determinant of the modified matrix will be:
+\hfill (BM 2025)
+\begin{multicols}{2}
+\begin{enumerate}
+\setlength{\itemsep}{0pt}
+    \item $-64$
+    \item $-16$
+    \item $8$
+    \item $64$
+\end{enumerate}
+\end{multicols}
+\solution
+    \begin{align}
+	    \det(-2 \vec{M}) &= (-2)^3 \cdot \det(\vec{M})
+    \\
+			     &= -8 \cdot 8 = -64
+    \end{align}
+The following code verifies the result 
+\begin{lstlisting}
+Codes/bm26.py
+\end{lstlisting}
+\end{enumerate}
+
+
+%\end{document}

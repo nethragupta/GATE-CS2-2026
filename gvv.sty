@@ -30,6 +30,7 @@ columns=fullflexible
 \theoremstyle{remark}
 \newtheorem{rem}{Remark}
 \providecommand{\abs}[1]{\left\vert#1\right\vert}
+\providecommand{\rabs}[1]{\ensuremath{\left.#1\right\vert}}
 \providecommand{\res}[1]{\Res\displaylimits_{#1}} 
 \providecommand{\norm}[1]{\left\lVert#1\right\rVert}
 \providecommand{\mtx}[1]{\mathbf{#1}}
@@ -37,6 +38,7 @@ columns=fullflexible
 \providecommand{\dec}[2]{\ensuremath{\overset{#1}{\underset{#2}{\gtrless}}}}
 %\numberwithin{equation}{subsection}
 \providecommand{\prt}[2]{\ensuremath{p_{#1}^{\left(#2\right)} }}        % own macro for this question
+\providecommand{\bnm}[2]{\mathcal{B}\ensuremath{\left(#1,#2\right)}}
 \newcommand{\sgn}{\mathop{\mathrm{sgn}}}
 \providecommand{\cond}[2]{#1\middle|#2}
 
@@ -139,3 +141,14 @@ columns=fullflexible
 %  {\normalfont\large\bfseries}}
 %\makeatother
 
+\newcommand{\CodeRef}[1]{%
+    \vspace{0.25em}
+    \begin{center}
+        \fbox{%
+            \begin{minipage}{0.90\columnwidth}
+                \centering
+                \texttt{#1}
+            \end{minipage}%
+        }
+    \end{center}
+}

@@ -1,0 +1,759 @@
+\begin{enumerate}[label=\thesubsection.\arabic*,ref=\thesubsection.\theenumi]
+% =========================================================
+
+	\iffalse
+\item Geometric Progression of Frequencies
+
+If each successive term is $r$ times the previous term, then after
+$k$ steps from a reference term $f_0$,
+
+\begin{align}
+\frac{f_k}{f_0}=r^{k}. \label{GP}
+\end{align}
+
+% =========================================================
+\item Self-Similar (Fractal) Curve Length
+
+If, at every iteration, each segment is replaced by $m$ segments each
+of length $\dfrac{1}{p}$ of the original segment, the length scales as
+
+\begin{align}
+L_1&=L_0\left(\frac{m}{p}\right),\\
+L_n&=L_0\left(\frac{m}{p}\right)^{n}. \label{iteration}
+\end{align}
+\fi
+% =========================================================
+\item (Rolle's Theorem)
+	\label{prop:rolle}
+If $f$ is continuous on $[a,b]$, differentiable on $(a,b)$, and
+$f(a)=f(b)$, then
+\begin{align}
+\exists\, c\in(a,b)\ \text{such that}\ f'(c)=0.
+	\label{eq:EE26BTECH11221-rolle}
+\end{align}
+%Contrapositive form: if $f'(x)\neq 0$ for all $x$, then
+%$f(a)\neq f(b)$ for $a\neq b$.
+% =========================================================
+\item (Closed-Loop Transfer Function)
+For unity negative feedback with forward transfer function $G(s)$,
+  in \figref{fig:EE26BTECH11221-unity-feedback},
+the transfer function is given by 
+\begin{align}
+\frac{Y(s)}{X(s)}=\frac{G(s)}{1+G(s)}. 
+\label{eq:EE26BTECH11221-neg}
+\end{align}
+	\begin{figure}[H]
+  \centering
+  \resizebox{0.75\columnwidth}{!}{%
+	  \input{EE26BTECH11221/figs/unity_feedback.tex}
+  }
+  \caption{Unity feedback}
+  \label{fig:EE26BTECH11221-unity-feedback}
+\end{figure}
+
+% =========================================================
+% QUESTION 10
+% =========================================================
+\item (Nyquist Sampling Theorem \label{sampling}) A time domain signal is given by
+\begin{align}
+x(t) = 20\sin(100\pi t) + 36\sin(150\pi t) - 2\sin(300\pi t),
+\end{align}
+where time $t$ is in seconds. Among the following options, what is the frequency (in $\text{Hz}$) at which $x(t)$ should be sampled for accurate signal reconstruction?
+\hfill  (BM 2025)
+% =========================================================
+% OPTIONS
+% =========================================================
+\begin{multicols}{4}
+\begin{enumerate}
+\setlength{\itemsep}{0pt}
+    \item $500$
+    \item $150$
+    \item $200$
+    \item $250$
+\end{enumerate}
+\end{multicols}
+% =========================================================
+% SOLUTION
+% =========================================================
+\solution
+The frequencies of the three sinusoidal components are
+\begin{align}
+f_1 &= \frac{100\pi}{2\pi} = 50\text{ Hz}
+f_2 &= \frac{150\pi}{2\pi} = 75\text{ Hz}
+f_3 &= \frac{300\pi}{2\pi} = 150\text{ Hz}
+\end{align}
+According to the Nyquist theorem, the sampling rate  is
+\begin{align}
+f_s \ge 2 \times f_3  = 300\text{ Hz}.
+    \label{eq:EE26BTECH11221-sampling}
+\end{align}
+Among the given options, the only frequency greater than or equal to $300\text{ Hz}$ that guarantees accurate signal reconstruction is $500\text{ Hz}$.
+The following code generates
+    \figref{fig:EE26BTECH11221-sampling}.
+\begin{lstlisting}
+Codes/bm10.py
+\end{lstlisting}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{EE26BTECH11221/figs/bm10.png}
+    \caption{Plot of x(t) vs time}
+    \label{fig:EE26BTECH11221-sampling}
+\end{figure}
+% =========================================================
+\item Average Power in an AC Circuit
+\begin{align}
+P_{\text{avg}}=V_{\text{rms}}I_{\text{rms}}\cos\theta, \label{power}
+\end{align}
+
+where
+
+\begin{align}
+V_{\text{rms}}&=\frac{V_m}{\sqrt2}\\
+I_{\text{rms}}&=\frac{I_m}{\sqrt2}\\
+\theta&=\phi_v-\phi_i.
+\end{align}
+
+% =========================================================
+\item 
+	\begin{align}
+		E\brak{X^n} = \frac{d}{dt^n}\sbrak{M_X\brak{e^{-t}}}_{t=0} 
+\label{eq:EE26BTECH11221-moment-n-mgf_xz}
+\end{align}
+\solution
+From 
+\eqref{eq:EE26BTECH11213-mgf-def},
+%\eqref{eq:EE26BTECH11221-dice_xz},
+	\begin{align}
+		\frac{d}{dt^n}\cbrak{M_X\brak{e^{-t}}} &= 
+		\sum_{k=-\infty}^{\infty}k^np_X\brak{k} e^{kt} 
+\end{align}
+yielding
+\eqref{eq:EE26BTECH11221-moment-n-mgf_xz}.
+	\item For the Binomail distribution $X \sim \bnm{n}{p}$,
+		\begin{align}
+			\label{moment-mean-var}
+			\mu = np, \sigma^2 = npq
+		\end{align}
+		\solution 
+From 
+\eqref{eq:EE26BTECH11221-moment-n-mgf_xz},
+%and 
+%\eqref{eq:mgf-binom},
+\begin{align}
+	E\brak{X}&=\frac{d}{dt}\cbrak{\brak{q+pe^{t}}^n}_{t=0} 
+	\\
+		 &= \lim_{t=0}np\brak{q+pe^{t}}^{n-1}=np
+\label{eq:EE26BTECH11221-binom-mean}
+\end{align}
+and
+\begin{align}
+	M_X^{\prime}\brak{t} &= n\brak{q + p e^t}^{n-1}pe^t
+	\\
+M_X^{\prime \prime}\brak{t}
+&= n\brak{n-1}\brak{1 - p + p e^t}^{n-2}\brak{p e^t}^2 \\
+&\quad + n\brak{1 - p + p e^t}^{n-1}\brak{p e^t}
+\end{align}
+Therefore
+\begin{align}
+	E\brak{X^2}
+&= n\brak{n-1}p^2 + np
+\\
+	\implies \text{var}\brak{X} &= 
+	E\brak{X^2}
+-E\brak{X}^2=
+npq
+\label{eq:EE26BTECH11221-binom-variance}
+\end{align}
+
+%
+\item Mean and Variance of a Binomial Distribution
+For $X\sim B(N,p)$,
+\begin{align}
+E(X)&=Np\\
+\operatorname{Var}(X)&=Np(1-p). \label{variance}
+\end{align}
+
+% =========================================================
+% QUESTION 14
+% =========================================================
+\item In the circuit shown  in \label{sinusoidal}
+  \figref{fig:EE26BTECH11221-ckt}
+	below, $V_{\text{in}} = 10\cos(1000t)\text{ volts}$. The magnitude of the input impedance of the circuit is 
+\underline{\hspace{2cm}} $\text{k}\Omega$. 
+\hfill  (BM 2025)
+	\begin{figure}[H]
+  \centering
+  \resizebox{0.75\columnwidth}{!}{%
+	  \input{EE26BTECH11221/figs/ckt.tex}
+  }
+  \caption{Steady state analysis.}
+  \label{fig:EE26BTECH11221-ckt}
+\end{figure}
+% =========================================================
+% OPTIONS
+% =========================================================
+\begin{multicols}{4}
+\begin{enumerate}
+\setlength{\itemsep}{0pt}
+    \item $5.0$
+    \item $3.5$
+    \item $6.0$
+    \item $4.5$
+\end{enumerate}
+\end{multicols}
+% =========================================================
+% SOLUTION
+% =========================================================
+\solution
+The input impedance can be expressed as
+\begin{align}
+	R_1 + R_2 \parallel \frac{1}{\j \omega C}
+	&=
+	R_1+\frac{R_2 \brak{\frac{1}{\j\omega C}}}{R_2 + \frac{1}{\j\omega C}}\\
+	\\
+	&=
+	R_1+\frac{R_2}{\j\omega CR_2 + 1}
+    \label{eq:EE26BTECH11221-impedance}.
+=
+3.5 - j0.5
+\end{align}
+upon substituting the following values in
+    \eqref{eq:EE26BTECH11221-impedance} and simplifying.
+\begin{align}
+R_1 = 3k \ohm,
+\quad R_2 = 1\text{k}\ohm, \quad C = 1\,\mu\text{F}, \quad \omega = 1000\text{ rad/s}.
+\end{align}
+The following code plots 
+    \figref{fig:eq:EE26BTECH11221-impedance}.
+\begin{lstlisting}
+Codes/bm14.py
+\end{lstlisting}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{EE26BTECH11221/figs/bm14.png}
+    \caption{Magnitude and Phase.}
+    \label{fig:eq:EE26BTECH11221-impedance}
+\end{figure}
+% =========================================================
+% QUESTION 16
+% =========================================================
+\item Two systems $U$ and $V$ are defined as shown below
+	in
+  \figref{fig:EE26BTECH11221-lin-cause}.
+	Which of the following statement(s) is/are CORRECT?
+\hfill  (BM 2025)
+	\begin{figure}[H]
+  \centering
+  \resizebox{0.75\columnwidth}{!}{%
+	  \input{EE26BTECH11221/figs/lin.tex}
+  }
+  \caption{Linearity and Causality}
+  \label{fig:EE26BTECH11221-lin-cause}
+\end{figure}
+% =========================================================
+% OPTIONS
+% =========================================================
+
+\begin{enumerate}
+\setlength{\itemsep}{0pt}
+    \item System $U$ is nonlinear; System $V$ is linear
+    \item System $U$ is causal; System $V$ is noncausal
+    \item System $U$ is noncausal; System $V$ is causal
+    \item System $U$ is nonlinear; System $V$ is nonlinear
+\end{enumerate}
+
+
+% =========================================================
+% SOLUTION
+% =========================================================
+\solution
+\begin{enumerate}
+	\item System U
+\begin{enumerate}
+	\item Linearity check
+\begin{align}
+T\{a x(t)\} &= [a x(t)]^2 + 1 \\
+&= a^2 x(t)^2 + 1 \\
+&\neq a [x(t)^2 + 1]
+\end{align}
+Hence U is nonlinear.
+\item Causality check: 
+$y(t)$  depends only on  $x(t)$  at time $t$.
+Hence U is causal.
+\end{enumerate}
+
+	\item System V
+\begin{enumerate}
+
+	\item Linearity check
+\begin{align}
+T\{a x_1(t) + b x_2(t)\} &= a x_1(t + 1) + b x_2(t + 1) \\
+&= a y_1(t) + b y_2(t)
+\end{align}
+System V is linear.
+
+\item Causality check
+\begin{align}
+\quad y(0) = x(1)
+\end{align}
+Since $y(0)$ depends on the future input $x(1)$, V is noncausal.
+\end{enumerate}
+\end{enumerate}
+% =========================================================
+% QUESTION 17
+% =========================================================
+\item (Convolution using matrices) A discrete linear time invariant system has an impulse response function given by
+\begin{align}
+h(n) = \delta(n) + \frac{1}{2}\delta(n-1) + \frac{1}{3}\delta(n-2).
+\end{align}
+For input signal $x(n) = \delta(n) + \delta(n-1)$, which of the following option(s) is/are CORRECT for the output signal $y(n)$?
+\hfill  (BM 2025)
+% =========================================================
+% OPTIONS
+% =========================================================
+\begin{multicols}{4}
+\begin{enumerate}
+\setlength{\itemsep}{0pt}
+    \item $y(2) = 11/6$
+    \item $y(2) = 5/6$
+    \item $y(2) = 0$ for all $k \ge 3$
+    \item $y(2) = 0$ for all $k \ge 4$
+\end{enumerate}
+\end{multicols}
+% =========================================================
+% SOLUTION
+% =========================================================
+\solution
+\begin{align}
+\because	\vec{h}&=\myvec{1 \\ 1/2 \\ 1/3},
+	\vec{x}=\myvec{1 \\ 1}
+\end{align}
+and the Toeplitz matrix 
+\begin{align}
+\vec{T}_\vec{h}&=\myvec{ 
+    1 & 0 \\ 
+    1/2 & 1 \\
+    1/3 & 1/2 \\
+    0 & 1/3 
+    },
+    \\
+    \vec{y} &= \vec{x}*\vec{h}=\vec{T}_\vec{h}\vec{x}
+	    =	\myvec{
+	1 & 0 \\
+	1/2 & 1 \\
+	1/3 & 1/2 \\
+	0 & 1/3 
+	}
+	\myvec{
+	1 \\
+	1
+	}
+	=\myvec{ 1\\[1ex]
+ \frac{3}{2}\\[1ex]
+ \frac{5}{6}\\[1ex]
+ \frac{1}{3}
+}
+\end{align}
+The following code generates
+	\figref{eq:EE26BTECH11221-conv}.
+\begin{lstlisting}
+Codes/bm17a.py
+\end{lstlisting}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\textwidth]{EE26BTECH11221/figs/bm17a.png}
+    \caption{Convolution}
+	\label{eq:EE26BTECH11221-conv}
+\end{figure}
+\iffalse
+
+For an LTI system with impulse response $h(n)$ of length $M$ and
+input $x(n)$ of length $N$,
+
+\begin{align}
+y(n)&=h(n)*x(n)\\
+&=\sum_{k}h(k)\,x(n-k),
+\end{align}
+
+with output length
+
+\begin{align}
+L=M+N-1. \label{convolution}
+\end{align}
+
+This can be written as a matrix--vector product using a lower
+triangular Toeplitz matrix $\vec{H}$ built from shifted copies of
+$h(n)$:
+
+\begin{align}
+\vec{y}=\vec{H},\vec{x}.
+\end{align}
+\fi
+% =========================================================
+% QUESTION 18
+% =========================================================
+
+\item 
+	($n$-bit DAC Output)
+	For an 8-bit Digital to Analog Converter (DAC), the binary input 0000 0000 results in $0\text{ V}$, and 1111 1111 results in $5\text{ V}$. The output of the DAC for an input of 1011 0111 is \underline{\hspace{2cm}} (in volts, rounded off to two decimal places).
+\hfill  (BM 2025)
+% =========================================================
+% SOLUTION
+% =========================================================
+\solution
+For an 8-bit DAC
+\begin{itemize}
+    \item Minimum digital value $(00000000)_2 = 0$ corresponds to $0\text{ V}$.
+    \item Maximum digital value $(11111111)_2 = 255$ corresponds to Full-Scale Voltage $V_{\text{FS}} = 5\text{ V}$.
+    \item The number of bits
+$n = 8$, so the number of possible voltage levels in the DAC output is $2^8 - 1 = 255$.
+\end{itemize}
+The decimal equivalent of $(10110111)_2$ is
+\begin{align}
+D= 183,
+\end{align}
+so the voltage level corresponding to $D$ is 
+\begin{align}
+V_{\text{out}} = 5 \times \left( \frac{183}{255} \right)
+ \approx 3.5882\text{ V}
+\end{align}
+\text{The following code verifies the answer}
+\begin{lstlisting}
+Codes/bm18.py
+\end{lstlisting}
+In general,
+\begin{align}
+V_{\text{out}}=V_{\text{FS}}\left(\frac{D}{2^{n}-1}\right). \label{output}
+\end{align}
+% =========================================================
+% =========================================================
+
+% =========================================================
+\item Newton--Raphson Method
+
+For a root of $f(x)=0$, the iterative update starting from $x_n$ is
+
+\begin{align}
+x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)}. \label{raphson}
+\end{align}
+
+% =========================================================
+\item Logarithmic Decay Model
+
+For a quantity that decays logarithmically with time,
+
+\begin{align}
+\sigma(t)=\sigma_0-k\ln(t),\qquad t\ge 1,
+\end{align}
+
+the difference between two times $t_1,t_2$ eliminates the unknown
+constant $\sigma_0$:
+
+\begin{align}
+\sigma(t_2)-\sigma(t_1)&=-k\left[\ln(t_2)-\ln(t_1)\right]\\
+&=-k\ln\!\left(\frac{t_2}{t_1}\right). \label{decay}
+\end{align}
+
+
+% =========================================================
+\item [Gaussian (Normal) Function]
+$X\sim\mathcal{N}(\mu,\sigma^{2})$, if 
+\begin{align} 
+	\label{eq:EE26BTECH11221-gaussian}
+p_X(x)=\frac{1}{\sigma\sqrt{2\pi}}\,
+\exp\!\left(-\frac{(x-\mu)^{2}}{2\sigma^{2}}\right),
+\qquad -\infty<x<\infty.
+\end{align}
+%The \text{standard normal} form, with $\mu=0,\ \sigma=1$, is
+%\begin{align}
+%\phi(z)=\frac{1}{\sqrt{2\pi}}\,e^{-z^{2}/2},
+%\qquad z=\frac{x-\mu}{\sigma}.
+%\end{align}
+
+The function is symmetric about $x=\mu$, and satisfies
+
+\begin{align}
+\int_{-\infty}^{\infty}f(x)\,dx=1,
+\qquad
+E[X]=\mu,
+\qquad
+\operatorname{Var}(X)=\sigma^{2}.
+\end{align}
+
+
+\begin{enumerate}
+
+    \item Binomial Approximation (De Moivre--Laplace Theorem)
+    For a binomial random variable $X \sim \text{Bin}(n, p)$ with large $n$ such that $np \ge 5$ and $n(1-p) \ge 5$, the binomial distribution can be approximated by a Gaussian distribution with:
+    \begin{align}
+    \mu = np, \quad \sigma^2 = np(1-p).
+    \end{align}
+    
+    The probability mass function is approximated as:
+    \begin{align}
+    \pr{X = k} \approx \frac{1}{\sqrt{2\pi np(1-p)}} \exp\left( -\frac{(k - np)^2}{2np(1-p)} \right).
+    \end{align}
+
+    \item Continuity Correction
+    When approximating a discrete binomial distribution using a continuous Gaussian distribution, a continuity correction factor of $0.5$ is applied:
+    \begin{align}
+    \pr{a \le X \le b} \approx P\left( \frac{a - 0.5 - np}{\sqrt{np(1-p)}} \le Z \le \frac{b + 0.5 - np}{\sqrt{np(1-p)}} \right).
+    \end{align}
+
+\end{enumerate}
+
+% =========================================================
+\item Central Limit Theorem (CLT)
+
+Let $X_1,X_2,\dots,X_n$ be independent and identically distributed
+(i.i.d.) random variables, each with finite mean $\mu$ and finite
+variance $\sigma^{2}$ (the underlying distribution need not itself be
+Gaussian). Define the sample mean
+
+\begin{align}
+\bar{X}_n=\frac{1}{n}\sum_{i=1}^{n}X_i.
+\end{align}
+
+Then, as $n\to\infty$, the standardized sample mean converges in
+distribution to a standard normal random variable:
+
+\begin{align}
+Z_n=\frac{\bar{X}_n-\mu}{\sigma/\sqrt{n}}
+\;\xrightarrow{d}\;
+\mathcal{N}(0,1).
+\end{align}
+
+Equivalently, for large $n$,
+
+\begin{align}
+\bar{X}_n\ \approx\ \mathcal{N}\!\left(\mu,\ \frac{\sigma^{2}}{n}\right),
+\qquad
+\sum_{i=1}^{n}X_i\ \approx\ \mathcal{N}\!\left(n\mu,\ n\sigma^{2}\right).
+\end{align}
+
+
+% =========================================================
+\item Effect of Scalar Multiplication on a Determinant
+
+For an $n\times n$ matrix $A$ and scalar $k$,
+
+\begin{align}
+\det(kA)=k^{n}\det(A). \label{det}
+\end{align}
+% =========================================================
+\item Notch (Band-Stop) Filter Response
+\begin{align}
+	\abs{H\brak{\j \omega}} = 
+	\begin{cases}
+0 & \omega = \omega_0, \\
+\ne 0 & \text{otherwise} 
+\end{cases}
+\label{eq:EE26BTECH11221-notch}
+\end{align}
+% =========================================================
+% QUESTION 4
+% =========================================================
+\item Which one of the following represents the frequency
+response of a notch filter?
+
+\hfill  (BM 2025)
+% =========================================================
+% OPTIONS WITH GRAPHS
+% =========================================================
+\begin{multicols}{2}
+\begin{enumerate}
+\setlength{\itemsep}{0pt}
+% ---------------------------------------------------------
+% OPTION A
+% ---------------------------------------------------------
+
+\item
+\begin{center}
+\begin{tikzpicture}[scale=1.1]
+
+    % Axes
+    \draw[->, thick] (0,0) -- (0,3);
+    \draw[->, thick] (0,0) -- (4.5,0);
+
+    % Labels
+    \node[above] at (0,3) {Gain};
+    \node[below] at (2,0) {Frequency};
+
+    % Band-pass response
+    \draw[thick]
+        (0.1,0.15)
+        .. controls (0.9,1.5) and (1.4,2.5) ..
+        (2.0,2.65)
+        .. controls (2.6,2.5) and (3.0,1.0) ..
+        (3.8,0.1);
+
+\end{tikzpicture}
+\end{center}
+% ---------------------------------------------------------
+% OPTION B
+% ---------------------------------------------------------
+\item
+\begin{center}
+\begin{tikzpicture}[scale=1.1]
+
+    % Axes
+    \draw[->, thick] (0,0) -- (0,3);
+    \draw[->, thick] (0,0) -- (4.5,0);
+
+    % Labels
+    \node[above] at (0,3) {Gain};
+    \node[below] at (2,0) {Frequency};
+
+    % High-pass response
+    \draw[thick]
+        (1.4,0.05)
+        .. controls (1.7,0.8) and (2.0,2.2) ..
+        (2.6,2.5)
+        .. controls (3.2,2.65) and (3.7,2.65) ..
+        (4.2,2.65);
+
+\end{tikzpicture}
+\end{center}
+
+% ---------------------------------------------------------
+% OPTION C
+% ---------------------------------------------------------
+
+\item
+\begin{center}
+\begin{tikzpicture}[scale=1.1]
+
+    % Axes
+    \draw[->, thick] (0,0) -- (0,3);
+    \draw[->, thick] (0,0) -- (4.5,0);
+
+    % Labels
+    \node[above] at (0,3) {Gain};
+    \node[below] at (2,0) {Frequency};
+
+    % Low-pass response
+    \draw[thick]
+        (0.1,2.5)
+        .. controls (0.8,2.5) and (1.3,2.45) ..
+        (1.8,2.2)
+        .. controls (2.3,1.8) and (2.5,0.5) ..
+        (2.8,0.05);
+
+\end{tikzpicture}
+\end{center}
+
+% ---------------------------------------------------------
+% OPTION D
+% ---------------------------------------------------------
+
+\item
+\begin{center}
+\begin{tikzpicture}[scale=1.1]
+
+    % Axes
+    \draw[->, thick] (0,0) -- (0,3);
+    \draw[->, thick] (0,0) -- (4.5,0);
+
+    % Labels
+    \node[above] at (0,3) {Gain};
+    \node[below] at (2,0) {Frequency};
+
+    % Notch response
+    \draw[thick]
+        (0.1,2.5)
+        .. controls (0.7,2.55) and (1.1,2.5) ..
+        (1.5,2.45)
+        .. controls (1.75,2.35) and (1.8,0.4) ..
+        (2.1,0.05)
+        .. controls (2.3,0.4) and (2.35,2.35) ..
+        (2.7,2.45)
+        .. controls (3.2,2.55) and (3.7,2.55) ..
+        (4.2,2.55);
+
+\end{tikzpicture}
+\end{center}
+\end{enumerate}
+\end{multicols}
+% =========================================================
+% SOLUTION
+% =========================================================
+\solution
+From \eqref{eq:EE26BTECH11221-notch},
+d). 
+% =========================================================
+% QUESTION 19
+% =========================================================
+\item (Opamp) What is the output voltage $V_{\text{out}}$ for the circuit shown below in
+  \figref{fig:EE26BTECH11221opamp-lin}? 
+
+  \hfill(BM 2025)
+	\begin{figure}[H]
+  \centering
+  \resizebox{0.75\columnwidth}{!}{%
+	  \input{EE26BTECH11221/figs/opamp-lin.tex}
+  }
+  \caption{}
+  \label{fig:EE26BTECH11221opamp-lin}
+\end{figure}
+% =========================================================
+% SOLUTION
+% =========================================================
+\solution
+Let $A$ be the open-loop differential gain of the operational amplifier. 
+The, 
+\begin{align}
+V_+ &= 0 \text{ V},\, 
+V_{\text{out}} = A(V_+ - V_-) = -A V_- 
+\end{align}
+Node analysis at $V_-$ yields
+\begin{align}
+\frac{V_1 - V_-}{R_1} + \frac{V_2 - V_-}{R_2} + \frac{V_3 - V_-}{R_3} + \frac{V_{\text{out}} - V_-}{R_f} = 0
+\\
+\implies V_{\text{out}} = \frac{-\left( \frac{V_1}{R_1} + \frac{V_2}{R_2} + \frac{V_3}{R_3} \right)}{\frac{1}{R_f} + \frac{1}{A} \left( \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3} + \frac{1}{R_f} \right)}
+  \label{eq:EE26BTECH11221-opamp-lin}
+\end{align}
+upon substituting $V_- = -\frac{V_{\text{out}}}{A}$ and simplifying.
+\begin{align}
+\because \lim_{A \to \infty} \left[ \frac{1}{A} \left( \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3} + \frac{1}{R_f} \right) \right] = 0, \\
+V_{\text{out}} = -R_f \left( \frac{V_1}{R_1} + \frac{V_2}{R_2} + \frac{V_3}{R_3} \right)
+\end{align}
+%
+upon substituting in  \eqref{eq:EE26BTECH11221-opamp-lin} and some algebra.
+Substituting numerical values,
+\begin{align}
+V_{\text{out}} = -10 \left( \frac{2}{5} + \frac{2}{4} + \frac{1}{2} \right) 
+= -14\text{ V}
+\end{align}
+% =========================================================
+% QUESTION 20
+% =========================================================
+ 
+
+\item (Wien Bridge Oscillator) The frequency of the oscillator circuit shown in 
+  \figref{fig:EE26BTECH11221opamp-wien}
+below is \rule{2cm}{0.04mm} $\text{kHz}$. 
+Given: $R = 1\text{ k}\Omega$; $R_1 = 2\text{ k}\Omega$; $R_2 = 6\text{ k}\Omega$; $C = 0.1\ \mu\text{F}$
+\hfill  (BM 2025)
+\begin{figure}[H]
+  \centering
+  \resizebox{0.75\columnwidth}{!}{%
+	  \input{EE26BTECH11221/figs/opamp-wien.tex}
+  }
+  \caption{}
+  \label{fig:EE26BTECH11221opamp-wien}
+\end{figure}
+% =========================================================
+% SOLUTION
+% =========================================================
+\solution
+For a Wien bridge oscillator with equal frequency-selective resistors
+$R$ and capacitors $C$, the oscillation frequency is
+\begin{align}
+f_0=\frac{1}{2\pi RC}. \label{wien}
+\end{align}
+Substituting numerical values in \eqref{wien},
+\begin{align}
+f_0 = \frac{10^4}{2\pi}   \approx 1.5915\text{ kHz}
+\end{align}
+\end{enumerate}
+%\end{document}

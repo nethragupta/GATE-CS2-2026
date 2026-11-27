@@ -1,0 +1,38 @@
+\begin{tikzpicture}[
+    line width=1pt,
+    resistor/.style={
+        decorate,
+        decoration={zigzag, segment length=6pt, amplitude=4pt}
+    },
+    inductor/.style={
+        decorate,
+        decoration={coil, segment length=5pt, amplitude=4pt}
+    }
+]
+
+    % Main Circuit Loop Outer Wire
+    \draw (0,0) -- (0,5) -- (3,5) -- (3,0) -- (0,0);
+
+    % AC Source Circle on Left Wire
+    \draw[fill=white] (0,2.5) circle (0.4cm);
+    \draw[thick] (-0.15,2.5) sin (-0.075,2.6) cos (0,2.5) sin (0.075,2.4) cos (0.15,2.5);
+    \node[right=0.4cm] at (0,2.5) {$V_{\text{rms}} = 240\text{ V}$};
+
+    % Right Branch Components: Resistor, Inductor, Capacitor
+    \draw[fill=white] (3,4.2) -- (3,3.8);
+    \draw[resistor] (3,3.8) -- (3,2.8);
+    \node[right=0.2cm] at (3,3.3) {$60\ \Omega$};
+
+    \draw[inductor] (3,2.5) -- (3,1.5);
+    \node[right=0.2cm] at (3,2.0) {$10\text{ mH}$};
+
+    \draw[fill=white] (3,0.9) -- (3,0.7);
+    \draw (2.6,0.7) -- (3.4,0.7);
+    \draw (2.6,0.5) -- (3.4,0.5);
+    \node[right=0.4cm] at (3,0.6) {$8\ \mu\text{F}$};
+
+    % Current Arrow on Top Wire
+    \draw[->, >=stealth, thick] (1.0,4.7) -- (2.0,4.7);
+    \node[below] at (1.5,4.7) {$I_{\text{rms}}$};
+
+\end{tikzpicture}

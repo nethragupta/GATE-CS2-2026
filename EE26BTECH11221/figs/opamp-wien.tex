@@ -1,0 +1,85 @@
+\begin{tikzpicture}[
+    scale=1.2, transform shape,
+    resistor/.style={
+        decorate, 
+        decoration={zigzag, segment length=6pt, amplitude=3.5pt, pre length=6pt, post length=6pt}
+    },
+    terminal/.style={circle, draw, inner sep=1.5pt, fill=white},
+    dot/.style={circle, fill, inner sep=1.3pt}
+]
+
+  % 1. Op-Amp Triangle
+  \draw[thick] (0,0) -- (0,2) -- (2,1) -- cycle;
+  
+  % Input Labels (- on top, + on bottom)
+  \node at (0.25, 1.6) {$-$};
+  \node at (0.25, 0.4) {$+$};
+
+  % 2. Power Supply Connections (Moved outward for spacing)
+  \draw (1, 1.5) -- (1, 2.0) node[above=2pt] {$+\text{Vsat} = +15\text{ V}$};
+  \draw (1, 2.0) circle (2pt);
+  
+  \draw (1, 0.5) -- (1, -0.2) node[below=2pt] {$-\text{Vsat} = -15\text{ V}$};
+  \draw (1, -0.2) circle (2pt);
+
+  % 3. Inverting Input (-) Branch: R1 to Ground
+  \draw (0, 1.6) -- (-1.0, 1.6) coordinate (invNode);
+  \fill (invNode) circle (1.3pt);
+  
+  \draw[resistor] (invNode) -- (-3.0, 1.6) node[midway, above=4pt] {$R_1$};
+  \draw (-3.0, 1.6) -- (-3.6, 1.6) -- (-3.6, 1.0);
+  % Ground Symbol for R1
+  \draw (-3.85, 1.0) -- (-3.35, 1.0);
+  \draw (-3.75, 0.88) -- (-3.45, 0.88);
+  \draw (-3.65, 0.76) -- (-3.55, 0.76);
+
+  % 4. Feedback Resistor R2 (Higher elevation to avoid +Vsat label)
+  \draw (invNode) -- (-1.0, 3.1);
+  \draw[resistor] (-1.0, 3.1) -- (2.8, 3.1) node[midway, above=4pt] {$R_2$};
+  \draw (2.8, 3.1) -| (3.2, 1.0);
+
+  % 5. Output Connection Terminal
+  \draw (2, 1.0) -- (3.8, 1.0) node[terminal] {} node[right=3pt] {$V_{\text{out}}$};
+  \fill (3.2, 1.0) circle (1.3pt);
+
+  % 6. Wien Bridge RC Feedback Network
+  % Series Capacitor C
+  \draw (3.2, 1.0) -- (3.2, 0.5);
+  \draw (3.0, 0.5) -- (3.4, 0.5);
+  \draw (3.0, 0.35) -- (3.4, 0.35);
+  \node[right=4pt] at (3.4, 0.425) {$C$};
+  
+  % Series Resistor R
+  \draw (3.2, 0.35) -- (3.2, 0.1);
+  \draw[resistor] (3.2, 0.1) -- (3.2, -1.2) node[midway, right=4pt] {$R$};
+  \draw (3.2, -1.2) -- (3.2, -1.5) coordinate (rcJunction);
+  \fill (rcJunction) circle (1.3pt);
+
+  % Non-Inverting Input (+) Connection
+  \draw (0, 0.4) -- (-0.6, 0.4) -- (-0.6, -1.5) -- (rcJunction);
+
+  % Parallel RC Section (to Ground)
+  \draw (rcJunction) -- (3.2, -1.9) coordinate (parallelTop);
+  \fill (parallelTop) circle (1.3pt);
+
+  % Parallel Resistor R (Left Branch)
+  \draw (parallelTop) -- (2.4, -1.9);
+  \draw[resistor] (2.4, -1.9) -- (2.4, -3.2) node[midway, left=4pt] {$R$};
+  \draw (2.4, -3.2) -- (3.2, -3.2);
+
+  % Parallel Capacitor C (Right Branch)
+  \draw (parallelTop) -- (4.0, -1.9) -- (4.0, -2.45);
+  \draw (3.8, -2.45) -- (4.2, -2.45);
+  \draw (3.8, -2.60) -- (4.2, -2.60);
+  \node[right=4pt] at (4.2, -2.525) {$C$};
+  \draw (4.0, -2.60) -- (4.0, -3.2) -- (3.2, -3.2);
+
+  % Bottom Ground Connection
+  \fill (3.2, -3.2) circle (1.3pt);
+  \draw (3.2, -3.2) -- (3.2, -3.5);
+  % Ground Symbol
+  \draw (2.9, -3.5) -- (3.5, -3.5);
+  \draw (3.0, -3.62) -- (3.4, -3.62);
+  \draw (3.1, -3.74) -- (3.3, -3.74);
+
+\end{tikzpicture}

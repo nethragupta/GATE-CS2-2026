@@ -2,6 +2,9 @@
 \usepackage[a5paper, margin=10mm]{geometry}
 %\usepackage{lmodern} % Ensure lmodern is loaded for pdflatex
 \usepackage{tfrupee} % Include tfrupee package
+\usepackage{amsfonts}
+\usepackage{multicol}
+\raggedbottom
 
 
 \setlength{\headheight}{1cm} % Set the height of the header box
@@ -13,17 +16,9 @@
 %
 \usepackage{gvv-book}
 \usepackage{gvv}
-\usetikzlibrary{patterns}
-\lstset{aboveskip=12pt}
-\usepackage[justification=centering]{caption} % 'center' is not accepted by newer versions of caption
+\usepackage{hyperref}
 %\setlength{\intextsep}{10pt} % Space between text and floats
-\raggedbottom
-%\usepackage{hyperref}
-\hypersetup{
-    colorlinks=true,
-    urlcolor=black % Changes text color instead of placing a box around it
-}
-\usepackage{amsfonts}
+
 \makeindex
 
 \begin{document}
@@ -35,7 +30,7 @@
 	%\begin{flushleft}
 	\begin{center}
 	%MATRICES \\ In Geometry
-	Math for EE
+	Matrices In Geometry
 	\\
 \rule{0.4\columnwidth}{0.4pt}
 %\end{flushleft}
@@ -78,7 +73,7 @@ First manual appeared in January 2018
 \\
 First edition published on July 10, 2024
 \\
-In this edition, some incorrect solutions were removed.  All figures redrawn. More problems added.
+iIn this edition, some incorrect solutions were removed.  All figures redrawn. More problems added.
 
 \newpage
 
@@ -96,11 +91,30 @@ In this edition, some incorrect solutions were removed.  All figures redrawn. Mo
 %\renewcommand{\thefigure}{\theenumi}
 \renewcommand{\thetable}{\theenumi}
 
-\section{GATE CS2 2026}
+\section{AE 2026}
+\subsection{Formulae}
+\input{EE26BTECH11202/chapters/ae-2026_formulae.tex}
+\section{BT 2025}
+\subsection{Formulae}
+\input{EE26BTECH11213/chapters/bt-2025-formulae.tex}
+
+\section{AG 2025}
+\subsection{Formulae}
+\input{EE26BTECH11208/chapters/ag-2025-formulae.tex}
+\section{CE-2 2025}
+\subsection{Formulae}
+\input{EE26BTECH11215/chapters/ce2-2025-formulae.tex}
+\section{BM 2025}
+\subsection{Formulae}
+\input{EE26BTECH11221/chapters/bm-2025-formulae.tex}
+\subsection{Solved Questions}
+\input{EE26BTECH11221/chapters/bm-2025.tex}
+\section{CS-2 2025}
 \subsection{Formulae}
 \input{chapters/cs2-2026_formulae.tex}
 \subsection{Problems}
 \input{chapters/cs2-2026.tex}
+%/storage/emulated/0/github/EE26BTECH11219
 \iffalse
 \subsection{Formulae}
 \input{chapters/formulae/vectors/two.tex}
