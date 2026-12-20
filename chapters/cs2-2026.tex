@@ -9,7 +9,7 @@ probability that in any given four days, there will be three cloudy days
 and one sunny day?
 \hfill (CS2 2026)
 \begin{multicols}{4}
-\begin{enumerate}[label=\roman*)]
+\begin{enumerate}
   \item $\frac{1}{4}$
   \item $\frac{3}{4}$
   \item $\frac{2}{3}$
@@ -17,84 +17,13 @@ and one sunny day?
 \end{enumerate}
 \end{multicols}
 \solution
-\begin{table}[H]
-\centering
-\begin{tabular}{|c|l|c|}
-\hline
-\textbf{Variable} & \textbf{Description} & \textbf{Value} \\
-\hline
-$X_i$ & $1$ if day $i$ is cloudy, $0$ if sunny & $\cbrak{0,1}$ \\
-$p$ & $\pr{X_i = 1}$ & $0.5$ \\
-$q$ & $\pr{X_i = 0} = 1 - p$ & $0.5$ \\
-$Y$ & $X_1 + X_2 + X_3 + X_4$ & $\cbrak{0,\dots,4}$ \\
-\hline
-\end{tabular}
-\caption{Variables}
-\label{tab:q3vars}
-\end{table}
-From \eqref{eq:ztrans-bern}, the Z-transform of each day is
+From
+\eqref{eq:EE26BTECH11213-pmf-bern},
 \begin{align}
-M_{X_i}(z) = q + p\, z^{-1} = \frac{1}{2} + \frac{1}{2} z^{-1}
-\label{eq:q3-day}
+p_Y(3) = 
+\binom{4}{3}\brak{0.5}^{3}\brak{0.5}^{1} = \frac{1}{4}
 \end{align}
-upon substituting from \tabref{tab:q3vars}. Since the days are
-independent, from \eqref{eq:ztrans-prod} and \eqref{eq:q3-day},
-\begin{align}
-M_Y(z) &= \prod_{i=1}^{4} M_{X_i}(z) = \brak{\frac{1}{2} + \frac{1}{2} z^{-1}}^{4}
-= \frac{1}{16}\brak{1 + z^{-1}}^{4} \\
-&= \frac{1}{16}\brak{1 + 4z^{-1} + 6z^{-2} + 4z^{-3} + z^{-4}} \\
-&= \frac{1}{16} + \frac{4}{16} z^{-1} + \frac{6}{16} z^{-2}
-+ \frac{4}{16} z^{-3} + \frac{1}{16} z^{-4}
-\label{eq:q3-MY}
-\end{align}
-Comparing \eqref{eq:q3-MY} with \eqref{eq:ztrans-def}, $p_Y(k)$ is the
-coefficient of $z^{-k}$, so
-\begin{align}
-p_Y(3) = \frac{4}{16} = \frac{1}{4}
-\end{align}
-This agrees with \eqref{eq:binom-pmf}:
-$\binom{4}{3}\brak{0.5}^{3}\brak{0.5}^{1} = \frac{1}{4}$.
-
-The following code verifies the solution and generates \figref{fig:q3-pmf}.
-\begin{lstlisting}
-codes/gate_cs2_q3.py
-\end{lstlisting}
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.9\columnwidth]{figs/pmf.pdf}
-\caption{PMF of the number of cloudy days}
-\label{fig:q3-pmf}
-\end{figure}
-
-%---------------------------------------------------------------------
-\item The values of Stock A and Stock B on a particular day are Rs.~50 and
-Rs.~80, respectively. An investor invests Rs.~100 in Stock A and Rs.~80 in
-Stock B. He sells all the stocks the next day when the value of Stock A is
-Rs.~55 and Stock B is Rs.~70. The profit made by the investor is
-Rs.~\underline{\hspace{1.5cm}}
-\hfill (CS2 2026)
-\begin{multicols}{4}
-\begin{enumerate}[label=\roman*)]
-  \item $0$
-  \item $5$
-  \item $10$
-  \item $20$
-\end{enumerate}
-\end{multicols}
-\solution The number of shares bought is
-\begin{align}
-\text{Stock A}: \frac{100}{50} = 2, \qquad \text{Stock B}: \frac{80}{80} = 1
-\end{align}
-and their value the next day is
-\begin{align}
-2 \times 55 + 1 \times 70 = 180
-\end{align}
-so the profit is $180 - \brak{100 + 80} = 0$.
-
-The following code verifies the solution.
-\begin{lstlisting}
-codes/stock.c
-\end{lstlisting}
+%\iffalse
 
 %---------------------------------------------------------------------
 \item An unbiased six-faced dice whose faces are marked with numbers 1, 2,
@@ -103,208 +32,66 @@ is recorded each time. The probability that the sum of the two recorded
 numbers is a prime number is \underline{\hspace{1.5cm}}
 \hfill (CS2 2026)
 \begin{multicols}{4}
-\begin{enumerate}[label=\roman*)]
+\begin{enumerate}
   \item $\frac{3}{36}$
   \item $\frac{13}{36}$
   \item $\frac{15}{36}$
   \item $\frac{19}{36}$
 \end{enumerate}
 \end{multicols}
-\solution Let $X_1, X_2$ be the two numbers and $X = X_1 + X_2$. Each roll
-has the PMF \eqref{eq:die-pmf}, and the two rolls are independent, so from
-\eqref{eq:conv},
+\solution Let $X_1, X_2$ be the two numbers and $X = X_1 + X_2$. From \eqref{eq:EE26BTECH11213-triangular_pmf},
+the desired probability is
 \begin{align}
-p_X(n) = \sum_{k} p_{X_1}(n - k)\, p_{X_2}(k)
-\label{eq:q10-conv}
+ p_X(2) + p_X(3) + p_X(5) + p_X(7) + p_X(11) 
+= \frac{1 + 2 + 4 + 6 + 2}{36} = \frac{15}{36}
 \end{align}
-From \eqref{eq:die-pmf}, a term of \eqref{eq:q10-conv} is nonzero, and then
-equal to $\frac{1}{6}\cdot\frac{1}{6} = \frac{1}{36}$, only when
-$1 \le k \le 6$ and $1 \le n - k \le 6$, that is,
-\begin{align}
-\max\brak{1, n - 6} \le k \le \min\brak{6, n - 1}
-\end{align}
-Hence, for $2 \le n \le 12$,
-\begin{align}
-p_X(n) &= \frac{\min\brak{6, n - 1} - \max\brak{1, n - 6} + 1}{36} \\
-&= \begin{cases}
-\frac{(n - 1) - 1 + 1}{36} = \frac{n - 1}{36}, & 2 \le n \le 7 \\
-\frac{6 - (n - 6) + 1}{36} = \frac{13 - n}{36}, & 7 < n \le 12
-\end{cases}
-\label{eq:q10-pmf}
-\end{align}
-which is \eqref{eq:dice-sum-pmf}. Its values are listed in
-\tabref{tab:q10-pmf}.
-\begin{table}[H]
-\centering
-\begin{tabular}{|c|ccccccccccc|}
-\hline
-$n$ & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 \\
-\hline
-$36\, p_X(n)$ & 1 & 2 & 3 & 4 & 5 & 6 & 5 & 4 & 3 & 2 & 1 \\
-\hline
-\end{tabular}
-\caption{PMF of the sum of two dice from \eqref{eq:q10-pmf}}
-\label{tab:q10-pmf}
-\end{table}
-The primes in $\cbrak{2, \dots, 12}$ are $2, 3, 5, 7, 11$. From
-\tabref{tab:q10-pmf},
-\begin{align}
-\pr{X \text{ prime}} &= p_X(2) + p_X(3) + p_X(5) + p_X(7) + p_X(11) \\
-&= \frac{1 + 2 + 4 + 6 + 2}{36} = \frac{15}{36}
-\end{align}
-
-The following code verifies the solution by simulation and generates \figref{fig:q10}.
-\begin{lstlisting}
-codes/dice_sum.py
-\end{lstlisting}
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.85\columnwidth]{figs/dice_sum.pdf}
-\caption{PMF of the sum of two dice, with the prime sums marked}
-\label{fig:q10}
-\end{figure}
-
 %---------------------------------------------------------------------
 \item The probability density function $f(x)$ of a random variable $X$
 which takes real values is
 \begin{align}
 f(x) = \frac{1}{3\sqrt{2\pi}}\exp\brak{-\frac{x^2}{18}}, \quad
 x \in \brak{-\infty, +\infty}
-\label{eq:q14-pdf}
+\label{eq:EE26BTECH11219-q14-pdf}
 \end{align}
 Which one of the following statements is correct about the random
 variable $X$?
+
 \hfill (CS2 2026)
-\begin{enumerate}[label=\roman*)]
+\begin{enumerate}
   \item $X$ is an exponential random variable
   \item $X$ is a normal random variable
   \item $X$ is a Poisson random variable
   \item $X$ is a uniform random variable
 \end{enumerate}
-\solution \textbf{$X$ is a normal random variable.}
-Comparing \eqref{eq:q14-pdf} with \eqref{eq:gauss-pdf},
-\begin{align}
-\mu = 0, \quad 2\sigma^2 = 18 \implies \sigma = 3
-\end{align}
-so $X \sim \gauss{0}{9}$.
-
-\textbf{The other options are false:}
-\begin{itemize}
-  \item \textbf{i) Exponential.} From \eqref{eq:exp-pdf}, an exponential
-  PDF is $0$ for all $x < 0$. But \eqref{eq:q14-pdf} is positive for every
-  real $x$, for example
-  \begin{align}
-  f(-3) = \frac{1}{3\sqrt{2\pi}} e^{-1/2} > 0
-  \end{align}
-  It is also symmetric, $f(-x) = f(x)$, while an exponential PDF is
-  decreasing from $x = 0$.
-  \item \textbf{iii) Poisson.} From \eqref{eq:poisson-pmf}, a Poisson
-  random variable is discrete: it takes only the values $0, 1, 2, \dots$
-  and is described by a PMF. But $X$ takes all real values in
-  $\brak{-\infty, \infty}$, including negative and non-integer values,
-  and is described by a PDF.
-  \item \textbf{iv) Uniform.} From \eqref{eq:unif-pdf}, a uniform PDF is
-  constant on $[a, b]$ and zero outside it. But \eqref{eq:q14-pdf} changes
-  with $x$, for example
-  \begin{align}
-  f(0) = \frac{1}{3\sqrt{2\pi}} \ne f(3) = \frac{1}{3\sqrt{2\pi}} e^{-1/2}
-  \end{align}
-  and it is never zero.
-\end{itemize}
-
-The following code compares the numerical PDF of $\gauss{0}{9}$ samples with \eqref{eq:q14-pdf} in \figref{fig:q14}.
-\begin{lstlisting}
-codes/gauss.py
-\end{lstlisting}
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.85\columnwidth]{figs/gauss.pdf}
-\caption{Numerical PDF vs $\gauss{0}{9}$}
-\label{fig:q14}
-\end{figure}
-
-%---------------------------------------------------------------------
-\item Consider the following three ANSI-C programs, P1, P2, and P3.
-\hfill (CS2 2026)
-
-\noindent
-\begin{minipage}[t]{0.32\linewidth}
-\centering P1
-\begin{lstlisting}[language=C]
-#include <stdio.h>
-int a=5;
-int main(){
-  int a=7;
-  return(0);
-}
-\end{lstlisting}
-\end{minipage}\hfill
-\begin{minipage}[t]{0.32\linewidth}
-\centering P2
-\begin{lstlisting}[language=C]
-#include <stdio.h>
-int main(){
-  int a=5;
-  int a=7;
-  return(0);
-}
-\end{lstlisting}
-\end{minipage}\hfill
-\begin{minipage}[t]{0.32\linewidth}
-\centering P3
-\begin{lstlisting}[language=C]
-#include <stdio.h>
-int main(){
-  int a=5;
-  float a=7;
-  return(0);
-}
-\end{lstlisting}
-\end{minipage}
-
-Which one of the following statements is true?
-\begin{enumerate}[label=\roman*)]
-  \item Only P1 will compile without any error
-  \item Only P2 will compile without any error
-  \item Only P3 will compile without any error
-  \item All three programs P1, P2, and P3 will compile without any error
-\end{enumerate}
-\solution From \ref{fm:c-scope}, only P1 compiles. In P1 the two
-declarations of \texttt{a} are in different scopes (file and block), while
-P2 and P3 declare \texttt{a} twice in the same block.
-
-Compiling the three programs confirms the solution: only P1 compiles.
-\begin{lstlisting}
-codes/p1.c
-codes/p2.c
-codes/p3.c
-\end{lstlisting}
-
+\solution 
+	From
+\eqref{eq:EE26BTECH11219-q14-pdf}
+and
+	\eqref{eq:EE26BTECH11221-gaussian}, 
+$X \sim \gauss{0}{9}$.
 %---------------------------------------------------------------------
 \item Consider the following functions, where $n$ is a positive integer.
 \begin{align*}
-n^{1/3}, \quad \log(n), \quad \log(n!), \quad 2^{\log(n)}
+n^{1/3}, \quad \ln(n), \quad \ln(n!), \quad 2^{\ln(n)}
 \end{align*}
 Which one of the following options lists the functions in increasing order
 of asymptotic growth rate?
-
-\textit{Note:} Assume the base of $\log$ to be $2$.
 \hfill (CS2 2026)
-\begin{enumerate}[label=\roman*)]
-  \item $\log(n),\ n^{1/3},\ 2^{\log(n)},\ \log(n!)$
-  \item $n^{1/3},\ \log(n),\ \log(n!),\ 2^{\log(n)}$
-  \item $\log(n),\ n^{1/3},\ \log(n!),\ 2^{\log(n)}$
-  \item $2^{\log(n)},\ n^{1/3},\ \log(n),\ \log(n!)$
+\begin{enumerate}
+  \item $\ln(n),\ n^{1/3},\ 2^{\ln(n)},\ \ln(n!)$
+  \item $n^{1/3},\ \ln(n),\ \ln(n!),\ 2^{\ln(n)}$
+  \item $\ln(n),\ n^{1/3},\ \ln(n!),\ 2^{\ln(n)}$
+  \item $2^{\ln(n)},\ n^{1/3},\ \ln(n),\ \ln(n!)$
 \end{enumerate}
-\solution With base 2, $2^{\log(n)} = n$. From \eqref{eq:log-fact},
+\solution With base 2, $2^{\log(n)} = n$. From \eqref{eq:EE26BTECH11219-log-fact},
 $\log(n!) = \Theta\brak{n\log(n)}$, so $\log(n!)$ grows at the same rate as
-$n\log(n)$ (see \eqref{eq:theta}). It remains to order
+$n\log(n)$ (see \eqref{eq:EE26BTECH11219-theta}). It remains to order
 $\log(n)$, $n^{1/3}$, $n$ and $n\log(n)$. Here $o$ is little-o from
-\eqref{eq:little-o}: $f = o(g)$ means $\frac{f}{g} \to 0$, that is, $f$
-grows strictly slower than $g$. From \eqref{eq:growth},
+\eqref{eq:EE26BTECH11219-little-o}: $f = o(g)$ means $\frac{f}{g} \to 0$, that is, $f$
+grows strictly slower than $g$. From \eqref{eq:EE26BTECH11219-growth},
 \begin{align}
 \log(n) = o\brak{n^{1/3}}, \quad n^{1/3} = o(n), \quad n = o\brak{n\log(n)}
-\label{eq:q24-chain}
+\label{eq:EE26BTECH11219-q24-chain}
 \end{align}
 Each ratio goes to $0$:
 \begin{table}[H]
@@ -324,14 +111,14 @@ $n = o\brak{n\log(n)}$ & $\dfrac{n}{n\log(n)} = \dfrac{1}{\log(n)}$ &
 $\log(n) \to \infty$ \\
 \hline
 \end{tabular}
-\caption{Ratios in \eqref{eq:q24-chain}}
+\caption{Ratios in \eqref{eq:EE26BTECH11219-q24-chain}}
 \end{table}
-Chaining \eqref{eq:q24-chain} gives
+Chaining \eqref{eq:EE26BTECH11219-q24-chain} gives
 $\log(n) < n^{1/3} < n < n\log(n)$ in growth rate. Since
 $2^{\log(n)} = n$ and $\log(n!) = \Theta\brak{n\log(n)}$, the order is
 $\log(n),\ n^{1/3},\ 2^{\log(n)},\ \log(n!)$.
 
-The following code plots the four functions in \figref{fig:q24}. Note that $n^{1/3}$ overtakes $\log(n)$ only after $n \approx 10^3$.
+The following code plots the four functions in \figref{fig:EE26BTECH11219-q24}. Note that $n^{1/3}$ overtakes $\log(n)$ only after $n \approx 10^3$.
 \begin{lstlisting}
 codes/growth.py
 \end{lstlisting}
@@ -339,7 +126,7 @@ codes/growth.py
 \centering
 \includegraphics[width=0.85\columnwidth]{figs/growth.pdf}
 \caption{Growth of the four functions}
-\label{fig:q24}
+\label{fig:EE26BTECH11219-q24}
 \end{figure}
 
 %---------------------------------------------------------------------
@@ -356,19 +143,19 @@ an algorithm with time complexity $\Theta(n)$?
 \end{multicols}
 \solution Each recurrence is turned into a sequence $x[k]$, $k \ge 0$,
 and solved with the Z-transform. In each case setting $x[-1] = 0$
-reproduces the initial condition, so \eqref{eq:zseq-shift} applies.
+reproduces the initial condition, so \eqref{eq:EE26BTECH11219-zseq-shift} applies.
 \begin{enumerate}[label=\roman*)]
   \item Let $x[k] = T(k+1)$. Then
   \begin{align}
   x[k] = x[k-1] + 1, \quad x[0] = 1
   \end{align}
-  Taking the Z-transform using \eqref{eq:zseq-shift} and
-  \eqref{eq:zseq-geo} with $a = 1$,
+  Taking the Z-transform using \eqref{eq:EE26BTECH11219-zseq-shift} and
+  \eqref{eq:EE26BTECH11219-zseq-geo} with $a = 1$,
   \begin{align}
   X(z) = z^{-1}X(z) + \frac{1}{1 - z^{-1}}
   \implies X(z) = \frac{1}{\brak{1 - z^{-1}}^{2}}
   \end{align}
-  From \eqref{eq:zseq-geo2} with $a = 1$, $x[k] = k + 1$, so
+  From \eqref{eq:EE26BTECH11219-zseq-geo2} with $a = 1$, $x[k] = k + 1$, so
   \begin{align}
   T(n) = x[n-1] = n = \Theta(n)
   \end{align}
@@ -387,7 +174,7 @@ reproduces the initial condition, so \eqref{eq:zseq-shift} applies.
   \begin{align}
   X(z) = \frac{2}{1 - 2z^{-1}} - \frac{1}{1 - z^{-1}}
   \end{align}
-  so from \eqref{eq:zseq-geo}, $x[k] = 2 \cdot 2^{k} - 1$, and
+  so from \eqref{eq:EE26BTECH11219-zseq-geo}, $x[k] = 2 \cdot 2^{k} - 1$, and
   \begin{align}
   T(n) = 2n - 1 = \Theta(n)
   \end{align}
@@ -396,12 +183,12 @@ reproduces the initial condition, so \eqref{eq:zseq-shift} applies.
   \begin{align}
   x[k] = 2x[k-1] + 2^{k}, \quad x[0] = 1
   \end{align}
-  Taking the Z-transform using \eqref{eq:zseq-geo} with $a = 2$,
+  Taking the Z-transform using \eqref{eq:EE26BTECH11219-zseq-geo} with $a = 2$,
   \begin{align}
   X(z) = 2z^{-1}X(z) + \frac{1}{1 - 2z^{-1}}
   \implies X(z) = \frac{1}{\brak{1 - 2z^{-1}}^{2}}
   \end{align}
-  From \eqref{eq:zseq-geo2} with $a = 2$, $x[k] = (k+1)\,2^{k}$. Since
+  From \eqref{eq:EE26BTECH11219-zseq-geo2} with $a = 2$, $x[k] = (k+1)\,2^{k}$. Since
   $k = \log(n)$,
   \begin{align}
   T(n) = n\brak{\log(n) + 1} = \Theta\brak{n\log(n)}
@@ -411,21 +198,21 @@ reproduces the initial condition, so \eqref{eq:zseq-shift} applies.
   \begin{align}
   x[k] = x[k-1] + (k+1), \quad x[0] = 1
   \end{align}
-  Taking the Z-transform using \eqref{eq:zseq-geo2} with $a = 1$,
+  Taking the Z-transform using \eqref{eq:EE26BTECH11219-zseq-geo2} with $a = 1$,
   \begin{align}
   X(z) = z^{-1}X(z) + \frac{1}{\brak{1 - z^{-1}}^{2}}
   \implies X(z) = \frac{1}{\brak{1 - z^{-1}}^{3}}
   \end{align}
-  From \eqref{eq:zseq-geo3}, $x[k] = \frac{(k+1)(k+2)}{2}$, so
+  From \eqref{eq:EE26BTECH11219-zseq-geo3}, $x[k] = \frac{(k+1)(k+2)}{2}$, so
   \begin{align}
   T(n) = x[n-1] = \frac{n(n+1)}{2} = \Theta\brak{n^{2}}
   \end{align}
-  which agrees with \eqref{eq:arith-sum}.
+  which agrees with \eqref{eq:EE26BTECH11219-arith-sum}.
 \end{enumerate}
 Only i) and ii) are $\Theta(n)$, in agreement with the master theorem
-\eqref{eq:master}.
+\eqref{eq:EE26BTECH11219-master}.
 
-The following code checks each closed form above against the recurrence and plots $T(n)/n$ in \figref{fig:q25}. It stays bounded only for i) and ii).
+The following code checks each closed form above against the recurrence and plots $T(n)/n$ in \figref{fig:EE26BTECH11219-q25}. It stays bounded only for i) and ii).
 \begin{lstlisting}
 codes/recurrence.py
 \end{lstlisting}
@@ -433,7 +220,7 @@ codes/recurrence.py
 \centering
 \includegraphics[width=0.85\columnwidth]{figs/recurrence.pdf}
 \caption{$T(n)/n$ for the four recurrences}
-\label{fig:q25}
+\label{fig:EE26BTECH11219-q25}
 \end{figure}
 
 %---------------------------------------------------------------------
@@ -450,7 +237,7 @@ Which of the following properties is/are satisfied by $R$?
 \end{enumerate}
 \end{multicols}
 \solution Checking each property against
-\eqref{eq:rel-ref}--\eqref{eq:rel-anti}:
+\eqref{eq:EE26BTECH11219-rel-ref}--\eqref{eq:EE26BTECH11219-rel-anti}:
 \begin{itemize}
   \item Reflexive: $x \cdot x = x^2$.
   \item Symmetric: $xy = yx$.
@@ -464,7 +251,7 @@ Which of the following properties is/are satisfied by $R$?
   but $1 \ne 4$.
 \end{itemize}
 
-The following code checks all four properties and draws $R$ in \figref{fig:q26}.
+The following code checks all four properties and draws $R$ in \figref{fig:EE26BTECH11219-q26}.
 \begin{lstlisting}
 codes/relation.py
 \end{lstlisting}
@@ -472,7 +259,7 @@ codes/relation.py
 \centering
 \includegraphics[width=0.85\columnwidth]{figs/relation.pdf}
 \caption{The relation $R$ on $\cbrak{1, \dots, 10}$}
-\label{fig:q26}
+\label{fig:EE26BTECH11219-q26}
 \end{figure}
 
 %---------------------------------------------------------------------
@@ -490,14 +277,14 @@ Which of the following statements is/are true?
   \item There exists $a \in \brak{-\infty, +\infty}$ such that $I(a)$ is a
   negative real number
 \end{enumerate}
-\solution Since $ax$ is odd, from \eqref{eq:odd-int} and
-\eqref{eq:power-rule},
+\solution Since $ax$ is odd, from \eqref{eq:EE26BTECH11219-odd-int} and
+\eqref{eq:EE26BTECH11219-power-rule},
 \begin{align}
 I(a) = \Big[x^3 + x\Big]_{-1}^{1} - a \cdot 0 = 2 - (-2) = 4
 \end{align}
 for every $a$. So i) and iii) are true and ii) and iv) are false.
 
-The following code evaluates $I(a)$ numerically in \figref{fig:q27}.
+The following code evaluates $I(a)$ numerically in \figref{fig:EE26BTECH11219-q27}.
 \begin{lstlisting}
 codes/integral.py
 \end{lstlisting}
@@ -505,7 +292,7 @@ codes/integral.py
 \centering
 \includegraphics[width=0.85\columnwidth]{figs/integral.pdf}
 \caption{$I(a)$ for $-10 \le a \le 10$}
-\label{fig:q27}
+\label{fig:EE26BTECH11219-q27}
 \end{figure}
 
 %---------------------------------------------------------------------
@@ -522,11 +309,11 @@ in arithmetic overflow?
   \item $N_1 + N_4$
 \end{enumerate}
 \end{multicols}
-\solution From \eqref{eq:twos-val},
+\solution From \eqref{eq:EE26BTECH11219-twos-val},
 \begin{align}
 N_1 = -5, \quad N_2 = -3, \quad N_3 = -6, \quad N_4 = -7
 \end{align}
-and from \eqref{eq:twos-range} the range is $-8 \le x \le 7$.
+and from \eqref{eq:EE26BTECH11219-twos-range} the range is $-8 \le x \le 7$.
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|}
@@ -555,17 +342,17 @@ longest chain is \underline{\hspace{1.5cm}}. (\textit{answer in integer})
 \hfill (CS2 2026)
 
 \solution The table has $m = 9$ slots, numbered $0, 1, \dots, 8$, and from
-\eqref{eq:hash} each key $k$ goes to slot
+\eqref{eq:EE26BTECH11219-hash} each key $k$ goes to slot
 \begin{align}
 h(k) = k \bmod 9
-\label{eq:q30-hash}
+\label{eq:EE26BTECH11219-q30-hash}
 \end{align}
 that is, the remainder when $k$ is divided by $9$. With chaining, every slot
 holds a linked list (chain). A key that lands in an empty slot starts a new
 chain there, and a key that lands in an occupied slot (a collision) is
 appended to that slot's chain, so no key is ever moved to another slot.
 
-Inserting the keys in the given order using \eqref{eq:q30-hash}:
+Inserting the keys in the given order using \eqref{eq:EE26BTECH11219-q30-hash}:
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|c|l|}
@@ -612,7 +399,7 @@ the number of keys. From \tabref{tab:q30-table}, the longest chain is the one
 at slot 1, holding $28, 19, 10$, all of which leave remainder 1 when divided
 by 9. Hence the length of the longest chain is $3$.
 
-The following code builds the chains and draws them in \figref{fig:q30}.
+The following code builds the chains and draws them in \figref{fig:EE26BTECH11219-q30}.
 \begin{lstlisting}
 codes/hash.py
 \end{lstlisting}
@@ -620,7 +407,7 @@ codes/hash.py
 \centering
 \includegraphics[width=0.85\columnwidth]{figs/hash.pdf}
 \caption{Chains in the hash table}
-\label{fig:q30}
+\label{fig:EE26BTECH11219-q30}
 \end{figure}
 
 %---------------------------------------------------------------------
@@ -635,45 +422,45 @@ equations produce multiple solutions. Then the product of $a$ and $b$ is
 \hfill (CS2 2026)
 
 \solution This is solved using row reduction \ref{fm:row-reduce}, the characteristic equation
-\eqref{eq:chareq} and the Cayley-Hamilton theorem \eqref{eq:cayley}.
+\eqref{eq:EE26BTECH11219-chareq} and the Cayley-Hamilton theorem \eqref{eq:EE26BTECH11219-cayley}.
 The system is $\vec{A}\vec{x} = \vec{c}$ with augmented matrix
 \begin{align}
 \myvec{\vec{A} & \vec{c}} = \myvec{a & 1 & b \\ 16 & a & 24}
-\label{eq:q31-aug}
+\label{eq:EE26BTECH11219-q31-aug}
 \end{align}
 If $a = 0$, the equations are $y = b$ and $16x = 24$, which have the unique
-solution $\brak{\frac{3}{2}, b}$. So $a \ne 0$, and using \eqref{eq:row-op}
+solution $\brak{\frac{3}{2}, b}$. So $a \ne 0$, and using \eqref{eq:EE26BTECH11219-row-op}
 with $R_2 \leftarrow aR_2 - 16R_1$,
 \begin{align}
 \myvec{a & 1 & b \\ 16 & a & 24}
 \xleftrightarrow{R_2 \leftarrow aR_2 - 16R_1}
 \myvec{a & 1 & b \\ 0 & a^2 - 16 & 24a - 16b}
-\label{eq:q31-red}
+\label{eq:EE26BTECH11219-q31-red}
 \end{align}
 From \ref{fm:row-reduce}, there are infinitely many solutions only if the
-second row of \eqref{eq:q31-red} is entirely zero:
+second row of \eqref{eq:EE26BTECH11219-q31-red} is entirely zero:
 \begin{align}
 a^2 - 16 &= 0
-\label{eq:q31-c1} \\
+\label{eq:EE26BTECH11219-q31-c1} \\
 24a - 16b &= 0
-\label{eq:q31-c2}
+\label{eq:EE26BTECH11219-q31-c2}
 \end{align}
 
-\textbf{Solving \eqref{eq:q31-c1} with the characteristic equation.} Let
+\textbf{Solving \eqref{eq:EE26BTECH11219-q31-c1} with the characteristic equation.} Let
 \begin{align}
 \vec{N} = \myvec{0 & 1 \\ 16 & 0}
 \end{align}
-From \eqref{eq:chareq}, its characteristic equation is
+From \eqref{eq:EE26BTECH11219-chareq}, its characteristic equation is
 \begin{align}
 f\brak{\lambda} = \mydet{-\lambda & 1 \\ 16 & -\lambda}
 = \lambda^2 - 16 = 0 \implies \lambda = \pm 4
-\label{eq:q31-char}
+\label{eq:EE26BTECH11219-q31-char}
 \end{align}
-and from \eqref{eq:cayley}, $\vec{N}^2 - 16\vec{I} = \vec{0}$. Since
-$a^2 - 16 = f\brak{-a}$, \eqref{eq:q31-c1} holds exactly when $-a$ is a root
-of \eqref{eq:q31-char}, so $a = \pm 4$.
+and from \eqref{eq:EE26BTECH11219-cayley}, $\vec{N}^2 - 16\vec{I} = \vec{0}$. Since
+$a^2 - 16 = f\brak{-a}$, \eqref{eq:EE26BTECH11219-q31-c1} holds exactly when $-a$ is a root
+of \eqref{eq:EE26BTECH11219-q31-char}, so $a = \pm 4$.
 
-\textbf{Solving \eqref{eq:q31-c2}.} $b = \frac{24a}{16} = \frac{3a}{2}$, so
+\textbf{Solving \eqref{eq:EE26BTECH11219-q31-c2}.} $b = \frac{24a}{16} = \frac{3a}{2}$, so
 \begin{align}
 a = 4 &\implies b = 6 \\
 a = -4 &\implies b = -6
@@ -691,7 +478,7 @@ The zero row leaves $y$ free:
 \begin{align}
 x = \frac{3}{2} - \frac{1}{4}y \implies
 \vec{x} = \myvec{\frac{3}{2} \\ 0} + y\myvec{-\frac{1}{4} \\ 1}
-\label{eq:q31-sol1}
+\label{eq:EE26BTECH11219-q31-sol1}
 \end{align}
 For $a = -4$, $b = -6$,
 \begin{align}
@@ -704,7 +491,7 @@ For $a = -4$, $b = -6$,
 so
 \begin{align}
 \vec{x} = \myvec{\frac{3}{2} \\ 0} + y\myvec{\frac{1}{4} \\ 1}
-\label{eq:q31-sol2}
+\label{eq:EE26BTECH11219-q31-sol2}
 \end{align}
 Both cases have infinitely many solutions, and in both
 \begin{align}
@@ -712,7 +499,7 @@ ab = 24
 \end{align}
 
 The following code draws the solution
-lines \eqref{eq:q31-sol1} and \eqref{eq:q31-sol2} in \figref{fig:q31}.
+lines \eqref{eq:EE26BTECH11219-q31-sol1} and \eqref{eq:EE26BTECH11219-q31-sol2} in \figref{fig:EE26BTECH11219-q31}.
 \begin{lstlisting}
 codes/lines.py
 \end{lstlisting}
@@ -720,7 +507,7 @@ codes/lines.py
 \centering
 \includegraphics[width=0.85\columnwidth]{figs/lines.pdf}
 \caption{Solution lines for $\brak{a, b} = \brak{4, 6}$ and $\brak{-4, -6}$}
-\label{fig:q31}
+\label{fig:EE26BTECH11219-q31}
 \end{figure}
 
 %---------------------------------------------------------------------
@@ -737,7 +524,7 @@ The number of void merge operations among these 7 merge operations is
 \underline{\hspace{1.5cm}}. (\textit{answer in integer})
 \hfill (CS2 2026)
 
-\solution Applying \eqref{eq:merge-void} to each merge:
+\solution Applying \eqref{eq:EE26BTECH11219-merge-void} to each merge:
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|c|}
@@ -773,7 +560,7 @@ codes/merge.c
 \texttt{0xC2710000} = 1 \ \ 10000100 \ \ 11100010000000000000000
 \end{align}
 so $s = 1$, $E = 132$ and $\brak{1.f}_2 = 1.1110001_2 = 1.8828125$. From
-\eqref{eq:ieee},
+\eqref{eq:EE26BTECH11219-ieee},
 \begin{align}
 x = -1.8828125 \times 2^{132 - 127} = -60.25
 \end{align}
@@ -800,7 +587,7 @@ Jaccard coefficient between any two spanning trees of $K_n$?
   \item $\frac{1}{n-1}$
 \end{enumerate}
 \end{multicols}
-\solution From \eqref{eq:jaccard}, $J \ge 0$, with $J = 0$ when the two
+\solution From \eqref{eq:EE26BTECH11219-jaccard}, $J \ge 0$, with $J = 0$ when the two
 trees share no edge. $K_n$ has $\frac{n(n-1)}{2} \ge 2(n-1)$ edges, enough
 for two edge-disjoint spanning trees of $n - 1$ edges each, and such trees
 exist (for example, edge-disjoint Hamiltonian paths). In $K_5$,
@@ -809,7 +596,7 @@ T_1: 0 - 1 - 2 - 3 - 4, \qquad T_2: 0 - 2 - 4 - 1 - 3
 \end{align}
 share no edge.
 
-The following code enumerates all 125 spanning trees of $K_5$, finds the minimum Jaccard coefficient, and draws \figref{fig:q36}.
+The following code enumerates all 125 spanning trees of $K_5$, finds the minimum Jaccard coefficient, and draws \figref{fig:EE26BTECH11219-q36}.
 \begin{lstlisting}
 codes/spanning.py
 \end{lstlisting}
@@ -817,7 +604,7 @@ codes/spanning.py
 \centering
 \includegraphics[width=0.85\columnwidth]{figs/spanning.pdf}
 \caption{Edge-disjoint spanning trees $T_1$, $T_2$ of $K_5$}
-\label{fig:q36}
+\label{fig:EE26BTECH11219-q36}
 \end{figure}
 
 %---------------------------------------------------------------------
@@ -861,7 +648,7 @@ entries is as follows:
 \begin{align}
 T[0][k] &= T[k][0] = 1 && k = 0, 1, \dots, n \\
 T[i][j] &= 2T[i-1][j] + 3T[i][j-1] && 1 \le i, j \le n
-\label{eq:q39-rec}
+\label{eq:EE26BTECH11219-q39-rec}
 \end{align}
 Consider the following two algorithms to compute entries of $T$. Assume
 that for both the algorithms, for all $0 \le i, j \le n$, $T[i][j]$ has
@@ -890,7 +677,7 @@ algorithm $B_k$. Which one of the following statements is true?
   \item Algorithm $B_2$ is correct, but algorithm $B_1$ is incorrect
   \item Both algorithms $B_1$ and $B_2$ are incorrect
 \end{enumerate}
-\solution In \eqref{eq:q39-rec}, $T[i][j]$ needs $T[i-1][j]$ and
+\solution In \eqref{eq:EE26BTECH11219-q39-rec}, $T[i][j]$ needs $T[i-1][j]$ and
 $T[i][j-1]$, and the boundary cells are already correct.
 \begin{itemize}
   \item $B_1$ goes row by row: $T[i-1][j]$ is in the previous row and
@@ -929,7 +716,7 @@ $8$--$11$ are $10CD$ ($A = 1, B = 0$), with $C, D$ taking all values. So
 \begin{align}
 F = A'B' + AB' = B'
 \end{align}
-from \eqref{eq:bool-comb}.
+from \eqref{eq:EE26BTECH11219-bool-comb}.
 
 The following code checks every option against the truth table.
 \begin{lstlisting}
@@ -951,7 +738,7 @@ transmission?
   \item $100$
 \end{enumerate}
 \end{multicols}
-\solution The generator has degree $r = 3$. From \eqref{eq:crc}, append
+\solution The generator has degree $r = 3$. From \eqref{eq:EE26BTECH11219-crc}, append
 three zeros and divide by $1001$ modulo 2:
 \par\medskip\noindent\begin{minipage}{\linewidth}
 \begin{lstlisting}
@@ -1064,7 +851,7 @@ to be generated as an outcome of the execution of these three processes?
   \item \texttt{***\$\#\#\#}
 \end{enumerate}
 \end{multicols}
-\solution From \eqref{eq:sem-wait} and \eqref{eq:sem-signal}, $A$ gives
+\solution From \eqref{eq:EE26BTECH11219-sem-wait} and \eqref{eq:EE26BTECH11219-sem-signal}, $A$ gives
 mutual exclusion, so the second process to enter prints \texttt{\$} right
 after its \texttt{*}, before releasing $A$. Every output therefore starts
 with \texttt{**\$}, which rules out iv). \texttt{Signal(B)} after
@@ -1079,7 +866,7 @@ codes/semaphore.py
 \end{lstlisting}
 
 %---------------------------------------------------------------------
-\item Consider the digital circuit shown in \figref{fig:q59-ckt} with two
+\item Consider the digital circuit shown in \figref{fig:EE26BTECH11219-q59-ckt} with two
 input lines A and B, two select lines S0 and S1, and an output line Y. The
 blocks Q and M represent active high 2:4 decoder and 4-to-1 multiplexer,
 respectively. Out of 16 possible input combinations, the number of
@@ -1114,9 +901,9 @@ combinations that produce Y=1 is \underline{\hspace{1.5cm}}.
   \draw[->] (6.5,1.2) -- (7.8,1.2) node[right] {Y};
 \end{tikzpicture}
 \caption{Decoder and multiplexer circuit}
-\label{fig:q59-ckt}
+\label{fig:EE26BTECH11219-q59-ckt}
 \end{figure}
-\solution From \eqref{eq:decoder} and \eqref{eq:mux}, with $I_0 = D_0$,
+\solution From \eqref{eq:EE26BTECH11219-decoder} and \eqref{eq:EE26BTECH11219-mux}, with $I_0 = D_0$,
 $I_1 = 0$, $I_2 = 1$, $I_3 = D_3$,
 \begin{align}
 Y = S_1'S_0'\,A'B' + S_1 S_0' + S_1 S_0\,AB
@@ -1163,7 +950,7 @@ The output of this program is \underline{\hspace{1.5cm}}.
 \textit{Note:} Assume that the program compiles and runs successfully.
 \hfill (CS2 2026)
 
-\solution Using \eqref{eq:deref} for \texttt{a=*(\&b)}:
+\solution Using \eqref{eq:EE26BTECH11219-deref} for \texttt{a=*(\&b)}:
 \begin{table}[H]
 \centering
 \begin{tabular}{|l|c|c|c|c|}
@@ -1233,7 +1020,7 @@ determinant of 2A is \underline{\hspace{1.5cm}}. (\textit{answer in
 integer})
 \hfill (CS2 2026)
 
-\solution From \eqref{eq:det-scale},
+\solution From \eqref{eq:EE26BTECH11219-det-scale},
 \begin{align}
 \det\brak{2\vec{A}} = 2^4 \times 3 = 48
 \end{align}
@@ -1260,10 +1047,10 @@ S_1 &= X_2 + X_4 + X_6 && \text{(heads among tosses 2, 4, 6)} \\
 S_2 &= X_1 + X_2 + X_3 + X_5 && \text{(heads among tosses 1, 2, 3, 5)}
 \end{align}
 Then $E_1 = \cbrak{S_1 \ge 2}$ and $E_2 = \cbrak{S_2 = 2}$. From
-\eqref{eq:cond-prob},
+\eqref{eq:EE26BTECH11219-cond-prob},
 \begin{align}
 \pr{E_1 \mid E_2} = \frac{\pr{S_1 \ge 2,\ S_2 = 2}}{\pr{S_2 = 2}}
-\label{eq:q63-cond}
+\label{eq:EE26BTECH11219-q63-cond}
 \end{align}
 
 \textbf{Joint Z-transform.} Each toss adds to $S_1$, $S_2$ or both:
@@ -1282,18 +1069,18 @@ Then $E_1 = \cbrak{S_1 \ge 2}$ and $E_2 = \cbrak{S_2 = 2}$. From
 \caption{Contribution of each toss}
 \label{tab:q63-tosses}
 \end{table}
-using \eqref{eq:ztrans-bern} for each toss. The tosses are independent, so
-from \eqref{eq:ztrans-joint-prod},
+using \eqref{eq:EE26BTECH11219-ztrans-bern} for each toss. The tosses are independent, so
+from \eqref{eq:EE26BTECH11219-ztrans-joint-prod},
 \begin{align}
 M_{S_1,S_2}\brak{z_1, z_2}
 = \brak{\frac{1 + z_1^{-1} z_2^{-1}}{2}}
 \brak{\frac{1 + z_1^{-1}}{2}}^{2}
 \brak{\frac{1 + z_2^{-1}}{2}}^{3}
-\label{eq:q63-M}
+\label{eq:EE26BTECH11219-q63-M}
 \end{align}
 
-\textbf{Extracting $S_2 = 2$.} From \eqref{eq:ztrans-joint}, the terms of
-\eqref{eq:q63-M} containing $z_2^{-2}$ give $\pr{S_1 = k, S_2 = 2}$. Expanding
+\textbf{Extracting $S_2 = 2$.} From \eqref{eq:EE26BTECH11219-ztrans-joint}, the terms of
+\eqref{eq:EE26BTECH11219-q63-M} containing $z_2^{-2}$ give $\pr{S_1 = k, S_2 = 2}$. Expanding
 \begin{align}
 \brak{\frac{1 + z_2^{-1}}{2}}^{3}
 = \frac{1}{8}\brak{1 + 3z_2^{-1} + 3z_2^{-2} + z_2^{-3}}
@@ -1313,10 +1100,10 @@ G\brak{z_1} &= \brak{\frac{1}{2}\cdot\frac{3}{8}
 = \frac{3}{64}\brak{1 + z_1^{-1}}^{3} \\
 &= \frac{3}{64}\brak{1 + 3z_1^{-1} + 3z_1^{-2} + z_1^{-3}}
 = \sum_{k=0}^{3} \pr{S_1 = k, S_2 = 2}\, z_1^{-k}
-\label{eq:q63-G}
+\label{eq:EE26BTECH11219-q63-G}
 \end{align}
 
-\textbf{Result.} Setting $z_1 = 1$ in \eqref{eq:q63-G} adds all the
+\textbf{Result.} Setting $z_1 = 1$ in \eqref{eq:EE26BTECH11219-q63-G} adds all the
 coefficients:
 \begin{align}
 \pr{S_2 = 2} = G(1) = \frac{3}{64}\cdot 8 = \frac{3}{8}
@@ -1325,15 +1112,15 @@ and the coefficients of $z_1^{-2}$ and $z_1^{-3}$ give
 \begin{align}
 \pr{S_1 \ge 2,\ S_2 = 2} = \frac{3}{64}\brak{3 + 1} = \frac{3}{16}
 \end{align}
-Substituting in \eqref{eq:q63-cond},
+Substituting in \eqref{eq:EE26BTECH11219-q63-cond},
 \begin{align}
 \pr{E_1 \mid E_2} = \frac{3/16}{3/8} = \frac{1}{2} = 0.5
 \end{align}
 Note that $\frac{G\brak{z_1}}{G(1)} = \brak{\frac{1 + z_1^{-1}}{2}}^{3}$:
 given $E_2$, $S_1$ has the binomial$\brak{3, \frac{1}{2}}$ PMF of
-\eqref{eq:binom-pmf}, as if toss 2 were still a fair coin.
+\eqref{eq:EE26BTECH11213-pmf-bern}, as if toss 2 were still a fair coin.
 
-The following code computes the joint Z-transform \eqref{eq:q63-M} as a coefficient array, extracts $G\brak{z_1}$, and checks the result by simulation in \figref{fig:q63}, where $K = S_1$ given $E_2$.
+The following code computes the joint Z-transform \eqref{eq:EE26BTECH11219-q63-M} as a coefficient array, extracts $G\brak{z_1}$, and checks the result by simulation in \figref{fig:EE26BTECH11219-q63}, where $K = S_1$ given $E_2$.
 \begin{lstlisting}
 codes/coins.py
 \end{lstlisting}
@@ -1341,7 +1128,7 @@ codes/coins.py
 \centering
 \includegraphics[width=0.85\columnwidth]{figs/coins.pdf}
 \caption{PMF of $K$ given $E_2$}
-\label{fig:q63}
+\label{fig:EE26BTECH11219-q63}
 \end{figure}
 
 %---------------------------------------------------------------------
@@ -1352,7 +1139,7 @@ $f(r)$ is equal to 0. The number of points in $(0,1)$ at which $f$ is
 discontinuous is \underline{\hspace{1.5cm}}. (\textit{answer in integer})
 \hfill (CS2 2026)
 
-\solution From \eqref{eq:digit2}, $f$ is constant on each
+\solution From \eqref{eq:EE26BTECH11219-digit2}, $f$ is constant on each
 $\left[\frac{k}{100}, \frac{k+1}{100}\right)$, so it can only jump at
 $r = \frac{k}{100}$, $k = 1, \dots, 99$, where the digit changes from
 $d - 1$ to $d = k \bmod 10$ (from $9$ to $0$ when $d = 0$).
@@ -1373,7 +1160,7 @@ $f$ jumps when $k \bmod 10 \in \cbrak{2, 4, 6, 8}$, which happens
 $4 \times 10 = 40$ times for $k = 1, \dots, 99$. So $f$ has $40$ points of
 discontinuity.
 
-The following code counts the jumps and plots $f$ in \figref{fig:q64}.
+The following code counts the jumps and plots $f$ in \figref{fig:EE26BTECH11219-q64}.
 \begin{lstlisting}
 codes/digit.py
 \end{lstlisting}
@@ -1381,7 +1168,7 @@ codes/digit.py
 \centering
 \includegraphics[width=0.85\columnwidth]{figs/digit.pdf}
 \caption{$f(r)$ near the start of $(0, 1)$}
-\label{fig:q64}
+\label{fig:EE26BTECH11219-q64}
 \end{figure}
 
 \end{enumerate}

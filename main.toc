@@ -1,14 +1,18 @@
 \contentsline {section}{\numberline {1}AE 2026}{4}{section.1}%
 \contentsline {subsection}{\numberline {1.1}Formulae}{4}{subsection.1.1}%
-\contentsline {section}{\numberline {2}BT 2025}{17}{section.2}%
-\contentsline {subsection}{\numberline {2.1}Formulae}{17}{subsection.2.1}%
-\contentsline {section}{\numberline {3}AG 2025}{21}{section.3}%
-\contentsline {subsection}{\numberline {3.1}Formulae}{21}{subsection.3.1}%
-\contentsline {section}{\numberline {4}CE-2 2025}{23}{section.4}%
-\contentsline {subsection}{\numberline {4.1}Formulae}{23}{subsection.4.1}%
-\contentsline {section}{\numberline {5}BM 2025}{23}{section.5}%
-\contentsline {subsection}{\numberline {5.1}Formulae}{23}{subsection.5.1}%
-\contentsline {subsection}{\numberline {5.2}Solved Questions}{36}{subsection.5.2}%
-\contentsline {section}{\numberline {6}CS-2 2025}{49}{section.6}%
-\contentsline {subsection}{\numberline {6.1}Formulae}{49}{subsection.6.1}%
-\contentsline {subsection}{\numberline {6.2}Problems}{54}{subsection.6.2}%
+\contentsline {subsection}{\numberline {1.2}Problems}{17}{subsection.1.2}%
+\contentsline {section}{\numberline {2}BT 2025}{27}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Formulae}{27}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Problems}{32}{subsection.2.2}%
+\contentsline {section}{\numberline {3}AG 2025}{47}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Formulae}{47}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Problems}{49}{subsection.3.2}%
+\contentsline {section}{\numberline {4}CE-2 2025}{53}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Formulae}{53}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Problems}{54}{subsection.4.2}%
+\contentsline {section}{\numberline {5}BM 2025}{63}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Formulae}{63}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Problems}{76}{subsection.5.2}%
+\contentsline {section}{\numberline {6}CS-2 2025}{89}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Formulae}{89}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Problems}{94}{subsection.6.2}%

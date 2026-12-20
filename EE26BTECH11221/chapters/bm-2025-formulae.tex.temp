@@ -45,7 +45,7 @@ the transfer function is given by
 	\begin{figure}[H]
   \centering
   \resizebox{0.75\columnwidth}{!}{%
-	  \input{figs/unity_feedback.tex}
+	  \input{EE26BTECH11221/figs/unity_feedback.tex}
   }
   \caption{Unity feedback}
   \label{fig:EE26BTECH11221-unity-feedback}
@@ -95,7 +95,7 @@ Codes/bm10.py
 \end{lstlisting}
 \begin{figure}[H]
     \centering
-    \includegraphics[width=1\textwidth]{figs/bm10.png}
+    \includegraphics[width=1\textwidth]{EE26BTECH11221/figs/bm10.png}
     \caption{Plot of x(t) vs time}
     \label{fig:EE26BTECH11221-sampling}
 \end{figure}
@@ -184,7 +184,7 @@ E(X)&=Np\\
 	\begin{figure}[H]
   \centering
   \resizebox{0.75\columnwidth}{!}{%
-	  \input{figs/ckt.tex}
+	  \input{EE26BTECH11221/figs/ckt.tex}
   }
   \caption{Steady state analysis.}
   \label{fig:EE26BTECH11221-ckt}
@@ -230,7 +230,7 @@ Codes/bm14.py
 \end{lstlisting}
 \begin{figure}[H]
     \centering
-    \includegraphics[width=1\textwidth]{figs/bm14.png}
+    \includegraphics[width=1\textwidth]{EE26BTECH11221/figs/bm14.png}
     \caption{Magnitude and Phase.}
     \label{fig:eq:EE26BTECH11221-impedance}
 \end{figure}
@@ -245,7 +245,7 @@ Codes/bm14.py
 	\begin{figure}[H]
   \centering
   \resizebox{0.75\columnwidth}{!}{%
-	  \input{figs/lin.tex}
+	  \input{EE26BTECH11221/figs/lin.tex}
   }
   \caption{Linearity and Causality}
   \label{fig:EE26BTECH11221-lin-cause}
@@ -361,7 +361,7 @@ Codes/bm17a.py
 \end{lstlisting}
 \begin{figure}[H]
     \centering
-    \includegraphics[width=1\textwidth]{figs/bm17a.png}
+    \includegraphics[width=1\textwidth]{EE26BTECH11221/figs/bm17a.png}
     \caption{Convolution}
 	\label{eq:EE26BTECH11221-conv}
 \end{figure}
@@ -438,25 +438,7 @@ x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)}. \label{raphson}
 \end{align}
 
 % =========================================================
-\item Logarithmic Decay Model
-
-For a quantity that decays logarithmically with time,
-
-\begin{align}
-\sigma(t)=\sigma_0-k\ln(t),\qquad t\ge 1,
-\end{align}
-
-the difference between two times $t_1,t_2$ eliminates the unknown
-constant $\sigma_0$:
-
-\begin{align}
-\sigma(t_2)-\sigma(t_1)&=-k\left[\ln(t_2)-\ln(t_1)\right]\\
-&=-k\ln\!\left(\frac{t_2}{t_1}\right). \label{decay}
-\end{align}
-
-
-% =========================================================
-\item [Gaussian (Normal) Function]
+\item Gaussian (Normal) Function
 $X\sim\mathcal{N}(\mu,\sigma^{2})$, if 
 \begin{align} 
 	\label{eq:EE26BTECH11221-gaussian}
@@ -469,9 +451,7 @@ p_X(x)=\frac{1}{\sigma\sqrt{2\pi}}\,
 %\phi(z)=\frac{1}{\sqrt{2\pi}}\,e^{-z^{2}/2},
 %\qquad z=\frac{x-\mu}{\sigma}.
 %\end{align}
-
 The function is symmetric about $x=\mu$, and satisfies
-
 \begin{align}
 \int_{-\infty}^{\infty}f(x)\,dx=1,
 \qquad
@@ -684,16 +664,16 @@ d).
 % QUESTION 19
 % =========================================================
 \item (Opamp) What is the output voltage $V_{\text{out}}$ for the circuit shown below in
-  \figref{fig:opamp-lin}? 
+  \figref{fig:EE26BTECH11221opamp-lin}? 
 
   \hfill(BM 2025)
 	\begin{figure}[H]
   \centering
   \resizebox{0.75\columnwidth}{!}{%
-	  \input{figs/opamp-lin.tex}
+	  \input{EE26BTECH11221/figs/opamp-lin.tex}
   }
   \caption{}
-  \label{fig:opamp-lin}
+  \label{fig:EE26BTECH11221opamp-lin}
 \end{figure}
 % =========================================================
 % SOLUTION
@@ -710,7 +690,7 @@ Node analysis at $V_-$ yields
 \frac{V_1 - V_-}{R_1} + \frac{V_2 - V_-}{R_2} + \frac{V_3 - V_-}{R_3} + \frac{V_{\text{out}} - V_-}{R_f} = 0
 \\
 \implies V_{\text{out}} = \frac{-\left( \frac{V_1}{R_1} + \frac{V_2}{R_2} + \frac{V_3}{R_3} \right)}{\frac{1}{R_f} + \frac{1}{A} \left( \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3} + \frac{1}{R_f} \right)}
-  \label{eq:opamp-lin}
+  \label{eq:EE26BTECH11221-opamp-lin}
 \end{align}
 upon substituting $V_- = -\frac{V_{\text{out}}}{A}$ and simplifying.
 \begin{align}
@@ -718,7 +698,7 @@ upon substituting $V_- = -\frac{V_{\text{out}}}{A}$ and simplifying.
 V_{\text{out}} = -R_f \left( \frac{V_1}{R_1} + \frac{V_2}{R_2} + \frac{V_3}{R_3} \right)
 \end{align}
 %
-upon substituting in  \eqref{eq:opamp-lin} and some algebra.
+upon substituting in  \eqref{eq:EE26BTECH11221-opamp-lin} and some algebra.
 Substituting numerical values,
 \begin{align}
 V_{\text{out}} = -10 \left( \frac{2}{5} + \frac{2}{4} + \frac{1}{2} \right) 
@@ -730,17 +710,17 @@ V_{\text{out}} = -10 \left( \frac{2}{5} + \frac{2}{4} + \frac{1}{2} \right)
  
 
 \item (Wien Bridge Oscillator) The frequency of the oscillator circuit shown in 
-  \figref{fig:opamp-wien}
+  \figref{fig:EE26BTECH11221opamp-wien}
 below is \rule{2cm}{0.04mm} $\text{kHz}$. 
 Given: $R = 1\text{ k}\Omega$; $R_1 = 2\text{ k}\Omega$; $R_2 = 6\text{ k}\Omega$; $C = 0.1\ \mu\text{F}$
 \hfill  (BM 2025)
 \begin{figure}[H]
   \centering
   \resizebox{0.75\columnwidth}{!}{%
-	  \input{figs/opamp-wien.tex}
+	  \input{EE26BTECH11221/figs/opamp-wien.tex}
   }
   \caption{}
-  \label{fig:opamp-wien}
+  \label{fig:EE26BTECH11221opamp-wien}
 \end{figure}
 % =========================================================
 % SOLUTION

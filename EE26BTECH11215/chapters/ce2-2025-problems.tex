@@ -117,7 +117,7 @@ The following code generates
 \CodeRef{codes/ce2q5/ce2q5.py}
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.5\columnwidth]{figs/piechart.png}
+    \includegraphics[width=0.5\columnwidth]{EE26BTECH11215/figs/piechart.png}
     \caption{Pie chart representing ball distribution.}
     \label{fig:ce2q5_pie}
 \end{figure}
@@ -180,7 +180,7 @@ generates
     \figref{fig:ce2q10}.
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.8\columnwidth]{figs/village_triangle.png}
+    \includegraphics[width=0.8\columnwidth]{EE26BTECH11215/figs/village_triangle.png}
     \caption{Triangle $PQR$ geometry and altitude from $P$ to $QR$.}
     \label{fig:ce2q10}
 \end{figure}
@@ -253,7 +253,7 @@ options.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.99\columnwidth]{figs/ce2q14.png}
+    \includegraphics[width=0.99\columnwidth]{EE26BTECH11215/figs/ce2q14.png}
     \caption{Pin-jointed truss for Q14.}
     \label{fig:ce2q14}
 \end{figure}
@@ -292,12 +292,12 @@ For each bottom-chord joint located at position $x_i$ ($i \in \{A, D, G, I, L, O
 \setcounter{table}{-1}
 \begin{table}[H]
 	\centering
-	\input{tables/ce2q14/ce2q14.tex}
+	\input{EE26BTECH11215/tables/ce2q14/ce2q14.tex}
 	\caption{Tensile values at joints}
 	\label{tab:tensileValuesAtLoad}
 \end{table}
 
-\CodeRef{tables/ce2q14/ce2q14.tex}
+\CodeRef{EE26BTECH11215/tables/ce2q14/ce2q14.tex}
 
 For the member $G-I$, the influence ordinates are positive and vary linearly
 between consecutive panel points. The maximum ordinate occurs at joint $G$,
@@ -308,7 +308,7 @@ with its peak at $G$.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=1\columnwidth]{figs/influence_line_graph.png}
+    \includegraphics[width=1\columnwidth]{EE26BTECH11215/figs/influence_line_graph.png}
     \caption{Influence line graph}
     \label{fig:ce2q14_influence}
 \end{figure}
@@ -469,7 +469,7 @@ Hence, the correct option is (C).
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\columnwidth]{figs/cantilever_deflection.png}
+    \includegraphics[width=0.95\columnwidth]{EE26BTECH11215/figs/cantilever_deflection.png}
     \caption{Propped cantilever and support settlement.}
     \label{fig:ce2q38}
 \end{figure}
@@ -509,7 +509,7 @@ The following code verifies the result and generates
 \CodeRef{codes/ce2q44/ce2q44.py}
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.86\columnwidth]{figs/cubic.png}
+    \includegraphics[width=0.86\columnwidth]{EE26BTECH11215/figs/cubic.png}
     \caption{Graph of the cubic function.}
     \label{fig:cubic}
 \end{figure}
@@ -559,7 +559,7 @@ identified. Which of the following options is/are zero-force members?
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=1\columnwidth]{figs/ce2q46.png}
+    \includegraphics[width=1\columnwidth]{EE26BTECH11215/figs/ce2q46.png}
     \caption{Truss diagram for identifying zero-force members in Q46.}
     \label{fig:ce2q46}
 \end{figure}
@@ -613,12 +613,12 @@ Atomic weights: $C=12$, $H=1$, $O=16$, $N=14$
 \setcounter{table}{0}
 \begin{table}[H]
 	\centering
-	\input{tables/ce2q49/ce2q49.tex}
+	\input{EE26BTECH11215/tables/ce2q49/ce2q49.tex}
 	\caption{Given Values}
 	\label{tab:Given_values}
 \end{table}
 
-\CodeRef{tables/ce2q49/ce2q49.tex}
+\CodeRef{EE26BTECH11215/tables/ce2q49/ce2q49.tex}
 \hfill (CE2~2025)
 
 \begin{multicols}{4}\begin{enumerate}
@@ -723,12 +723,12 @@ The standard deviation of the random variable is \underline{\hspace{2cm}}
 %\setcounter{table}{1}
 \begin{table}[H]
 	\centering
-	\input{tables/ce2q51/ce2q51.tex}
+	\input{EE26BTECH11215/tables/ce2q51/ce2q51.tex}
 	\caption{Probability table}
 	\label{tab:Probability_table}
 \end{table}
 
-%\CodeRef{tables/ce2q51/ce2q51.tex}
+%\CodeRef{EE26BTECH11215/tables/ce2q51/ce2q51.tex}
 %
 \solution
 		From \eqref{eq:discrete_mean},
@@ -750,17 +750,26 @@ Hence, from
 The following code verifies the result.
 \CodeRef{codes/ce2q51/ce2q51.py}
 %
+
+
 \item
 The figure shows a network diagram for a construction project. The activities
 $A$, $B$, $C$, $D$, $E$, and $F$ are represented by arrows and their durations
-are shown in the figure.
-
+are shown in 
+    \figref{fig:ce2q53_PERT}.
 The total float available for the activity $E$ in day(s) is equal to
 \underline{\hspace{2cm}} (round off to the nearest integer).
 \hfill (CE2~2025)
 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\columnwidth]{EE26BTECH11215/figs/network_diagram.png}
+    \caption{PERT diagram.}
+    \label{fig:ce2q53_PERT}
+\end{figure}
+
 \solution
-Let $x_i$ denote the occurrence time of event $i$ and define
+Let $x_i$ denote the occurrence time of milestone $i$. Define the state vector as
 \begin{align}
 \vec{x}
 =
@@ -769,13 +778,13 @@ x_1&x_2&x_3&x_4&x_5
 }^{\top}.
 \end{align}
 
-For an activity from event $i$ to event $j$ with duration $d_{ij}$,
+For an activity from milestone $i$ to milestone $j$ with duration $d_{ij}$,
 the precedence constraint is
 \begin{align}
 x_j-x_i\ge d_{ij}.
 \end{align}
 
-For the given network,
+For the given network, the constraints are:
 \begin{align}
 x_2-x_1&\ge3, &
 x_3-x_1&\ge5,\\
@@ -809,9 +818,11 @@ where
 }^{\top}.
 \end{align}
 
-The project starts at event 1, hence $x_1=0$.
+The project starts at milestone 1, hence $x_1=0$.
 
-The forward-time optimization problem is therefore
+We perform the forward pass. Here, $x_i^{\,E}$ denotes the earliest time to reach milestone $i$ (the earliest possible time a milestone can be attained based on prerequisite activities).
+
+The forward-time optimization problem is:
 \begin{align}
 \begin{aligned}
 \underset{\vec{x}}{\operatorname{minimize}}\quad
@@ -822,6 +833,52 @@ The forward-time optimization problem is therefore
 \end{aligned}
 \end{align}
 
+Substituting $x_1 = 0$ and $x_5 = x_5^{\,E}$ into the matrix system $\vec{B}\vec{x} \ge \vec{d}$ yields:
+\begin{align}
+\myvec{
+-1 & 1 & 0 & 0 & 0 \\
+-1 & 0 & 1 & 0 & 0 \\
+0 & -1 & 0 & 1 & 0 \\
+0 & 0 & -1 & 1 & 0 \\
+0 & 0 & 0 & -1 & 1 \\
+0 & 0 & -1 & 0 & 1
+}
+\myvec{
+0 \\
+x_2 \\
+x_3 \\
+x_4 \\
+x_5^{\,E}
+}
+&\ge
+\myvec{
+3 \\
+5 \\
+5 \\
+2 \\
+4 \\
+8
+}
+\implies 
+\myvec{
+x_2 - 0 \\
+x_3 - 0 \\
+x_4 - x_2 \\
+x_4 - x_3 \\
+x_5^{\,E} - x_4 \\
+x_5^{\,E} - x_3
+}
+\ge
+\myvec{
+3 \\
+5 \\
+5 \\
+2 \\
+4 \\
+8
+}.
+\end{align}
+
 The optimal solution is
 \begin{align}
 \vec{x}^{\,E}
@@ -830,31 +887,60 @@ The optimal solution is
 0&3&5&8&13
 }^{\top},
 \end{align}
-so that $E_4=8$ and $T=E_5=13$ days.
+so that $x_4^E=8$ (the earliest time to reach milestone 4) and total project duration $T = x_5^E = 13$ days.
 
-For the backward pass, the latest feasible occurrence time of event 4 is
+
+Working backwards, the latest permissible time for a milestone
+is determined by the minimum of the latest permissible times
+imposed by its outgoing activities. Therefore,
+
+\[
+x_i^L=\min_{j\in S(i)}(x_j^L-d_{ij}),
+\]
+
+where $S(i)$ denotes the set of successor milestones of
+milestone $i$.
+
+For milestone 4, there is only one outgoing activity,
+namely E ($4\rightarrow5$), with a duration of 4 days.
+Consequently,
+
+\begin{align}
+x_4^L &= x_5^L-d_E\\
+      &=13-4\\
+      &=\boxed{9}.
+\end{align}
+
+Similarly, for the remaining milestones:
+
+\begin{align*}
+x_3^L &= \min(x_4^L-2,\;x_5^L-8)\\
+      &=\min(7,5)=5,\\[6pt]
+x_2^L &=x_4^L-5=9-5=4,\\[6pt]
+x_1^L &=\min(x_2^L-3,\;x_3^L-5)\\
+      &=\min(1,0)=0.
+\end{align*}
+
+Hence, the latest milestone times are
+
+\begin{align}
+\mathbf{x}^L=(0,\;4,\;5,\;9,\;13)^T.
+\end{align}
+
+
+For the backward pass, the latest time to reach milestone 4 is:
 \begin{align}
 x_4^{\,L}=9.
 \end{align}
 
-For activity $E:4\rightarrow5$, with duration $d_E=4$ days,
-the latest start time is
-\begin{align}
-LST_E=L_5-d_E=13-4=9.
-\end{align}
 
-Therefore, the total float is
+Therefore, the float (defined as the amount of time an activity can be delayed without extending the total project duration) is:
 \begin{align}
 TF_E
-&=LST_E-EST_E=9-8=1\text{ day}.
+&=x_4^L-x_4^E=9-8=1\text{ day}.
 \end{align}
 
-Hence, the total float available for activity $E$ is
-\begin{align}
-\boxed{1}.
-\end{align}
 
 \CodeRef{codes/ce2q53/ce2q53.py}
-
 \end{enumerate}
 
