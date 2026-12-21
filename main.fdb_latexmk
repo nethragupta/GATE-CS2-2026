@@ -1,11 +1,11 @@
 # Fdb version 4
-["makeindex main.idx"] 1795756833.98523 "main.idx" "main.ind" "main" 1797829793.11468 0
-  "main.idx" 1797829781 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+["makeindex main.idx"] 1795756833.98523 "main.idx" "main.ind" "main" 1797847323.5276 0
+  "main.idx" 1797847312 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
   (generated)
   "main.ilg"
   "main.ind"
   (rewritten before read)
-["pdflatex"] 1797829778.11061 "main.tex" "main.pdf" "main" 1797829793.11715 0
+["pdflatex"] 1797847309.28813 "main.tex" "main.pdf" "main" 1797847323.5284 0
   "/data/data/com.termux/files/usr/share/texlive/2026.0/texmf-dist/web2c/texmf.cnf" 1789653563 43838 788b409ca7f6d70214933fbc221adf76 ""
   "/data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc" 1165713224 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -361,8 +361,8 @@
   "EE26BTECH11208/figs/Euler.png" 1793879391 26077 7b3910267735ff0f6b523b60770c52c3 ""
   "EE26BTECH11208/figs/limitplot.png" 1793879392 28821 242e842ffadc7dcf34167b6dcc541f0e ""
   "EE26BTECH11208/figs/rson.png" 1793879392 24844 eefe7c0c7c1d19a2432ec02053c20445 ""
-  "EE26BTECH11213/chapters/bt-2025-formulae.tex" 1796043154 13026 44604c962159ec8341b9ee09e81d00e2 ""
-  "EE26BTECH11213/chapters/bt-2025-problems.tex" 1797765993 26256 24a5bb33371ab14292ad7b92860968b9 ""
+  "EE26BTECH11213/chapters/bt-2025-formulae.tex" 1797847306 14983 61a41fa4cf6dfea71424d57b5d72ea15 ""
+  "EE26BTECH11213/chapters/bt-2025-problems.tex" 1797843051 22356 906ed3f3c63a0694ddffc3f00e9160f8 ""
   "EE26BTECH11213/figs/bac.pdf" 1792473020 18629 9c11487be913d59e2103a658e17566cc ""
   "EE26BTECH11213/figs/bt34_plot.pdf" 1793879392 16140 ea3ab4c81b79f502f1f910b0cd3056c9 ""
   "EE26BTECH11213/figs/circleintersect.pdf" 1793879392 15944 bfeff7cb2f58393c71ea5ba35292fd74 ""
@@ -399,7 +399,7 @@
   "EE26BTECH11221/figs/unity_feedback-second.tex" 1793879393 1004 5ac6f4b0e6fd4568427b8896eadedc49 ""
   "EE26BTECH11221/figs/unity_feedback.tex" 1793879393 1021 82ffeffbcc16377c1200abac04ca8410 ""
   "IEEEtran.cls" 1793017187 281957 5b2e4fa15b0f7eabb840ebf67df4c0f7 ""
-  "chapters/cs2-2026.tex" 1797829772 41210 542dc8ec594073c905bb986665abde3d ""
+  "chapters/cs2-2026.tex" 1797829850 41178 f44a08f68063b391975eec9c318a4686 ""
   "chapters/cs2-2026_formulae.tex" 1796030012 14785 7ba6c9fc93b7ba8ea9059297c7e5ffa5 ""
   "figs/coins.pdf" 1793017187 20588 07dc617ff8a261458d725cc9d9b5e67a ""
   "figs/digit.pdf" 1793017187 17421 02b7bb4bc281a57cb4c4e04eabd5e409 ""
@@ -412,11 +412,11 @@
   "figs/spanning.pdf" 1793017187 8474 38dd0bc750b8c118f77ed389b93f7c0c ""
   "gvv-book.sty" 1793879393 2390 7e3aba23f6a80eaa09e6b6d2efe20895 ""
   "gvv.sty" 1793879393 4744 c48d38ade5e13b1afedcd503e579e5a3 ""
-  "main.aux" 1797829792 38068 047e548fe773565a0d2d409c4edeb722 "pdflatex"
+  "main.aux" 1797847323 38063 aa1791a24e2e7cd22950e6b22118e8fb "pdflatex"
   "main.ind" 1795756834 0 d41d8cd98f00b204e9800998ecf8427e "makeindex main.idx"
-  "main.out" 1797829792 1679 72c637d2244c32cd915000ffa796051d "pdflatex"
+  "main.out" 1797847323 1679 72c637d2244c32cd915000ffa796051d "pdflatex"
   "main.tex" 1797766990 9300 cb5cde9c13c24029bca77d9ca1838923 ""
-  "main.toc" 1797829792 1286 89b3fc25e84d5e4de9ff200c8821a3a9 "pdflatex"
+  "main.toc" 1797847323 1286 bc6549a4eb48f81be2b5a448bf385f51 "pdflatex"
   (generated)
   "main.aux"
   "main.idx"

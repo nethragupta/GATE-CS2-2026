@@ -279,13 +279,69 @@ For any scalar constant $\alpha$,
 \alpha^n u\brak{n}\system{Z}\frac{1}{1 - \alpha z^{-1}}, \quad \abs{z} > \abs{\alpha} \label{eq:EE26BTECH11213-z_inv_exponential}
 \end{align}
 %
-\iffalse
-\item (Trace of a Matrix)
-Let $\vec{A} \in \mathbb{R}^{n \times n}$ be a square matrix with eigenvalues $\lambda_1, \lambda_2, \dots, \lambda_n$.  Then,
+\item The unilateral (one-sided) Z-transform of $x\brak{n}$ is defined as
 \begin{align}
-\sum_{i=1}^n \lambda_i = \sum_{i=1}^n a_{ii} = \operatorname{tr}\brak{\vec{A}} \label{eq:EE26BTECH11213-sum_eigenvalues_trace}
+X^+\brak{z} = \mathcal{Z}^+\brak{x\brak{n}} = \sum_{n=0}^{\infty} x\brak{n} z^{-n} 
+\label{eq:EE26BTECH11213-unilateral_z_def}
 \end{align}
+\item 
+\begin{align}
+	x\brak{n-1} \system{Z^{+}}
+=  x(-1) + z^{-1}  X^+\brak{z} 
+\label{eq:EE26BTECH11213-z_advance_prop}
+\end{align}
+From \eqref{eq:EE26BTECH11213-unilateral_z_def},
+\begin{align}
+\mathcal{Z}^+\brak{x\brak{n-1}} &= \sum_{n=0}^{\infty} x\brak{n-1} z^{-n} 
+= x(-1)+\sum_{n=1}^{\infty} x\brak{n-1} z^{-n} \\
+&=  x(-1) + z^{-1}\sum_{n=0}^{\infty} x\brak{n} z^{-n} 
+\end{align}
+%
+yielding \eqref{eq:EE26BTECH11213-z_advance_prop}.
+\item Let $a_0 = 0$ and define $a_n = \frac{1}{2}\brak{1 + a_{n-1}}$ for all positive integers $n \ge 1$.
+The least value of $n$ for which $\abs{1 - a_n} < \frac{1}{2^{10}}$ is \underline{\hspace{2cm}}. 
+\hfill (GATE~BT~2025)
+\\
 \solution
-\fi
-%\item (Eigenvalues and Determinant)
+The given recurrence relation can be expressed as
+\begin{align}
+x\brak{n} - \frac{1}{2} x\brak{n-1} = \frac{1}{2} u\brak{n-1}
+\label{eq:EE26BTECH11213-diff_eq_causal}
+\end{align}
+Applying the unilateral Z-transform  in the above,
+\begin{align}
+X^+\brak{z} - \frac{1}{2}\sbrak{x(-1) + z^{-1}  X^+\brak{z} } 
+&= \frac{1}{2}\brak{\frac{z^{-1}}{1 - z^{-1}}}
+\\
+	\implies \brak{1 - \frac{1}{2} z^{-1}} X^+\brak{z} &= \frac{\frac{1}{2} z^{-1}}{1 - z^{-1}}
+\end{align}
+yielding
+\begin{align}
+	X^+\brak{z} &= \frac{\frac{1}{2} z^{-1}}{\brak{1 - z^{-1}}\brak{1 - \frac{1}{2} z^{-1}}}, \quad \abs{z} > 1
+\\
+ &= \frac{1}{1 - z^{-1}} - \frac{1}{1 - \frac{1}{2} z^{-1}}
+\end{align}
+From \eqref{eq:EE26BTECH11213-z_step_transform} and \eqref{eq:EE26BTECH11213-z_inv_exponential},
+\begin{align}
+x\brak{n} = \sbrak{1 - \brak{\frac{1}{2}}^n} u\brak{n} = 1 - 2^{-n}, \quad n \ge 0
+\end{align}
+Thus, for all $n \ge 0$,
+\begin{align}
+	a_n &= 1 - 2^{-n} 
+	\\
+	\implies \abs{1 - a_n} &= 2^{-n} < \frac{1}{2^{10}}
+\\
+	\text{or, }n &> 10
+\end{align}
+upon
+applying the threshold condition. 
+Since $n$ must be an integer, the minimal integer satisfying the strict inequality is
+\begin{align}
+n = 11
+\end{align}
+The following code verifies the result
+%
+\begin{lstlisting}[frame=single, basicstyle=\rmfamily, escapeinside={(*@}{@*)}]
+(*@\makebox[\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax][c]{codes/btq59/ztransform.c}@*)
+\end{lstlisting}
 \end{enumerate}

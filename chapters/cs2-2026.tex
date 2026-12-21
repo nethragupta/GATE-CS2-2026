@@ -130,7 +130,7 @@ codes/growth.py
 an algorithm with time complexity $\Theta(n)$?
 \hfill (CS2 2026)
 \begin{multicols}{2}
-\begin{enumerate}[label=\roman*)]
+\begin{enumerate}
   \item $T(n) = T(n-1) + 1,\ T(1) = 1$
   \item $T(n) = 2T\brak{\frac{n}{2}} + 1,\ T(1) = 1$
   \item $T(n) = 2T\brak{\frac{n}{2}} + n,\ T(1) = 1$
@@ -140,7 +140,7 @@ an algorithm with time complexity $\Theta(n)$?
 \solution Each recurrence is turned into a sequence $x[k]$, $k \ge 0$,
 and solved with the Z-transform. In each case setting $x[-1] = 0$
 reproduces the initial condition, so \eqref{eq:EE26BTECH11219-zseq-shift} applies.
-\begin{enumerate}[label=\roman*)]
+\begin{enumerate}
   \item Let $x[k] = T(k+1)$. Then
   \begin{align}
   x[k] = x[k-1] + 1, \quad x[0] = 1
