@@ -926,8 +926,8 @@ INPUT /data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/tex/latex/ps
 INPUT /data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/tex/latex/psnfss/ts1pcr.fd
 INPUT /data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/tex/latex/psnfss/ts1pcr.fd
 INPUT /data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/fonts/tfm/adobe/courier/pcrr8c.tfm
-INPUT /data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/fonts/tfm/adobe/courier/pcrr8c.tfm
 INPUT /data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/fonts/vf/adobe/courier/pcrr8c.vf
+INPUT /data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/fonts/tfm/adobe/courier/pcrr8c.tfm
 INPUT /data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/fonts/vf/adobe/courier/pcrr8c.vf
 INPUT /data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
 INPUT /data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty

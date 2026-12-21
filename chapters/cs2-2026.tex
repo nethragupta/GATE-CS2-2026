@@ -57,12 +57,14 @@ Which one of the following statements is correct about the random
 variable $X$?
 
 \hfill (CS2 2026)
+\begin{multicols}{2}
 \begin{enumerate}
   \item $X$ is an exponential random variable
   \item $X$ is a normal random variable
   \item $X$ is a Poisson random variable
   \item $X$ is a uniform random variable
 \end{enumerate}
+\end{multicols}
 \solution 
 	From
 \eqref{eq:EE26BTECH11219-q14-pdf}
@@ -77,47 +79,41 @@ n^{1/3}, \quad \ln(n), \quad \ln(n!), \quad 2^{\ln(n)}
 Which one of the following options lists the functions in increasing order
 of asymptotic growth rate?
 \hfill (CS2 2026)
+\begin{multicols}{2}
 \begin{enumerate}
   \item $\ln(n),\ n^{1/3},\ 2^{\ln(n)},\ \ln(n!)$
   \item $n^{1/3},\ \ln(n),\ \ln(n!),\ 2^{\ln(n)}$
   \item $\ln(n),\ n^{1/3},\ \ln(n!),\ 2^{\ln(n)}$
   \item $2^{\ln(n)},\ n^{1/3},\ \ln(n),\ \ln(n!)$
 \end{enumerate}
-\solution With base 2, $2^{\log(n)} = n$. From \eqref{eq:EE26BTECH11219-log-fact},
-$\log(n!) = \Theta\brak{n\log(n)}$, so $\log(n!)$ grows at the same rate as
-$n\log(n)$ (see \eqref{eq:EE26BTECH11219-theta}). It remains to order
-$\log(n)$, $n^{1/3}$, $n$ and $n\log(n)$. Here $o$ is little-o from
-\eqref{eq:EE26BTECH11219-little-o}: $f = o(g)$ means $\frac{f}{g} \to 0$, that is, $f$
-grows strictly slower than $g$. From \eqref{eq:EE26BTECH11219-growth},
-\begin{align}
-\log(n) = o\brak{n^{1/3}}, \quad n^{1/3} = o(n), \quad n = o\brak{n\log(n)}
-\label{eq:EE26BTECH11219-q24-chain}
-\end{align}
-Each ratio goes to $0$:
+\end{multicols}
+\solution  From 
+\eqref{eq:EE26BTECH11219-little-o}, \eqref{eq:EE26BTECH11219-theta})  and \eqref{eq:EE26BTECH11219-growth},  we obtain
+\tabref{tab:EE26BTECH11219-order}.
 \begin{table}[H]
 \centering
 \begin{tabular}{|c|c|l|}
 \hline
 \textbf{Statement} & \textbf{Ratio} & \textbf{Why it goes to 0} \\
 \hline
-$\log(n) = o\brak{n^{1/3}}$ & $\dfrac{\log(n)}{n^{1/3}}$ &
+$\ln(n!) = \Theta\brak{n\log(n)}$ & &\eqref{eq:EE26BTECH11219-log-fact} \\
+\hline
+$n = o\brak{n\ln(n)}$ & $\frac{n}{n\ln(n)} = \frac{1}{\ln(n)}$ &
+$\ln(n) \to \infty$ \\
+\hline
+$2^{\ln(n)} = n$ & &
+\\ \hline
+$\ln(n) = o\brak{n^{1/3}}$ & $\frac{\ln(n)}{n^{1/3}}$ &
 \begin{tabular}[c]{@{}l@{}}a power of $n$ beats a logarithm;\\
 at $n = 10^{8}$: $\log(n) \approx 27$, $n^{1/3} \approx 464$\end{tabular} \\
 \hline
-$n^{1/3} = o(n)$ & $\dfrac{n^{1/3}}{n} = \dfrac{1}{n^{2/3}}$ &
+$n^{1/3} = o(n)$ & $\frac{n^{1/3}}{n} = \frac{1}{n^{2/3}}$ &
 $n^{2/3} \to \infty$ \\
 \hline
-$n = o\brak{n\log(n)}$ & $\dfrac{n}{n\log(n)} = \dfrac{1}{\log(n)}$ &
-$\log(n) \to \infty$ \\
-\hline
 \end{tabular}
-\caption{Ratios in \eqref{eq:EE26BTECH11219-q24-chain}}
+\caption{}
+\label{tab:EE26BTECH11219-order}
 \end{table}
-Chaining \eqref{eq:EE26BTECH11219-q24-chain} gives
-$\log(n) < n^{1/3} < n < n\log(n)$ in growth rate. Since
-$2^{\log(n)} = n$ and $\log(n!) = \Theta\brak{n\log(n)}$, the order is
-$\log(n),\ n^{1/3},\ 2^{\log(n)},\ \log(n!)$.
-
 The following code plots the four functions in \figref{fig:EE26BTECH11219-q24}. Note that $n^{1/3}$ overtakes $\log(n)$ only after $n \approx 10^3$.
 \begin{lstlisting}
 codes/growth.py

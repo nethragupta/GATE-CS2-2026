@@ -1,11 +1,11 @@
 # Fdb version 4
-["makeindex main.idx"] 1795756833.98523 "main.idx" "main.ind" "main" 1797786289.83703 0
-  "main.idx" 1797786279 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+["makeindex main.idx"] 1795756833.98523 "main.idx" "main.ind" "main" 1797829793.11468 0
+  "main.idx" 1797829781 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
   (generated)
   "main.ilg"
   "main.ind"
   (rewritten before read)
-["pdflatex"] 1797786276.05503 "main.tex" "main.pdf" "main" 1797786289.83769 0
+["pdflatex"] 1797829778.11061 "main.tex" "main.pdf" "main" 1797829793.11715 0
   "/data/data/com.termux/files/usr/share/texlive/2026.0/texmf-dist/web2c/texmf.cnf" 1789653563 43838 788b409ca7f6d70214933fbc221adf76 ""
   "/data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc" 1165713224 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -399,7 +399,7 @@
   "EE26BTECH11221/figs/unity_feedback-second.tex" 1793879393 1004 5ac6f4b0e6fd4568427b8896eadedc49 ""
   "EE26BTECH11221/figs/unity_feedback.tex" 1793879393 1021 82ffeffbcc16377c1200abac04ca8410 ""
   "IEEEtran.cls" 1793017187 281957 5b2e4fa15b0f7eabb840ebf67df4c0f7 ""
-  "chapters/cs2-2026.tex" 1796182253 41718 f18384426de3e3bfd64e26d2ca78af05 ""
+  "chapters/cs2-2026.tex" 1797829772 41210 542dc8ec594073c905bb986665abde3d ""
   "chapters/cs2-2026_formulae.tex" 1796030012 14785 7ba6c9fc93b7ba8ea9059297c7e5ffa5 ""
   "figs/coins.pdf" 1793017187 20588 07dc617ff8a261458d725cc9d9b5e67a ""
   "figs/digit.pdf" 1793017187 17421 02b7bb4bc281a57cb4c4e04eabd5e409 ""
@@ -412,11 +412,11 @@
   "figs/spanning.pdf" 1793017187 8474 38dd0bc750b8c118f77ed389b93f7c0c ""
   "gvv-book.sty" 1793879393 2390 7e3aba23f6a80eaa09e6b6d2efe20895 ""
   "gvv.sty" 1793879393 4744 c48d38ade5e13b1afedcd503e579e5a3 ""
-  "main.aux" 1797786289 38132 1e266c1f4c67fd13caefc068ccf74ea6 "pdflatex"
+  "main.aux" 1797829792 38068 047e548fe773565a0d2d409c4edeb722 "pdflatex"
   "main.ind" 1795756834 0 d41d8cd98f00b204e9800998ecf8427e "makeindex main.idx"
-  "main.out" 1797786289 1679 72c637d2244c32cd915000ffa796051d "pdflatex"
+  "main.out" 1797829792 1679 72c637d2244c32cd915000ffa796051d "pdflatex"
   "main.tex" 1797766990 9300 cb5cde9c13c24029bca77d9ca1838923 ""
-  "main.toc" 1797786289 1286 89b3fc25e84d5e4de9ff200c8821a3a9 "pdflatex"
+  "main.toc" 1797829792 1286 89b3fc25e84d5e4de9ff200c8821a3a9 "pdflatex"
   (generated)
   "main.aux"
   "main.idx"
