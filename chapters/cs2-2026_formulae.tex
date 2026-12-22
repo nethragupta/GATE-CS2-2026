@@ -44,6 +44,151 @@ strict version of $\le$.
 \end{align}
 
 %---------------------------------------------------------------------
+\item Consider the following functions, where $n$ is a positive integer.
+\begin{align*}
+n^{1/3}, \quad \ln(n), \quad \ln(n!), \quad 2^{\ln(n)}
+\end{align*}
+Which one of the following options lists the functions in increasing order
+of asymptotic growth rate?
+\hfill (CS2 2026)
+\begin{multicols}{2}
+\begin{enumerate}
+  \item $\ln(n),\ n^{1/3},\ 2^{\ln(n)},\ \ln(n!)$
+  \item $n^{1/3},\ \ln(n),\ \ln(n!),\ 2^{\ln(n)}$
+  \item $\ln(n),\ n^{1/3},\ \ln(n!),\ 2^{\ln(n)}$
+  \item $2^{\ln(n)},\ n^{1/3},\ \ln(n),\ \ln(n!)$
+\end{enumerate}
+\end{multicols}
+\solution  From 
+\eqref{eq:EE26BTECH11219-little-o}, \eqref{eq:EE26BTECH11219-theta})  and \eqref{eq:EE26BTECH11219-growth},  we obtain
+\tabref{tab:EE26BTECH11219-order}.
+\begin{table}[H]
+\centering
+\begin{tabular}{|c|c|l|}
+\hline
+\textbf{Statement} & \textbf{Ratio} & \textbf{Why it goes to 0} \\
+\hline
+$\ln(n!) = \Theta\brak{n\log(n)}$ & &\eqref{eq:EE26BTECH11219-log-fact} \\
+\hline
+$n = o\brak{n\ln(n)}$ & $\frac{n}{n\ln(n)} = \frac{1}{\ln(n)}$ &
+$\ln(n) \to \infty$ \\
+\hline
+$2^{\ln(n)} = n$ & &
+\\ \hline
+$\ln(n) = o\brak{n^{1/3}}$ & $\frac{\ln(n)}{n^{1/3}}$ &
+\begin{tabular}[c]{@{}l@{}}a power of $n$ beats a logarithm;\\
+at $n = 10^{8}$: $\log(n) \approx 27$, $n^{1/3} \approx 464$\end{tabular} \\
+\hline
+$n^{1/3} = o(n)$ & $\frac{n^{1/3}}{n} = \frac{1}{n^{2/3}}$ &
+$n^{2/3} \to \infty$ \\
+\hline
+\end{tabular}
+\caption{}
+\label{tab:EE26BTECH11219-order}
+\end{table}
+The following code plots the four functions in \figref{fig:EE26BTECH11219-q24}. Note that $n^{1/3}$ overtakes $\log(n)$ only after $n \approx 10^3$.
+\begin{lstlisting}
+codes/growth.py
+\end{lstlisting}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\columnwidth]{figs/growth.pdf}
+\caption{Growth of the four functions}
+\label{fig:EE26BTECH11219-q24}
+\end{figure}
+
+%---------------------------------------------------------------------
+\item %For a constant $a$ and $\abs{z} > \abs{a}$,
+\begin{align}
+%a^{k} &\system{Z} \frac{1}{1 - a z^{-1}}
+u(n) &\system{Z} \frac{1}{1 -  z^{-1}} \abs{z} > 1
+\label{eq:EE26BTECH11219-zseq-geo} \\
+(n+1) u(n) &\system{Z} \frac{1}{\brak{1 -  z^{-1}}^{2}}
+\label{eq:EE26BTECH11219-zseq-geo2} \\
+\frac{(n+1)(n+2)}{2} &\system{Z} \frac{1}{\brak{1 - z^{-1}}^{3}}
+\label{eq:EE26BTECH11219-zseq-geo3}
+\end{align}
+%---------------------------------------------------------------------
+\item Which of the following can be recurrence relation(s) corresponding to
+an algorithm with time complexity $\Theta(n)$?
+\hfill (CS2 2026)
+\begin{multicols}{2}
+\begin{enumerate}
+  \item $T(n) = T(n-1) + 1,\ T(1) = 1$
+  \item $T(n) = 2T\brak{\frac{n}{2}} + 1,\ T(1) = 1$
+  \item $T(n) = 2T\brak{\frac{n}{2}} + n,\ T(1) = 1$
+  \item $T(n) = T(n-1) + n,\ T(1) = 1$
+\end{enumerate}
+\end{multicols}
+\solution 
+\begin{enumerate}
+  \item The difference equation can be expressed as
+  \begin{align}
+	  x\brak{n} = x\brak{n-1} + u\brak{n-1}, \quad x\brak{-1} =0 
+  \end{align}
+Following the approach in problem \ref{prob:EE26BTECH11213-diff_eq},
+  \begin{align}
+  X(z) = z^{-1}X(z) + \frac{z^{-1}}{1 - z^{-1}}
+  \implies X(z) = \frac{z^{-1}}{\brak{1 - z^{-1}}^{2}}
+  \end{align}
+  From \eqref{eq:EE26BTECH11219-zseq-geo2}
+  and
+	\eqref{eq:EE26BTECH11213-z_shift_property},
+  \begin{align}
+	  x\brak{n} =\brak{n}u\brak{n-1} \implies  T(n) = \Theta(n)
+  \end{align}
+
+  \item Let $x\brak{k} = T\brak{2^{k}}$. The difference equation becomes
+  \begin{align}
+	  x\brak{k} = 2x\brak{k-1} + u\brak{k}, \quad x\brak{-1} =0 
+  \end{align}
+  yielding
+  \begin{align}
+ X(z) &= \frac{1}{\brak{1 - 2z^{-1}}\brak{1 - z^{-1}}}
+ \\
+   &= \frac{2}{1 - 2z^{-1}} - \frac{1}{1 - z^{-1}}
+   \\
+ \therefore	  x(n) &= \brak{2^{n+1}-1}u\brak{n} \implies T(n) = 2n - 1= \Theta(n)
+  \end{align}
+%
+  \item With $x\brak{k} = T\brak{2^{k}}$,
+  \begin{align}
+  x\brak{k} &= 2x\brak{k-1} + 2^{k}u(k), \quad x\brak{-1} =0 
+  \\
+  \implies X(z) &= \frac{1}{\brak{1 - 2z^{-1}}^{2}}
+  \\
+  \text{or, }x\brak{k} &= (k+1)2^{k}u(k)
+  \\
+  \therefore T(n) &= n\brak{\ln(n) + 1} = \Theta\brak{n\ln(n)}
+  \end{align}
+  using \eqref{eq:EE26BTECH11219-zseq-geo2}. 
+  \item The difference equation is
+  \begin{align}
+  x\brak{n} = x\brak{n-1} + (n+1) u(n)
+  \\
+  \implies X(z) = \frac{1}{\brak{1 - z^{-1}}^{3}}
+  \\
+  \text{or, }x\brak{n} = \frac{(n+1)(n+2)}{2}u(n)
+  \\
+  \implies T(n) =  \Theta\brak{n^{2}}
+  \end{align}
+%\eqref{eq:EE26BTECH11219-zseq-geo3}
+%  which agrees with \eqref{eq:EE26BTECH11219-arith-sum}.
+\end{enumerate}
+%Only i) and ii) are $\Theta(n)$, in agreement with the master theorem
+The above examples result in \eqref{eq:EE26BTECH11219-master}.
+The following code plots $T(n)/n$ in \figref{fig:EE26BTECH11219-q25}. 
+\begin{lstlisting}
+codes/recurrence.py
+\end{lstlisting}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\columnwidth]{figs/recurrence.pdf}
+\caption{$T(n)/n$ for the four recurrences}
+\label{fig:EE26BTECH11219-q25}
+\end{figure}
+
+%---------------------------------------------------------------------
 \item Master theorem. For $T(n) = a\,T\brak{\frac{n}{b}} + f(n)$ with
 $a \ge 1$, $b > 1$,
 \begin{align}
@@ -56,17 +201,6 @@ T(n) =
 \label{eq:EE26BTECH11219-master}
 \end{align}
 
-%---------------------------------------------------------------------
-\item For a constant $a$ and $\abs{z} > \abs{a}$,
-\begin{align}
-%a^{k} &\system{Z} \frac{1}{1 - a z^{-1}}
-u(n) &\system{Z} \frac{1}{1 -  z^{-1}} \abs{z} > 1
-\label{eq:EE26BTECH11219-zseq-geo} \\
-(n+1) u(n) &\system{Z} \frac{1}{\brak{1 -  z^{-1}}^{2}}
-\label{eq:EE26BTECH11219-zseq-geo2} \\
-\frac{(n+1)(n+2)}{2} &\system{Z} \frac{1}{\brak{1 - z^{-1}}^{3}}
-\label{eq:EE26BTECH11219-zseq-geo3}
-\end{align}
 
 %---------------------------------------------------------------------
 \item The Z-transform of the PMF of an integer-valued random variable $X$
@@ -217,11 +351,13 @@ which is constant on $[a, b]$ and zero outside it.
 \end{align}
 
 %---------------------------------------------------------------------
+\iffalse
 \item The sum of the first $n$ natural numbers is
 \begin{align}
 \sum_{k=1}^{n} k = \frac{n(n+1)}{2}
 \label{eq:EE26BTECH11219-arith-sum}
 \end{align}
+\fi
 
 %---------------------------------------------------------------------
 %---------------------------------------------------------------------
