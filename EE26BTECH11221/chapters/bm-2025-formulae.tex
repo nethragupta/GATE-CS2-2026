@@ -1,28 +1,5 @@
 \begin{enumerate}[label=\thesubsection.\arabic*,ref=\thesubsection.\theenumi]
 % =========================================================
-
-	\iffalse
-\item Geometric Progression of Frequencies
-
-If each successive term is $r$ times the previous term, then after
-$k$ steps from a reference term $f_0$,
-
-\begin{align}
-\frac{f_k}{f_0}=r^{k}. \label{GP}
-\end{align}
-
-% =========================================================
-\item Self-Similar (Fractal) Curve Length
-
-If, at every iteration, each segment is replaced by $m$ segments each
-of length $\dfrac{1}{p}$ of the original segment, the length scales as
-
-\begin{align}
-L_1&=L_0\left(\frac{m}{p}\right),\\
-L_n&=L_0\left(\frac{m}{p}\right)^{n}. \label{iteration}
-\end{align}
-\fi
-% =========================================================
 \item (Rolle's Theorem)
 	\label{prop:rolle}
 If $f$ is continuous on $[a,b]$, differentiable on $(a,b)$, and
@@ -438,26 +415,22 @@ x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)}. \label{raphson}
 \end{align}
 
 % =========================================================
-\item Logarithmic Decay Model
-
+\iffalse
+\item (Logarithmic Decay Model)
 For a quantity that decays logarithmically with time,
-
 \begin{align}
 \sigma(t)=\sigma_0-k\ln(t),\qquad t\ge 1,
 \end{align}
-
 the difference between two times $t_1,t_2$ eliminates the unknown
-constant $\sigma_0$:
-
+constant $\sigma_0$
 \begin{align}
 \sigma(t_2)-\sigma(t_1)&=-k\left[\ln(t_2)-\ln(t_1)\right]\\
 &=-k\ln\!\left(\frac{t_2}{t_1}\right). \label{decay}
 \end{align}
-
-
+\fi
 % =========================================================
-\item [Gaussian (Normal) Function]
-$X\sim\mathcal{N}(\mu,\sigma^{2})$, if 
+\item (Gaussian/Normal Function)
+$X\sim\gauss{\mu}{\sigma^{2}}$, if 
 \begin{align} 
 	\label{eq:EE26BTECH11221-gaussian}
 p_X(x)=\frac{1}{\sigma\sqrt{2\pi}}\,

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Termux) (preloaded format=pdflatex 2026.5.4)  22 DEC 2026 18:06
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Termux) (preloaded format=pdflatex 2026.5.4)  22 DEC 2026 18:35
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -3147,267 +3147,267 @@ pdfTeX warning (ext4): destination with the same identifier (name{equation.1.1}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.33 \end{align}
+l.10 \end{align}
                 
 pdfTeX warning (ext4): destination with the same identifier (name{equation.2.1}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.44 \end{align}
+l.21 \end{align}
                  (./EE26BTECH11221/figs/unity_feedback.tex)
 pdfTeX warning (ext4): destination with the same identifier (name{figure.2.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.50   \caption{Unity feedback}
+l.27   \caption{Unity feedback}
                                 [62]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.3.1}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.60 \end{align}
+l.37 \end{align}
                 
 pdfTeX warning (ext4): destination with the same identifier (name{equation.3.2}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.84 \end{align}
+l.61 \end{align}
                 
 pdfTeX warning (ext4): destination with the same identifier (name{equation.3.3}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.89 \end{align}
+l.66 \end{align}
                 
 <EE26BTECH11221/figs/bm10.png, id=1537, 722.7pt x 361.35pt>
 File: EE26BTECH11221/figs/bm10.png Graphic file (type png)
 <use EE26BTECH11221/figs/bm10.png>
-Package pdftex.def Info: EE26BTECH11221/figs/bm10.png  used on input line 98.
+Package pdftex.def Info: EE26BTECH11221/figs/bm10.png  used on input line 75.
 (pdftex.def)             Requested size: 364.1953pt x 182.0971pt.
 
 pdfTeX warning (ext4): destination with the same identifier (name{figure.3.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.99     \caption{Plot of x(t) vs time}
+l.76     \caption{Plot of x(t) vs time}
                                         [63]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.4.1}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.106 \end{align}
-                 
+l.83 \end{align}
+                
 pdfTeX warning (ext4): destination with the same identifier (name{equation.4.2}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.114 \end{align}
-                 
+l.91 \end{align}
+                
 pdfTeX warning (ext4): destination with the same identifier (name{equation.4.3}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.114 \end{align}
-                 
+l.91 \end{align}
+                
 pdfTeX warning (ext4): destination with the same identifier (name{equation.4.4}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.114 \end{align}
-                 
+l.91 \end{align}
+                
 pdfTeX warning (ext4): destination with the same identifier (name{equation.5.1}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.121 \end{align}
-                 
+l.98 \end{align}
+                
 pdfTeX warning (ext4): destination with the same identifier (name{equation.5.2}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.129 \end{align}
+l.106 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.6.1}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.136 		\end{align}
+l.113 		\end{align}
                    
 pdfTeX warning (ext4): destination with the same identifier (name{equation.6.2}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.147 \end{align}
+l.124 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.6.3}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.147 \end{align}
+l.124 \end{align}
                   [64 <./EE26BTECH11221/figs/bm10.png>]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.6.4}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.155 \end{align}
+l.132 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.6.5}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.155 \end{align}
+l.132 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.6.6}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.155 \end{align}
+l.132 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.7.1}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.174 \end{align}
+l.151 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.7.2}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.174 \end{align}
+l.151 \end{align}
                   (./EE26BTECH11221/figs/ckt.tex)
 pdfTeX warning (ext4): destination with the same identifier (name{figure.8.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.189   \caption{Steady state analysis.}
+l.166   \caption{Steady state analysis.}
                                         
 
-LaTeX Warning: Command \j invalid in math mode on input line 219.
+LaTeX Warning: Command \j invalid in math mode on input line 196.
 
 
-LaTeX Warning: Command \j invalid in math mode on input line 219.
+LaTeX Warning: Command \j invalid in math mode on input line 196.
 
 
-LaTeX Warning: Command \j invalid in math mode on input line 219.
+LaTeX Warning: Command \j invalid in math mode on input line 196.
 
 
-LaTeX Warning: Command \j invalid in math mode on input line 219.
+LaTeX Warning: Command \j invalid in math mode on input line 196.
 
 
-LaTeX Warning: Command \j invalid in math mode on input line 219.
+LaTeX Warning: Command \j invalid in math mode on input line 196.
 
 
-LaTeX Warning: Command \j invalid in math mode on input line 219.
+LaTeX Warning: Command \j invalid in math mode on input line 196.
 
 
-LaTeX Warning: Command \j invalid in math mode on input line 219.
+LaTeX Warning: Command \j invalid in math mode on input line 196.
 
 
 pdfTeX warning (ext4): destination with the same identifier (name{equation.8.1}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.219 \end{align}
+l.196 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.8.2}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.219 \end{align}
+l.196 \end{align}
                  
 
-LaTeX Warning: Command \j invalid in math mode on input line 219.
+LaTeX Warning: Command \j invalid in math mode on input line 196.
 
 
 pdfTeX warning (ext4): destination with the same identifier (name{equation.8.3}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.219 \end{align}
+l.196 \end{align}
                   [65]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.8.4}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.225 \end{align}
+l.202 \end{align}
                  
 <EE26BTECH11221/figs/bm14.png, id=1575, 722.7pt x 722.7pt>
 File: EE26BTECH11221/figs/bm14.png Graphic file (type png)
 <use EE26BTECH11221/figs/bm14.png>
-Package pdftex.def Info: EE26BTECH11221/figs/bm14.png  used on input line 233.
+Package pdftex.def Info: EE26BTECH11221/figs/bm14.png  used on input line 210.
 (pdftex.def)             Requested size: 364.1953pt x 364.1942pt.
 [66] (./EE26BTECH11221/figs/lin.tex)
 pdfTeX warning (ext4): destination with the same identifier (name{figure.9.1}) 
 has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.250   \caption{Linearity and Causality}
+l.227   \caption{Linearity and Causality}
                                           [67 <./EE26BTECH11221/figs/bm14.png>]
 
 pdfTeX warning (ext4): destination with the same identifier (name{equation.9.1}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.278 \end{align}
+l.255 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.9.2}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.278 \end{align}
+l.255 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.9.3}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.278 \end{align}
+l.255 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.9.4}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.292 \end{align}
+l.269 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.9.5}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.292 \end{align}
+l.269 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.9.6}
 ) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.298 \end{align}
+l.275 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.10.1
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.308 \end{align}
+l.285 \end{align}
                   [68]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.10.2
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.330 \end{align}
+l.307 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.10.3
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.356 \end{align}
+l.333 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.10.4
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.356 \end{align}
+l.333 \end{align}
                  
 <EE26BTECH11221/figs/bm17a.png, id=1607, 578.16pt x 578.16pt>
 File: EE26BTECH11221/figs/bm17a.png Graphic file (type png)
 <use EE26BTECH11221/figs/bm17a.png>
-Package pdftex.def Info: EE26BTECH11221/figs/bm17a.png  used on input line 364.
+Package pdftex.def Info: EE26BTECH11221/figs/bm17a.png  used on input line 341.
 
 (pdftex.def)             Requested size: 364.1953pt x 364.18979pt.
 
@@ -3415,129 +3415,135 @@ pdfTeX warning (ext4): destination with the same identifier (name{figure.10.1})
  has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.365     \caption{Convolution}
+l.342     \caption{Convolution}
                                 [69]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.11.1
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.414 \end{align}
+l.391 \end{align}
                   [70 <./EE26BTECH11221/figs/bm17a.png>]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.11.2
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.419 \end{align}
+l.396 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.11.3
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.427 \end{align}
+l.404 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.12.1
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.438 \end{align}
+l.415 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.13.1
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.447 \end{align}
+l.439 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.13.2
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.455 \end{align}
+l.454 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.13.3
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.455 \end{align}
-                  [71]
+l.463     \end{align}
+                     
+pdfTeX warning (ext4): destination with the same identifier (name{equation.13.4
+}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.468     \end{align}
+                      [71]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.14.1
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.515 \end{align}
+l.488 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.14.2
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.524 \end{align}
+l.497 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.14.3
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.532 \end{align}
+l.505 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.15.1
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.542 \end{align}
+l.515 \end{align}
                  
 
-LaTeX Warning: Command \j invalid in math mode on input line 552.
+LaTeX Warning: Command \j invalid in math mode on input line 525.
 
 
-LaTeX Warning: Command \j invalid in math mode on input line 552.
+LaTeX Warning: Command \j invalid in math mode on input line 525.
 
 
 pdfTeX warning (ext4): destination with the same identifier (name{equation.16.1
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.552 \end{align}
+l.525 \end{align}
                   [72] (./EE26BTECH11221/figs/opamp-lin.tex)
 pdfTeX warning (ext4): destination with the same identifier (name{equation.18.1
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.707 \end{align}
+l.680 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.18.2
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.714 \end{align}
+l.687 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.18.3
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.714 \end{align}
-                  [73]
+l.687 \end{align}
+                 
 pdfTeX warning (ext4): destination with the same identifier (name{equation.18.4
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.719 \end{align}
+l.692 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.18.5
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.719 \end{align}
+l.692 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.18.6
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.726 \end{align}
-                  (./EE26BTECH11221/figs/opamp-wien.tex)
+l.699 \end{align}
+                  [73] (./EE26BTECH11221/figs/opamp-wien.tex)
 pdfTeX warning (ext4): destination with the same identifier (name{equation.19.1
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.753 \end{align}
-                  [74]) (./EE26BTECH11221/chapters/bm-2025.tex
+l.726 \end{align}
+                 ) (./EE26BTECH11221/chapters/bm-2025.tex [74]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1.1}
 ) has been already used, duplicate ignored
 <to be read again> 
@@ -3560,7 +3566,7 @@ has been already used, duplicate ignored
 <to be read again> 
                    \relax 
 l.221   \caption{Unity feedback system}
-                                        [76]
+                                       
 pdfTeX warning (ext4): destination with the same identifier (name{equation.5.1}
 ) has been already used, duplicate ignored
 <to be read again> 
@@ -3590,7 +3596,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{equation.5.5}
 <to be read again> 
                    \relax 
 l.272 \end{align}
-                 
+                  [76]
 <EE26BTECH11221/figs/bm6.png, id=1710, 578.16pt x 361.35pt>
 File: EE26BTECH11221/figs/bm6.png Graphic file (type png)
 <use EE26BTECH11221/figs/bm6.png>
@@ -3602,7 +3608,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{equation.6.1}
 <to be read again> 
                    \relax 
 l.293 \end{align}
-                  [77 <./EE26BTECH11221/figs/bm6.png>]
+                 
 
 LaTeX Warning: Command \j invalid in math mode on input line 324.
 
@@ -3628,7 +3634,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{equation.6.4}
 <to be read again> 
                    \relax 
 l.324 \end{align}
-                 
+                  [77 <./EE26BTECH11221/figs/bm6.png>]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.7.1}
 ) has been already used, duplicate ignored
 <to be read again> 
@@ -3641,7 +3647,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{equation.7.2}
                    \relax 
 l.363 \end{align}
                  
-<EE26BTECH11221/figs/bm8a.png, id=1726, 722.7pt x 722.7pt>
+<EE26BTECH11221/figs/bm8a.png, id=1730, 722.7pt x 722.7pt>
 File: EE26BTECH11221/figs/bm8a.png Graphic file (type png)
 <use EE26BTECH11221/figs/bm8a.png>
 Package pdftex.def Info: EE26BTECH11221/figs/bm8a.png  used on input line 373.
@@ -3652,7 +3658,8 @@ has been already used, duplicate ignored
 <to be read again> 
                    \relax 
 l.374 ...ivative vs x; function vs x with tangent}
-                                                   [78]
+                                                   [78 <./EE26BTECH11221/figs/b
+m8a.png>]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.8.1}
 ) has been already used, duplicate ignored
 <to be read again> 
@@ -3670,7 +3677,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{equation.8.3}
 <to be read again> 
                    \relax 
 l.408 \end{align}
-                  [79 <./EE26BTECH11221/figs/bm8a.png>]
+                 
 Underfull \hbox (badness 1874) in paragraph at lines 417--423
 []\OT1/ptm/m/n/10 A volt-age source $\OML/cmm/m/it/10 V[] \OT1/cmr/m/n/10 = 5 [
 ] [] []$ \OT1/ptm/m/n/10 is driv-ing a cur-rent $\OML/cmm/m/it/10 I \OT1/cmr/m/
@@ -3737,8 +3744,8 @@ pdfTeX warning (ext4): destination with the same identifier (name{equation.9.10
 <to be read again> 
                    \relax 
 l.469 \end{align}
-                  [80]
-<EE26BTECH11221/figs/bm11.png, id=1770, 650.43pt x 361.35pt>
+                  [79]
+<EE26BTECH11221/figs/bm11.png, id=1761, 650.43pt x 361.35pt>
 File: EE26BTECH11221/figs/bm11.png Graphic file (type png)
 <use EE26BTECH11221/figs/bm11.png>
 Package pdftex.def Info: EE26BTECH11221/figs/bm11.png  used on input line 507.
@@ -3749,7 +3756,7 @@ has been already used, duplicate ignored
 <to be read again> 
                    \relax 
 l.508     \caption{Power vs time}
-                                  [81 <./EE26BTECH11221/figs/bm11.png>]
+                                  [80]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.10.1
 }) has been already used, duplicate ignored
 <to be read again> 
@@ -3762,7 +3769,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{equation.10.2
                    \relax 
 l.550 \end{align}
                  
-<EE26BTECH11221/figs/11.png, id=1790, 1284.8pt x 900.36375pt>
+<EE26BTECH11221/figs/11.png, id=1781, 1284.8pt x 900.36375pt>
 File: EE26BTECH11221/figs/11.png Graphic file (type png)
 <use EE26BTECH11221/figs/11.png>
 Package pdftex.def Info: EE26BTECH11221/figs/11.png  used on input line 571.
@@ -3773,13 +3780,14 @@ pdfTeX warning (ext4): destination with the same identifier (name{figure.10.1})
 <to be read again> 
                    \relax 
 l.572 ...al and Gaussian converge for larege $N$.}
-                                                  
+                                                   [81 <./EE26BTECH11221/figs/b
+m11.png>]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.11.1
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
 l.582 \end{align}
-                  [82 <./EE26BTECH11221/figs/11.png>]
+                 
 pdfTeX warning (ext4): destination with the same identifier (name{equation.11.2
 }) has been already used, duplicate ignored
 <to be read again> 
@@ -3816,7 +3824,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{equation.11.7
                    \relax 
 l.621 \end{align}
                  
-<EE26BTECH11221/figs/13.png, id=1808, 1284.8pt x 713.66624pt>
+<EE26BTECH11221/figs/13.png, id=1799, 1284.8pt x 713.66624pt>
 File: EE26BTECH11221/figs/13.png Graphic file (type png)
 <use EE26BTECH11221/figs/13.png>
 Package pdftex.def Info: EE26BTECH11221/figs/13.png  used on input line 627.
@@ -3827,7 +3835,8 @@ pdfTeX warning (ext4): destination with the same identifier (name{figure.11.1})
 <to be read again> 
                    \relax 
 l.628 ...{Stem plot of Euler Reccurrence relation}
-                                                  
+                                                   [82 <./EE26BTECH11221/figs/1
+1.png>]
 
 LaTeX Warning: Command \j invalid in math mode on input line 666.
 
@@ -3872,8 +3881,8 @@ pdfTeX warning (ext4): destination with the same identifier (name{equation.12.3
 <to be read again> 
                    \relax 
 l.666 \end{align}
-                  [83 <./EE26BTECH11221/figs/13.png>] (./EE26BTECH11221/figs/rl
-c.tex)
+                  (./EE26BTECH11221/figs/rlc.tex) [83 <./EE26BTECH11221/figs/13
+.png>]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.13.1
 }) has been already used, duplicate ignored
 <to be read again> 
@@ -3897,13 +3906,13 @@ pdfTeX warning (ext4): destination with the same identifier (name{equation.13.4
 <to be read again> 
                    \relax 
 l.705 \end{align}
-                  [84]
-<EE26BTECH11221/figs/bm21.png, id=1834, 650.43pt x 722.7pt>
+                 
+<EE26BTECH11221/figs/bm21.png, id=1826, 650.43pt x 722.7pt>
 File: EE26BTECH11221/figs/bm21.png Graphic file (type png)
 <use EE26BTECH11221/figs/bm21.png>
 Package pdftex.def Info: EE26BTECH11221/figs/bm21.png  used on input line 714.
 (pdftex.def)             Requested size: 273.14647pt x 303.49884pt.
-
+[84]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.14.1
 }) has been already used, duplicate ignored
 <to be read again> 
@@ -3921,14 +3930,14 @@ pdfTeX warning (ext4): destination with the same identifier (name{equation.14.3
 <to be read again> 
                    \relax 
 l.736 \end{align}
-                  [85 <./EE26BTECH11221/figs/bm21.png>]
+                 
 pdfTeX warning (ext4): destination with the same identifier (name{equation.14.4
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
 l.745 \end{align}
                  
-<EE26BTECH11221/figs/bm22.png, id=1847, 722.7pt x 433.62pt>
+<EE26BTECH11221/figs/bm22.png, id=1836, 722.7pt x 433.62pt>
 File: EE26BTECH11221/figs/bm22.png Graphic file (type png)
 <use EE26BTECH11221/figs/bm22.png>
 Package pdftex.def Info: EE26BTECH11221/figs/bm22.png  used on input line 754.
@@ -3939,7 +3948,8 @@ pdfTeX warning (ext4): destination with the same identifier (name{figure.14.1})
 <to be read again> 
                    \relax 
 l.755     \caption{Newton Raphson approach.}
-                                            
+                                             [85 <./EE26BTECH11221/figs/bm21.pn
+g>]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.15.1
 }) has been already used, duplicate ignored
 <to be read again> 
@@ -3957,13 +3967,13 @@ pdfTeX warning (ext4): destination with the same identifier (name{equation.15.3
 <to be read again> 
                    \relax 
 l.780 \end{align}
-                  [86 <./EE26BTECH11221/figs/bm22.png>]
-<EE26BTECH11221/figs/bm23.png, id=1857, 578.16pt x 361.35pt>
+                 
+<EE26BTECH11221/figs/bm23.png, id=1847, 578.16pt x 361.35pt>
 File: EE26BTECH11221/figs/bm23.png Graphic file (type png)
 <use EE26BTECH11221/figs/bm23.png>
 Package pdftex.def Info: EE26BTECH11221/figs/bm23.png  used on input line 789.
 (pdftex.def)             Requested size: 273.14647pt x 170.71672pt.
-
+[86 <./EE26BTECH11221/figs/bm22.png>]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.16.1
 }) has been already used, duplicate ignored
 <to be read again> 
@@ -3983,66 +3993,65 @@ File: figs/growth.pdf Graphic file (type pdf)
 Package pdftex.def Info: figs/growth.pdf  used on input line 95.
 (pdftex.def)             Requested size: 309.56822pt x 193.47748pt.
 [88] [89 <./figs/growth.pdf>]
-<figs/recurrence.pdf, id=1967, 578.16pt x 361.35pt>
+<figs/recurrence.pdf, id=1963, 578.16pt x 361.35pt>
 File: figs/recurrence.pdf Graphic file (type pdf)
 <use figs/recurrence.pdf>
 Package pdftex.def Info: figs/recurrence.pdf  used on input line 186.
 (pdftex.def)             Requested size: 309.56822pt x 193.47748pt.
 [90] [91 <./figs/recurrence.pdf>] [92] [93] [94]) (./chapters/cs2-2026.tex [95]
-[96]
-<figs/relation.pdf, id=2165, 433.62pt x 433.62pt>
+<figs/relation.pdf, id=2155, 433.62pt x 433.62pt>
 File: figs/relation.pdf Graphic file (type pdf)
 <use figs/relation.pdf>
-Package pdftex.def Info: figs/relation.pdf  used on input line 108.
+Package pdftex.def Info: figs/relation.pdf  used on input line 109.
 (pdftex.def)             Requested size: 309.56822pt x 309.58603pt.
-[97 <./figs/relation.pdf>]
-<figs/integral.pdf, id=2231, 578.16pt x 361.35pt>
+[96 <./figs/relation.pdf>]
+<figs/integral.pdf, id=2220, 578.16pt x 361.35pt>
 File: figs/integral.pdf Graphic file (type pdf)
 <use figs/integral.pdf>
-Package pdftex.def Info: figs/integral.pdf  used on input line 141.
+Package pdftex.def Info: figs/integral.pdf  used on input line 142.
 (pdftex.def)             Requested size: 309.56822pt x 193.47748pt.
-[98 <./figs/integral.pdf>] [99]
-<figs/hash.pdf, id=2321, 578.16pt x 433.62pt>
+[97 <./figs/integral.pdf>] [98]
+<figs/hash.pdf, id=2311, 578.16pt x 433.62pt>
 File: figs/hash.pdf Graphic file (type pdf)
 <use figs/hash.pdf>
-Package pdftex.def Info: figs/hash.pdf  used on input line 256.
+Package pdftex.def Info: figs/hash.pdf  used on input line 257.
 (pdftex.def)             Requested size: 309.56822pt x 232.17297pt.
-[100 <./figs/hash.pdf>] [101]
-<figs/lines.pdf, id=2398, 578.16pt x 433.62pt>
+[99 <./figs/hash.pdf>] [100]
+<figs/lines.pdf, id=2388, 578.16pt x 433.62pt>
 File: figs/lines.pdf Graphic file (type pdf)
 <use figs/lines.pdf>
-Package pdftex.def Info: figs/lines.pdf  used on input line 356.
+Package pdftex.def Info: figs/lines.pdf  used on input line 357.
 (pdftex.def)             Requested size: 309.56822pt x 232.17297pt.
-[102 <./figs/lines.pdf>] [103]
-<figs/spanning.pdf, id=2480, 433.62pt x 433.62pt>
+[101 <./figs/lines.pdf>] [102]
+<figs/spanning.pdf, id=2468, 433.62pt x 433.62pt>
 File: figs/spanning.pdf Graphic file (type pdf)
 <use figs/spanning.pdf>
-Package pdftex.def Info: figs/spanning.pdf  used on input line 453.
+Package pdftex.def Info: figs/spanning.pdf  used on input line 454.
 (pdftex.def)             Requested size: 309.56822pt x 309.58603pt.
-[104 <./figs/spanning.pdf>] [105]
+[103 <./figs/spanning.pdf>] [104]
 LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 5
-95.
+96.
 
 (/data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/tex/latex/psnfss
 /ts1ptm.fd
 File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
-) [106] [107]
+) [105] [106]
 LaTeX Font Info:    Trying to load font information for OMS+ptm on input line 6
-79.
+80.
 
 (/data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/tex/latex/psnfss
 /omsptm.fd
 File: omsptm.fd 
 )
 LaTeX Font Info:    Font shape `OMS/ptm/m/n' in size <10> not available
-(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 679.
+(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 680.
 LaTeX Font Info:    Trying to load font information for TS1+pcr on input line 6
-96.
+97.
 
 (/data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/tex/latex/psnfss
 /ts1pcr.fd
 File: ts1pcr.fd 2001/06/04 font definitions for TS1/pcr.
-) [108]
+) [107]
 (/data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/tex/latex/listin
 gs/lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
@@ -4052,26 +4061,26 @@ gs/lstmisc.sty
 File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
 )
 LaTeX Font Info:    Trying to load font information for OML+ptm on input line 7
-84.
+85.
 
 (/data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/tex/latex/psnfss
 /omlptm.fd
 File: omlptm.fd 
 )
 LaTeX Font Info:    Font shape `OML/ptm/m/n' in size <10> not available
-(Font)              Font shape `OML/cmm/m/it' tried instead on input line 784.
-[109] [110] [111] [112]
-<figs/coins.pdf, id=2714, 578.16pt x 361.35pt>
+(Font)              Font shape `OML/cmm/m/it' tried instead on input line 785.
+[108] [109] [110] [111]
+<figs/coins.pdf, id=2704, 578.16pt x 361.35pt>
 File: figs/coins.pdf Graphic file (type pdf)
 <use figs/coins.pdf>
-Package pdftex.def Info: figs/coins.pdf  used on input line 977.
+Package pdftex.def Info: figs/coins.pdf  used on input line 978.
 (pdftex.def)             Requested size: 309.56822pt x 193.47748pt.
-<figs/digit.pdf, id=2717, 650.43pt x 289.08pt>
+<figs/digit.pdf, id=2707, 650.43pt x 289.08pt>
 File: figs/digit.pdf Graphic file (type pdf)
 <use figs/digit.pdf>
-Package pdftex.def Info: figs/digit.pdf  used on input line 1017.
+Package pdftex.def Info: figs/digit.pdf  used on input line 1018.
 (pdftex.def)             Requested size: 309.56822pt x 137.5879pt.
-[113 <./figs/coins.pdf>]) [114 <./figs/digit.pdf>] (./main.aux)
+[112 <./figs/coins.pdf>]) [113 <./figs/digit.pdf>] (./main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
@@ -4080,10 +4089,10 @@ Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: 72C637D2244C32CD915000FFA796051D;1679.
  ) 
 Here is how much of TeX's memory you used:
- 56191 strings out of 467349
- 1360367 string characters out of 5401406
- 2236753 words of memory out of 5000000
- 83133 multiletter control sequences out of 15000+600000
+ 56182 strings out of 467349
+ 1360256 string characters out of 5401406
+ 2236662 words of memory out of 5000000
+ 83131 multiletter control sequences out of 15000+600000
  677377 words of font info for 151 fonts, out of 8000000 for 9000
  1144 hyphenation exceptions out of 8191
  109i,20n,118p,1194b,1704s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -4124,10 +4133,10 @@ fb></data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/fonts/type1/u
 rw/times/utmb8a.pfb></data/data/com.termux/files/usr/share/texlive/2026/texmf-d
 ist/fonts/type1/urw/times/utmr8a.pfb></data/data/com.termux/files/usr/share/tex
 live/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on main.pdf (114 pages, 3264190 bytes).
+Output written on main.pdf (113 pages, 3262998 bytes).
 PDF statistics:
- 3236 PDF objects out of 3580 (max. 8388607)
- 2448 compressed objects within 25 object streams
- 1264 named destinations out of 1440 (max. 500000)
+ 3224 PDF objects out of 3580 (max. 8388607)
+ 2437 compressed objects within 25 object streams
+ 1257 named destinations out of 1440 (max. 500000)
  467 words of extra memory for PDF output out of 10000 (max. 10000000)
 

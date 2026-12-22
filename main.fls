@@ -822,11 +822,11 @@ INPUT ./EE26BTECH11221/figs/bm17a.png
 INPUT ./EE26BTECH11221/figs/opamp-lin.tex
 INPUT ./EE26BTECH11221/figs/opamp-lin.tex
 INPUT EE26BTECH11221/figs/opamp-lin.tex
+INPUT /data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/fonts/vf/adobe/times/ptmr7t.vf
+INPUT /data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/fonts/tfm/adobe/times/ptmr8r.tfm
 INPUT ./EE26BTECH11221/figs/opamp-wien.tex
 INPUT ./EE26BTECH11221/figs/opamp-wien.tex
 INPUT EE26BTECH11221/figs/opamp-wien.tex
-INPUT /data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/fonts/vf/adobe/times/ptmr7t.vf
-INPUT /data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/fonts/tfm/adobe/times/ptmr8r.tfm
 INPUT ./EE26BTECH11221/chapters/bm-2025.tex
 INPUT ./EE26BTECH11221/chapters/bm-2025.tex
 INPUT EE26BTECH11221/chapters/bm-2025.tex

@@ -12,7 +12,7 @@
 \contentsline {subsection}{\numberline {4.2}Problems}{53}{subsection.4.2}%
 \contentsline {section}{\numberline {5}BM 2025}{62}{section.5}%
 \contentsline {subsection}{\numberline {5.1}Formulae}{62}{subsection.5.1}%
-\contentsline {subsection}{\numberline {5.2}Problems}{75}{subsection.5.2}%
-\contentsline {section}{\numberline {6}CS-2 2025}{88}{section.6}%
-\contentsline {subsection}{\numberline {6.1}Formulae}{88}{subsection.6.1}%
+\contentsline {subsection}{\numberline {5.2}Problems}{74}{subsection.5.2}%
+\contentsline {section}{\numberline {6}CS-2 2025}{87}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Formulae}{87}{subsection.6.1}%
 \contentsline {subsection}{\numberline {6.2}Problems}{95}{subsection.6.2}%
