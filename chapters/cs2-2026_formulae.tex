@@ -12,6 +12,62 @@
 
 \begin{enumerate}[label=\thesubsection.\arabic*, ref=\thesubsection.\theenumi]
 
+\item Asymptotic notation. For positive functions $f(n)$ and $g(n)$,
+\begin{align}
+f(n) = o\brak{g(n)} &\iff \lim_{n \to \infty} \frac{f(n)}{g(n)} = 0
+\label{eq:EE26BTECH11219-little-o} \\
+f(n) = O\brak{g(n)} &\iff f(n) \le c\, g(n) \text{ for large } n
+\label{eq:EE26BTECH11219-big-o} \\
+f(n) = \Theta\brak{g(n)} &\iff c_1 g(n) \le f(n) \le c_2 g(n)
+\text{ for large } n
+\label{eq:EE26BTECH11219-theta}
+\end{align}
+for some constants $c, c_1, c_2 > 0$. In words, $o$ (little-o) means $f$ grows \emph{strictly slower} than $g$:
+however large a multiple of $f$ is taken, $g$ eventually overtakes it.
+$O$ (big-O) means $f$ grows \emph{no faster} than $g$, possibly at the
+same rate. $\Theta$ means $f$ and $g$ grow at the \emph{same} rate, up to
+constant factors. So $o$ is the strict version of $O$, just as $<$ is the
+strict version of $\le$.
+
+%---------------------------------------------------------------------
+\item For any constants $\epsilon > 0$ and $0 \le a < b$,
+\begin{align}
+\log(n) = o\brak{n^{\epsilon}}, \qquad n^{a} = o\brak{n^{b}}
+\label{eq:EE26BTECH11219-growth}
+\end{align}
+
+%---------------------------------------------------------------------
+\item
+\begin{align}
+\log(n!) = \Theta\brak{n \log(n)}
+\label{eq:EE26BTECH11219-log-fact}
+\end{align}
+
+%---------------------------------------------------------------------
+\item Master theorem. For $T(n) = a\,T\brak{\frac{n}{b}} + f(n)$ with
+$a \ge 1$, $b > 1$,
+\begin{align}
+T(n) =
+\begin{cases}
+\Theta\brak{n^{\log_b a}} & f(n) = O\brak{n^{\log_b a - \epsilon}}
+\text{ for some } \epsilon > 0 \\
+\Theta\brak{n^{\log_b a}\log(n)} & f(n) = \Theta\brak{n^{\log_b a}}
+\end{cases}
+\label{eq:EE26BTECH11219-master}
+\end{align}
+
+%---------------------------------------------------------------------
+\item For a constant $a$ and $\abs{z} > \abs{a}$,
+\begin{align}
+%a^{k} &\system{Z} \frac{1}{1 - a z^{-1}}
+u(n) &\system{Z} \frac{1}{1 -  z^{-1}} \abs{z} > 1
+\label{eq:EE26BTECH11219-zseq-geo} \\
+(n+1) u(n) &\system{Z} \frac{1}{\brak{1 -  z^{-1}}^{2}}
+\label{eq:EE26BTECH11219-zseq-geo2} \\
+\frac{(n+1)(n+2)}{2} &\system{Z} \frac{1}{\brak{1 - z^{-1}}^{3}}
+\label{eq:EE26BTECH11219-zseq-geo3}
+\end{align}
+
 %---------------------------------------------------------------------
 \item The Z-transform of the PMF of an integer-valued random variable $X$
 is defined as
@@ -168,73 +224,6 @@ which is constant on $[a, b]$ and zero outside it.
 \end{align}
 
 %---------------------------------------------------------------------
-\item Asymptotic notation. For positive functions $f(n)$ and $g(n)$,
-\begin{align}
-f(n) = o\brak{g(n)} &\iff \lim_{n \to \infty} \frac{f(n)}{g(n)} = 0
-\label{eq:EE26BTECH11219-little-o} \\
-f(n) = O\brak{g(n)} &\iff f(n) \le c\, g(n) \text{ for large } n
-\label{eq:EE26BTECH11219-big-o} \\
-f(n) = \Theta\brak{g(n)} &\iff c_1 g(n) \le f(n) \le c_2 g(n)
-\text{ for large } n
-\label{eq:EE26BTECH11219-theta}
-\end{align}
-for some constants $c, c_1, c_2 > 0$. In words, $o$ (little-o) means $f$ grows \emph{strictly slower} than $g$:
-however large a multiple of $f$ is taken, $g$ eventually overtakes it.
-$O$ (big-O) means $f$ grows \emph{no faster} than $g$, possibly at the
-same rate. $\Theta$ means $f$ and $g$ grow at the \emph{same} rate, up to
-constant factors. So $o$ is the strict version of $O$, just as $<$ is the
-strict version of $\le$.
-
-%---------------------------------------------------------------------
-\item For any constants $\epsilon > 0$ and $0 \le a < b$,
-\begin{align}
-\log(n) = o\brak{n^{\epsilon}}, \qquad n^{a} = o\brak{n^{b}}
-\label{eq:EE26BTECH11219-growth}
-\end{align}
-
-%---------------------------------------------------------------------
-\item
-\begin{align}
-\log(n!) = \Theta\brak{n \log(n)}
-\label{eq:EE26BTECH11219-log-fact}
-\end{align}
-
-%---------------------------------------------------------------------
-\item Master theorem. For $T(n) = a\,T\brak{\frac{n}{b}} + f(n)$ with
-$a \ge 1$, $b > 1$,
-\begin{align}
-T(n) =
-\begin{cases}
-\Theta\brak{n^{\log_b a}} & f(n) = O\brak{n^{\log_b a - \epsilon}}
-\text{ for some } \epsilon > 0 \\
-\Theta\brak{n^{\log_b a}\log(n)} & f(n) = \Theta\brak{n^{\log_b a}}
-\end{cases}
-\label{eq:EE26BTECH11219-master}
-\end{align}
-
-%---------------------------------------------------------------------
-\item The (one-sided) Z-transform of a sequence $x[k]$, $k \ge 0$, is
-\begin{align}
-X(z) = \sum_{k=0}^{\infty} x[k]\, z^{-k}
-\label{eq:EE26BTECH11219-zseq-def}
-\end{align}
-If $x[-1] = 0$, a delay by one step multiplies the transform by $z^{-1}$:
-\begin{align}
-x[k-1] \system{Z} z^{-1} X(z)
-\label{eq:EE26BTECH11219-zseq-shift}
-\end{align}
-
-%---------------------------------------------------------------------
-\item For a constant $a$ and $\abs{z} > \abs{a}$,
-\begin{align}
-a^{k} &\system{Z} \frac{1}{1 - a z^{-1}}
-\label{eq:EE26BTECH11219-zseq-geo} \\
-(k+1)\, a^{k} &\system{Z} \frac{1}{\brak{1 - a z^{-1}}^{2}}
-\label{eq:EE26BTECH11219-zseq-geo2} \\
-\frac{(k+1)(k+2)}{2} &\system{Z} \frac{1}{\brak{1 - z^{-1}}^{3}}
-\label{eq:EE26BTECH11219-zseq-geo3}
-\end{align}
-
 %---------------------------------------------------------------------
 \item A relation $R$ on a set $A$ is
 \begin{align}

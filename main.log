@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Termux) (preloaded format=pdflatex 2026.5.4)  21 DEC 2026 15:31
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Termux) (preloaded format=pdflatex 2026.5.4)  22 DEC 2026 07:54
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2162,37 +2162,37 @@ pdfTeX warning (ext4): destination with the same identifier (name{equation.20.1
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.280 \end{align}
+l.281 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.21.1
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.286 \end{align}
+l.287 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.22.1
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.292 \end{align}
+l.293 \end{align}
                   [31]
 pdfTeX warning (ext4): destination with the same identifier (name{equation.22.2
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.298 \end{align}
+l.299 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.23.1
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.310 \end{align}
+l.312 \end{align}
                  
 pdfTeX warning (ext4): destination with the same identifier (name{equation.23.2
 }) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.317 \end{align}
+l.319 \end{align}
                   [32]) (./EE26BTECH11213/chapters/bt-2025-problems.tex
 pdfTeX warning (ext4): destination with the same identifier (name{equation.1.1}
 ) has been already used, duplicate ignored
@@ -3976,59 +3976,77 @@ pdfTeX warning (ext4): destination with the same identifier (name{equation.16.2
                    \relax 
 l.811     \end{align}
                      ) (./chapters/cs2-2026_formulae.tex [87 <./EE26BTECH11221/
-figs/bm23.png>] [88] [89] [90] [91]) (./chapters/cs2-2026.tex [92] [93]
-<figs/growth.pdf, id=2028, 578.16pt x 361.35pt>
+figs/bm23.png>] [88] [89] [90] [91]) (./chapters/cs2-2026.tex [92]
+<figs/growth.pdf, id=2004, 578.16pt x 361.35pt>
 File: figs/growth.pdf Graphic file (type pdf)
 <use figs/growth.pdf>
 Package pdftex.def Info: figs/growth.pdf  used on input line 123.
 (pdftex.def)             Requested size: 309.56822pt x 193.47748pt.
-[94 <./figs/growth.pdf>] [95]
-<figs/recurrence.pdf, id=2117, 578.16pt x 361.35pt>
+[93] [94 <./figs/growth.pdf>]
+<figs/recurrence.pdf, id=2098, 578.16pt x 361.35pt>
 File: figs/recurrence.pdf Graphic file (type pdf)
 <use figs/recurrence.pdf>
-Package pdftex.def Info: figs/recurrence.pdf  used on input line 217.
+Package pdftex.def Info: figs/recurrence.pdf  used on input line 219.
 (pdftex.def)             Requested size: 309.56822pt x 193.47748pt.
-<figs/relation.pdf, id=2121, 433.62pt x 433.62pt>
+[95]
+<figs/relation.pdf, id=2120, 433.62pt x 433.62pt>
 File: figs/relation.pdf Graphic file (type pdf)
 <use figs/relation.pdf>
-Package pdftex.def Info: figs/relation.pdf  used on input line 256.
+Package pdftex.def Info: figs/relation.pdf  used on input line 258.
 (pdftex.def)             Requested size: 309.56822pt x 309.58603pt.
 [96 <./figs/recurrence.pdf>]
-<figs/integral.pdf, id=2186, 578.16pt x 361.35pt>
+<figs/integral.pdf, id=2182, 578.16pt x 361.35pt>
 File: figs/integral.pdf Graphic file (type pdf)
 <use figs/integral.pdf>
-Package pdftex.def Info: figs/integral.pdf  used on input line 289.
+Package pdftex.def Info: figs/integral.pdf  used on input line 291.
 (pdftex.def)             Requested size: 309.56822pt x 193.47748pt.
 [97 <./figs/relation.pdf>] [98 <./figs/integral.pdf>]
-<figs/hash.pdf, id=2324, 578.16pt x 433.62pt>
+<figs/hash.pdf, id=2320, 578.16pt x 433.62pt>
 File: figs/hash.pdf Graphic file (type pdf)
 <use figs/hash.pdf>
-Package pdftex.def Info: figs/hash.pdf  used on input line 404.
+Package pdftex.def Info: figs/hash.pdf  used on input line 406.
 (pdftex.def)             Requested size: 309.56822pt x 232.17297pt.
 [99] [100 <./figs/hash.pdf>]
-Underfull \hbox (badness 1688) in paragraph at lines 497--499
+Underfull \hbox (badness 1688) in paragraph at lines 499--501
 []\OT1/ptm/m/n/10 The fol-low-ing code draws the so-lu-tion lines [] and [] in
  []
 
-<figs/lines.pdf, id=2396, 578.16pt x 433.62pt>
+<figs/lines.pdf, id=2392, 578.16pt x 433.62pt>
 File: figs/lines.pdf Graphic file (type pdf)
 <use figs/lines.pdf>
-Package pdftex.def Info: figs/lines.pdf  used on input line 504.
+Package pdftex.def Info: figs/lines.pdf  used on input line 506.
 (pdftex.def)             Requested size: 309.56822pt x 232.17297pt.
 [101] [102 <./figs/lines.pdf>]
-<figs/spanning.pdf, id=2476, 433.62pt x 433.62pt>
+<figs/spanning.pdf, id=2471, 433.62pt x 433.62pt>
 File: figs/spanning.pdf Graphic file (type pdf)
 <use figs/spanning.pdf>
-Package pdftex.def Info: figs/spanning.pdf  used on input line 601.
+Package pdftex.def Info: figs/spanning.pdf  used on input line 603.
 (pdftex.def)             Requested size: 309.56822pt x 309.58603pt.
-[103] [104 <./figs/spanning.pdf>] [105] [106]
+[103] [104 <./figs/spanning.pdf>] [105]
+LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 7
+45.
+
+(/data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/tex/latex/psnfss
+/ts1ptm.fd
+File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
+) [106]
+LaTeX Font Info:    Trying to load font information for OMS+ptm on input line 8
+29.
+
+(/data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/tex/latex/psnfss
+/omsptm.fd
+File: omsptm.fd 
+)
+LaTeX Font Info:    Font shape `OMS/ptm/m/n' in size <10> not available
+(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 829.
+[107]
 LaTeX Font Info:    Trying to load font information for TS1+pcr on input line 8
-28.
+46.
 
 (/data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/tex/latex/psnfss
 /ts1pcr.fd
 File: ts1pcr.fd 2001/06/04 font definitions for TS1/pcr.
-) [107] [108]
+) [108]
 (/data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/tex/latex/listin
 gs/lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
@@ -4036,18 +4054,29 @@ File: lstlang1.sty 2025/11/14 1.11b listings language file
 (/data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/tex/latex/listin
 gs/lstmisc.sty
 File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
-) [109] [110] [111]
-<figs/coins.pdf, id=2720, 578.16pt x 361.35pt>
+)
+LaTeX Font Info:    Trying to load font information for OML+ptm on input line 9
+34.
+
+(/data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/tex/latex/psnfss
+/omlptm.fd
+File: omlptm.fd 
+)
+LaTeX Font Info:    Font shape `OML/ptm/m/n' in size <10> not available
+(Font)              Font shape `OML/cmm/m/it' tried instead on input line 934.
+[109] [110] [111]
+<figs/coins.pdf, id=2710, 578.16pt x 361.35pt>
 File: figs/coins.pdf Graphic file (type pdf)
 <use figs/coins.pdf>
-Package pdftex.def Info: figs/coins.pdf  used on input line 1125.
+Package pdftex.def Info: figs/coins.pdf  used on input line 1127.
 (pdftex.def)             Requested size: 309.56822pt x 193.47748pt.
-<figs/digit.pdf, id=2723, 650.43pt x 289.08pt>
+[112]
+<figs/digit.pdf, id=2725, 650.43pt x 289.08pt>
 File: figs/digit.pdf Graphic file (type pdf)
 <use figs/digit.pdf>
-Package pdftex.def Info: figs/digit.pdf  used on input line 1165.
+Package pdftex.def Info: figs/digit.pdf  used on input line 1167.
 (pdftex.def)             Requested size: 309.56822pt x 137.5879pt.
-[112 <./figs/coins.pdf>]) [113 <./figs/digit.pdf>] (./main.aux)
+[113 <./figs/coins.pdf>]) [114 <./figs/digit.pdf>] (./main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
@@ -4056,13 +4085,13 @@ Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: 72C637D2244C32CD915000FFA796051D;1679.
  ) 
 Here is how much of TeX's memory you used:
- 56132 strings out of 467349
- 1359198 string characters out of 5401406
- 2232851 words of memory out of 5000000
- 83079 multiletter control sequences out of 15000+600000
- 678386 words of font info for 155 fonts, out of 8000000 for 9000
+ 56193 strings out of 467349
+ 1360414 string characters out of 5401406
+ 2193357 words of memory out of 5000000
+ 83135 multiletter control sequences out of 15000+600000
+ 677593 words of font info for 152 fonts, out of 8000000 for 9000
  1144 hyphenation exceptions out of 8191
- 109i,20n,118p,1194b,1645s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 109i,20n,118p,1194b,1705s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/fonts/type1/pu
 blic/amsfonts/cm/cmbx10.pfb></data/data/com.termux/files/usr/share/texlive/2026
 /texmf-dist/fonts/type1/public/amsfonts/cm/cmbx7.pfb></data/data/com.termux/fil
@@ -4095,16 +4124,15 @@ e1/public/amsfonts/cm/cmsy8.pfb></data/data/com.termux/files/usr/share/texlive/
 am10.pfb></data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/fonts/t
 ype1/public/amsfonts/symbols/msbm10.pfb></data/data/com.termux/files/usr/share/
 texlive/2026/texmf-dist/fonts/type1/public/tfrupee/tfrupee.pfb></data/data/com.
-termux/files/usr/share/texlive/2026/texmf-dist/fonts/type1/urw/courier/ucrb8a.p
+termux/files/usr/share/texlive/2026/texmf-dist/fonts/type1/urw/courier/ucrr8a.p
 fb></data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/fonts/type1/u
-rw/courier/ucrr8a.pfb></data/data/com.termux/files/usr/share/texlive/2026/texmf
--dist/fonts/type1/urw/times/utmb8a.pfb></data/data/com.termux/files/usr/share/t
-exlive/2026/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></data/data/com.termux/
-files/usr/share/texlive/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on main.pdf (113 pages, 3276582 bytes).
+rw/times/utmb8a.pfb></data/data/com.termux/files/usr/share/texlive/2026/texmf-d
+ist/fonts/type1/urw/times/utmr8a.pfb></data/data/com.termux/files/usr/share/tex
+live/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
+Output written on main.pdf (114 pages, 3265400 bytes).
 PDF statistics:
- 3246 PDF objects out of 3580 (max. 8388607)
- 2457 compressed objects within 25 object streams
- 1266 named destinations out of 1440 (max. 500000)
+ 3241 PDF objects out of 3580 (max. 8388607)
+ 2453 compressed objects within 25 object streams
+ 1264 named destinations out of 1440 (max. 500000)
  467 words of extra memory for PDF output out of 10000 (max. 10000000)
 
