@@ -87,8 +87,9 @@ Which of the following statements is/are true?
   \item There exists $a \in \brak{-\infty, +\infty}$ such that $I(a)$ is a
   negative real number
 \end{enumerate}
-\solution Since $ax$ is odd, from \eqref{eq:EE26BTECH11219-odd-int} and
-\eqref{eq:EE26BTECH11219-power-rule},
+\solution Since $ax$ is odd, 
+%from \eqref{eq:EE26BTECH11219-odd-int} and
+%\eqref{eq:EE26BTECH11219-power-rule},
 \begin{align}
 I(a) = \Big[x^3 + x\Big]_{-1}^{1} - a \cdot 0 = 2 - (-2) = 4
 \end{align}
@@ -212,7 +213,8 @@ with $R_2 \leftarrow aR_2 - 16R_1$,
 \myvec{a & 1 & b \\ 0 & a^2 - 16 & 24a - 16b}
 \label{eq:EE26BTECH11219-q31-red}
 \end{align}
-From \ref{fm:row-reduce}, there are infinitely many solutions only if the
+%From \ref{fm:row-reduce}, 
+There are infinitely many solutions only if the
 second row of \eqref{eq:EE26BTECH11219-q31-red} is entirely zero
 \begin{align}
 a^2 - 16 &= 0
@@ -761,109 +763,50 @@ the second, fourth, and sixth coin tosses, there are at least two heads.
 Let $E_2$ be the event that among the first, second, third, and fifth coin
 tosses, there are equal number of heads and tails. The conditional
 probability $\pr{E_1 \mid E_2}$ is equal to \underline{\hspace{1.5cm}}.
-(\textit{rounded off to one decimal place})
 \hfill (CS2 2026)
 
-\solution Let $X_i = 1$ if toss $i$ is a head and $0$ otherwise, with
-$\pr{X_i = 1} = \pr{X_i = 0} = \frac{1}{2}$. Define
+\solution Let $X_i \sim \ber{\frac{1}{2}}$.
+%if toss $i$ is a head and $0$ otherwise, with
+%$\pr{X_i = 1} = \pr{X_i = 0} = \frac{1}{2}$. 
+Define
 \begin{align}
-S_1 &= X_2 + X_4 + X_6 && \text{(heads among tosses 2, 4, 6)} \\
-S_2 &= X_1 + X_2 + X_3 + X_5 && \text{(heads among tosses 1, 2, 3, 5)}
+\begin{split}
+S_1 &= X_2 + X_4 + X_6 \quad \text{(heads among tosses 2, 4, 6)} \\
+S_2 &= X_1 + X_2 + X_3 + X_5 \quad \text{(heads among tosses 1, 2, 3, 5)}
+\end{split}
+\label{eq:EE26BTECH11219-q63-cond-s1,s2}
 \end{align}
-Then $E_1 = \cbrak{S_1 \ge 2}$ and $E_2 = \cbrak{S_2 = 2}$. From
-\eqref{eq:EE26BTECH11219-cond-prob},
+Then 
 \begin{align}
-\pr{E_1 \mid E_2} = \frac{\pr{S_1 \ge 2,\ S_2 = 2}}{\pr{S_2 = 2}}
+S_1 \sim \bin{3}{\frac{1}{2}},
+S_2 \sim \bin{4}{\frac{1}{2}},
+\\
+E_1 = \cbrak{S_1 \ge 2}, E_2 = \cbrak{S_2 = 2}.
+\end{align}
+From
+\eqref{eq:cond-prob},
+\begin{align}
+	\pr{E_1 \mid E_2} = \frac{\pr{E_1 E_2}}{\pr{E_2}}
+ = \frac{\pr{S_1 \ge 2,\ S_2 = 2}}{\pr{S_2 = 2}}
 \label{eq:EE26BTECH11219-q63-cond}
 \end{align}
-
-\textbf{Joint Z-transform.} Each toss adds to $S_1$, $S_2$ or both:
-\begin{table}[H]
-\centering
-\renewcommand{\arraystretch}{1.5}
-\begin{tabular}{|c|c|c|}
-\hline
-\textbf{Toss} & \textbf{Adds to} & $M_{X_i}$ \textbf{in} $\brak{z_1, z_2}$ \\
-\hline
-2 & $S_1$ and $S_2$ & $\frac{1}{2} + \frac{1}{2} z_1^{-1} z_2^{-1}$ \\
-4, 6 & $S_1$ only & $\frac{1}{2} + \frac{1}{2} z_1^{-1}$ \\
-1, 3, 5 & $S_2$ only & $\frac{1}{2} + \frac{1}{2} z_2^{-1}$ \\
-\hline
-\end{tabular}
-\caption{Contribution of each toss}
-\label{tab:q63-tosses}
-\end{table}
-using \eqref{eq:EE26BTECH11219-ztrans-bern} for each toss. The tosses are independent, so
-from \eqref{eq:EE26BTECH11219-ztrans-joint-prod},
+From \eqref{eq:EE26BTECH11219-q63-cond-s1,s2},
 \begin{align}
-M_{S_1,S_2}\brak{z_1, z_2}
-= \brak{\frac{1 + z_1^{-1} z_2^{-1}}{2}}
-\brak{\frac{1 + z_1^{-1}}{2}}^{2}
-\brak{\frac{1 + z_2^{-1}}{2}}^{3}
-\label{eq:EE26BTECH11219-q63-M}
+	\cbrak{E_1E_2}  =  X_4 + X_6 \ge
+	X_1 +  X_3 + X_5 	
 \end{align}
-
-\textbf{Extracting $S_2 = 2$.} From \eqref{eq:EE26BTECH11219-ztrans-joint}, the terms of
-\eqref{eq:EE26BTECH11219-q63-M} containing $z_2^{-2}$ give $\pr{S_1 = k, S_2 = 2}$. Expanding
-\begin{align}
-\brak{\frac{1 + z_2^{-1}}{2}}^{3}
-= \frac{1}{8}\brak{1 + 3z_2^{-1} + 3z_2^{-2} + z_2^{-3}}
-\end{align}
-a factor $z_2^{-2}$ arises in two ways:
-\begin{itemize}
-  \item toss 2 is a tail (the $\frac{1}{2}$ term) and two of tosses
-  1, 3, 5 are heads (the $\frac{3}{8} z_2^{-2}$ term);
-  \item toss 2 is a head (the $\frac{1}{2} z_1^{-1} z_2^{-1}$ term) and one
-  of tosses 1, 3, 5 is a head (the $\frac{3}{8} z_2^{-1}$ term).
-\end{itemize}
-So the coefficient of $z_2^{-2}$ is
-\begin{align}
-G\brak{z_1} &= \brak{\frac{1}{2}\cdot\frac{3}{8}
-+ \frac{1}{2}\cdot\frac{3}{8}\, z_1^{-1}}
-\brak{\frac{1 + z_1^{-1}}{2}}^{2}
-= \frac{3}{64}\brak{1 + z_1^{-1}}^{3} \\
-&= \frac{3}{64}\brak{1 + 3z_1^{-1} + 3z_1^{-2} + z_1^{-3}}
-= \sum_{k=0}^{3} \pr{S_1 = k, S_2 = 2}\, z_1^{-k}
-\label{eq:EE26BTECH11219-q63-G}
-\end{align}
-
-\textbf{Result.} Setting $z_1 = 1$ in \eqref{eq:EE26BTECH11219-q63-G} adds all the
-coefficients:
-\begin{align}
-\pr{S_2 = 2} = G(1) = \frac{3}{64}\cdot 8 = \frac{3}{8}
-\end{align}
-and the coefficients of $z_1^{-2}$ and $z_1^{-3}$ give
-\begin{align}
-\pr{S_1 \ge 2,\ S_2 = 2} = \frac{3}{64}\brak{3 + 1} = \frac{3}{16}
-\end{align}
-Substituting in \eqref{eq:EE26BTECH11219-q63-cond},
-\begin{align}
-\pr{E_1 \mid E_2} = \frac{3/16}{3/8} = \frac{1}{2} = 0.5
-\end{align}
-Note that $\frac{G\brak{z_1}}{G(1)} = \brak{\frac{1 + z_1^{-1}}{2}}^{3}$:
-given $E_2$, $S_1$ has the binomial$\brak{3, \frac{1}{2}}$ PMF of
-\eqref{eq:EE26BTECH11213-pmf-bern}, as if toss 2 were still a fair coin.
-
-The following code computes the joint Z-transform \eqref{eq:EE26BTECH11219-q63-M} as a coefficient array, extracts $G\brak{z_1}$, and checks the result by simulation in \figref{fig:EE26BTECH11219-q63}, where $K = S_1$ given $E_2$.
-\begin{lstlisting}
-codes/coins.py
-\end{lstlisting}
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.85\columnwidth]{figs/coins.pdf}
-\caption{PMF of $K$ given $E_2$}
-\label{fig:EE26BTECH11219-q63}
-\end{figure}
-
 %---------------------------------------------------------------------
 \item Consider a function $f : (0,1) \to \cbrak{0, 1}$ defined as follows.
 For a real number $r \in (0,1)$, $f(r) = 1$ if the second digit after the
 decimal point in $r$ is one of the four digits 2, 3, 6 and 7. Otherwise,
 $f(r)$ is equal to 0. The number of points in $(0,1)$ at which $f$ is
-discontinuous is \underline{\hspace{1.5cm}}. (\textit{answer in integer})
+discontinuous is \underline{\hspace{1.5cm}}. 
 \hfill (CS2 2026)
-
-\solution From \eqref{eq:EE26BTECH11219-digit2}, $f$ is constant on each
+%
+\\
+\solution 
+\iffalse
+From \eqref{eq:EE26BTECH11219-digit2}, $f$ is constant on each
 $\left[\frac{k}{100}, \frac{k+1}{100}\right)$, so it can only jump at
 $r = \frac{k}{100}$, $k = 1, \dots, 99$, where the digit changes from
 $d - 1$ to $d = k \bmod 10$ (from $9$ to $0$ when $d = 0$).
@@ -881,10 +824,12 @@ Jump & No & No & Yes & No & Yes & No & Yes & No & Yes & No \\
 \caption{Jumps of $f$}
 \end{table}
 $f$ jumps when $k \bmod 10 \in \cbrak{2, 4, 6, 8}$, which happens
-$4 \times 10 = 40$ times for $k = 1, \dots, 99$. So $f$ has $40$ points of
-discontinuity.
-
-The following code counts the jumps and plots $f$ in \figref{fig:EE26BTECH11219-q64}.
+$4 \times 10 = 40$ times for $k = 1, \dots, 99$. 
+\fi
+The following code counts the jumps 
+as 40, which is the number of points of
+discontinuity of $f$.   
+See \figref{fig:EE26BTECH11219-q64}.
 \begin{lstlisting}
 codes/digit.py
 \end{lstlisting}

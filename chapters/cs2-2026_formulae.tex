@@ -252,6 +252,7 @@ codes/relation.py
 \caption{The relation $R$ on $\cbrak{1, \dots, 10}$}
 \label{fig:EE26BTECH11219-q26}
 \end{figure}
+\iffalse
 %---------------------------------------------------------------------
 \item The Z-transform of the PMF of an integer-valued random variable $X$
 is defined as
@@ -275,7 +276,6 @@ M_X(z) = q + p\, z^{-1}
 \label{eq:EE26BTECH11219-ztrans-bern}
 \end{align}
 
-\iffalse
 %---------------------------------------------------------------------
 \item If $Y$ is the sum of $n$ independent Bernoulli random variables, each
 with parameter $p$, then
@@ -283,7 +283,6 @@ with parameter $p$, then
 p_Y(k) = \binom{n}{k} p^k q^{n-k}, \quad k = 0, 1, \dots, n
 \label{eq:EE26BTECH11213-pmf-bern}
 \end{align}
-\fi
 
 %---------------------------------------------------------------------
 \item The joint Z-transform of two integer-valued random variables $X$ and
@@ -375,7 +374,6 @@ which is constant on $[a, b]$ and zero outside it.
 \pr{A \mid B} = \frac{\pr{AB}}{\pr{B}}
 \label{eq:EE26BTECH11219-cond-prob}
 \end{align}
-
 %---------------------------------------------------------------------
 \item If $g$ is an odd function, $g(-x) = -g(x)$, then
 \begin{align}
@@ -391,13 +389,11 @@ which is constant on $[a, b]$ and zero outside it.
 \end{align}
 
 %---------------------------------------------------------------------
-\iffalse
 \item The sum of the first $n$ natural numbers is
 \begin{align}
 \sum_{k=1}^{n} k = \frac{n(n+1)}{2}
 \label{eq:EE26BTECH11219-arith-sum}
 \end{align}
-\fi
 
 %---------------------------------------------------------------------
 
@@ -430,6 +426,7 @@ infinitely many solutions;
 no solution.
 \end{enumerate}
 \label{fm:row-reduce}
+\fi
 
 %---------------------------------------------------------------------
 \item For an $n \times n$ matrix $\vec{A}$ and a scalar $c$,
@@ -525,6 +522,7 @@ codes/ieee.c
 \end{lstlisting}
 
 %---------------------------------------------------------------------
+\iffalse
 \item Cyclic Redundancy Check. For data bits $D(x)$ and a generator $G(x)$
 of degree $r$, the check bits appended to the data are
 \begin{align}
@@ -616,5 +614,5 @@ d_2(r) = \lfloor 100 r \rfloor \bmod 10
 \end{align}
 so $d_2$ is constant on each interval
 $\left[\frac{k}{100}, \frac{k+1}{100}\right)$.
-
+\fi
 \end{enumerate}
