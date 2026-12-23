@@ -181,7 +181,6 @@ codes/hash.py
 \label{fig:EE26BTECH11219-q30}
 \end{figure}
 \fi
-
 %---------------------------------------------------------------------
 \item Consider the system of linear equations given below.
 \begin{align}
@@ -190,12 +189,15 @@ ax + y &= b \\
 \end{align}
 Suppose the values of $a$ and $b$ are chosen such that the system of linear
 equations produce multiple solutions. Then the product of $a$ and $b$ is
-\underline{\hspace{1.5cm}}. (\textit{answer in integer})
+\underline{\hspace{1.5cm}}. 
 \hfill (CS2 2026)
-
-\solution This is solved using row reduction \ref{fm:row-reduce}, the characteristic equation
-\eqref{eq:EE26BTECH11219-chareq} and the Cayley-Hamilton theorem \eqref{eq:EE26BTECH11219-cayley}.
-The system is $\vec{A}\vec{x} = \vec{c}$ with augmented matrix
+%
+\solution 
+%This is solved using row reduction \ref{fm:row-reduce}, the characteristic equation
+%\eqref{eq:EE26BTECH11219-chareq} and the Cayley-Hamilton theorem \eqref{eq:EE26BTECH11219-cayley}.
+%The system is $\vec{A}\vec{x} = \vec{c}$ with 
+The augmented matrix is 
+\iffalse
 \begin{align}
 \myvec{\vec{A} & \vec{c}} = \myvec{a & 1 & b \\ 16 & a & 24}
 \label{eq:EE26BTECH11219-q31-aug}
@@ -203,6 +205,7 @@ The system is $\vec{A}\vec{x} = \vec{c}$ with augmented matrix
 If $a = 0$, the equations are $y = b$ and $16x = 24$, which have the unique
 solution $\brak{\frac{3}{2}, b}$. So $a \ne 0$, and using \eqref{eq:EE26BTECH11219-row-op}
 with $R_2 \leftarrow aR_2 - 16R_1$,
+\fi
 \begin{align}
 \myvec{a & 1 & b \\ 16 & a & 24}
 \xleftrightarrow{R_2 \leftarrow aR_2 - 16R_1}
@@ -210,14 +213,15 @@ with $R_2 \leftarrow aR_2 - 16R_1$,
 \label{eq:EE26BTECH11219-q31-red}
 \end{align}
 From \ref{fm:row-reduce}, there are infinitely many solutions only if the
-second row of \eqref{eq:EE26BTECH11219-q31-red} is entirely zero:
+second row of \eqref{eq:EE26BTECH11219-q31-red} is entirely zero
 \begin{align}
 a^2 - 16 &= 0
 \label{eq:EE26BTECH11219-q31-c1} \\
 24a - 16b &= 0
 \label{eq:EE26BTECH11219-q31-c2}
 \end{align}
-
+yielding
+\iffalse
 \textbf{Solving \eqref{eq:EE26BTECH11219-q31-c1} with the characteristic equation.} Let
 \begin{align}
 \vec{N} = \myvec{0 & 1 \\ 16 & 0}
@@ -233,45 +237,12 @@ $a^2 - 16 = f\brak{-a}$, \eqref{eq:EE26BTECH11219-q31-c1} holds exactly when $-a
 of \eqref{eq:EE26BTECH11219-q31-char}, so $a = \pm 4$.
 
 \textbf{Solving \eqref{eq:EE26BTECH11219-q31-c2}.} $b = \frac{24a}{16} = \frac{3a}{2}$, so
+\fi
 \begin{align}
-a = 4 &\implies b = 6 \\
-a = -4 &\implies b = -6
+a = \pm 4,  b = \pm 6  \implies ab = 24
 \end{align}
-
-\textbf{Checking by row reduction.} For $a = 4$, $b = 6$,
-\begin{align}
-\myvec{4 & 1 & 6 \\ 16 & 4 & 24}
-\xleftrightarrow{R_2 \leftarrow R_2 - 4R_1}
-\myvec{4 & 1 & 6 \\ 0 & 0 & 0}
-\xleftrightarrow{R_1 \leftarrow \frac{R_1}{4}}
-\myvec{1 & \frac{1}{4} & \frac{3}{2} \\ 0 & 0 & 0}
-\end{align}
-The zero row leaves $y$ free:
-\begin{align}
-x = \frac{3}{2} - \frac{1}{4}y \implies
-\vec{x} = \myvec{\frac{3}{2} \\ 0} + y\myvec{-\frac{1}{4} \\ 1}
-\label{eq:EE26BTECH11219-q31-sol1}
-\end{align}
-For $a = -4$, $b = -6$,
-\begin{align}
-\myvec{-4 & 1 & -6 \\ 16 & -4 & 24}
-\xleftrightarrow{R_2 \leftarrow R_2 + 4R_1}
-\myvec{-4 & 1 & -6 \\ 0 & 0 & 0}
-\xleftrightarrow{R_1 \leftarrow -\frac{R_1}{4}}
-\myvec{1 & -\frac{1}{4} & \frac{3}{2} \\ 0 & 0 & 0}
-\end{align}
-so
-\begin{align}
-\vec{x} = \myvec{\frac{3}{2} \\ 0} + y\myvec{\frac{1}{4} \\ 1}
-\label{eq:EE26BTECH11219-q31-sol2}
-\end{align}
-Both cases have infinitely many solutions, and in both
-\begin{align}
-ab = 24
-\end{align}
-
-The following code draws the solution
-lines \eqref{eq:EE26BTECH11219-q31-sol1} and \eqref{eq:EE26BTECH11219-q31-sol2} in \figref{fig:EE26BTECH11219-q31}.
+The following code 
+plots \figref{fig:EE26BTECH11219-q31}.
 \begin{lstlisting}
 codes/lines.py
 \end{lstlisting}
@@ -281,8 +252,8 @@ codes/lines.py
 \caption{Solution lines for $\brak{a, b} = \brak{4, 6}$ and $\brak{-4, -6}$}
 \label{fig:EE26BTECH11219-q31}
 \end{figure}
-
 %---------------------------------------------------------------------
+\iffalse
 \item Consider an array $A = [10, 7, 8, 19, 41, 35, 25, 31]$. Suppose the
 merge sort algorithm is executed on array $A$ to sort it in increasing
 order. The merge sort algorithm will carry out a total of 7 merge
@@ -320,29 +291,10 @@ The following code verifies the solution.
 \begin{lstlisting}
 codes/merge.c
 \end{lstlisting}
+\fi
 
 %---------------------------------------------------------------------
-\item The 32-bit IEEE 754 single precision representation of a number is
-\texttt{0xC2710000}. The number in decimal representation is
-\underline{\hspace{1.5cm}}. (\textit{rounded off to two decimal places})
-\hfill (CS2 2026)
-
-\solution In binary,
-\begin{align}
-\texttt{0xC2710000} = 1 \ \ 10000100 \ \ 11100010000000000000000
-\end{align}
-so $s = 1$, $E = 132$ and $\brak{1.f}_2 = 1.1110001_2 = 1.8828125$. From
-\eqref{eq:EE26BTECH11219-ieee},
-\begin{align}
-x = -1.8828125 \times 2^{132 - 127} = -60.25
-\end{align}
-
-The following code verifies the solution.
-\begin{lstlisting}
-codes/ieee.c
-\end{lstlisting}
-
-%---------------------------------------------------------------------
+\iffalse
 \item Consider a complete graph $K_n$ with $n$ vertices $(n > 4)$. Note that
 multiple spanning trees can be constructed over $K_n$. Each of these
 spanning trees is represented as a set of edges. The Jaccard coefficient
@@ -785,7 +737,7 @@ The following code searches all \texttt{start}, \texttt{end} in $[-5, 299]$ for 
 \begin{lstlisting}
 codes/func.c
 \end{lstlisting}
-
+\fi
 %---------------------------------------------------------------------
 \item The determinant of a $4 \times 4$ matrix A is 3. The value of the
 determinant of 2A is \underline{\hspace{1.5cm}}. (\textit{answer in

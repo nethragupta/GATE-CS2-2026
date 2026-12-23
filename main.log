@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Termux) (preloaded format=pdflatex 2026.5.4)  22 DEC 2026 18:54
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Termux) (preloaded format=pdflatex 2026.5.4)  23 DEC 2026 08:33
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -4004,74 +4004,25 @@ File: figs/relation.pdf Graphic file (type pdf)
 <use figs/relation.pdf>
 Package pdftex.def Info: figs/relation.pdf  used on input line 251.
 (pdftex.def)             Requested size: 309.56822pt x 309.58603pt.
-[92 <./figs/relation.pdf>] [93] [94] [95]) (./chapters/cs2-2026.tex [96] [97] [
-98]
-<figs/lines.pdf, id=2275, 578.16pt x 433.62pt>
+[92 <./figs/relation.pdf>] [93] [94] [95] [96]) (./chapters/cs2-2026.tex [97]
+<figs/lines.pdf, id=2247, 578.16pt x 433.62pt>
 File: figs/lines.pdf Graphic file (type pdf)
 <use figs/lines.pdf>
-Package pdftex.def Info: figs/lines.pdf  used on input line 280.
+Package pdftex.def Info: figs/lines.pdf  used on input line 251.
 (pdftex.def)             Requested size: 309.56822pt x 232.17297pt.
-[99 <./figs/lines.pdf>] [100]
-<figs/spanning.pdf, id=2358, 433.62pt x 433.62pt>
-File: figs/spanning.pdf Graphic file (type pdf)
-<use figs/spanning.pdf>
-Package pdftex.def Info: figs/spanning.pdf  used on input line 377.
-(pdftex.def)             Requested size: 309.56822pt x 309.58603pt.
-[101 <./figs/spanning.pdf>] [102]
-LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 5
-19.
-
-(/data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/tex/latex/psnfss
-/ts1ptm.fd
-File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
-) [103]
-LaTeX Font Info:    Trying to load font information for OMS+ptm on input line 6
-03.
-
-(/data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/tex/latex/psnfss
-/omsptm.fd
-File: omsptm.fd 
-)
-LaTeX Font Info:    Font shape `OMS/ptm/m/n' in size <10> not available
-(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 603.
-[104]
-LaTeX Font Info:    Trying to load font information for TS1+pcr on input line 6
-20.
-
-(/data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/tex/latex/psnfss
-/ts1pcr.fd
-File: ts1pcr.fd 2001/06/04 font definitions for TS1/pcr.
-) [105]
-(/data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/tex/latex/listin
-gs/lstlang1.sty
-File: lstlang1.sty 2025/11/14 1.11b listings language file
-)
-(/data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/tex/latex/listin
-gs/lstmisc.sty
-File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
-)
-LaTeX Font Info:    Trying to load font information for OML+ptm on input line 7
-08.
-
-(/data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/tex/latex/psnfss
-/omlptm.fd
-File: omlptm.fd 
-)
-LaTeX Font Info:    Font shape `OML/ptm/m/n' in size <10> not available
-(Font)              Font shape `OML/cmm/m/it' tried instead on input line 708.
-[106] [107] [108]
-<figs/coins.pdf, id=2579, 578.16pt x 361.35pt>
+[98] [99 <./figs/lines.pdf>] [100]
+<figs/coins.pdf, id=2352, 578.16pt x 361.35pt>
 File: figs/coins.pdf Graphic file (type pdf)
 <use figs/coins.pdf>
-Package pdftex.def Info: figs/coins.pdf  used on input line 901.
+Package pdftex.def Info: figs/coins.pdf  used on input line 853.
 (pdftex.def)             Requested size: 309.56822pt x 193.47748pt.
-[109]
-<figs/digit.pdf, id=2595, 650.43pt x 289.08pt>
+[101 <./figs/coins.pdf>]
+<figs/digit.pdf, id=2435, 650.43pt x 289.08pt>
 File: figs/digit.pdf Graphic file (type pdf)
 <use figs/digit.pdf>
-Package pdftex.def Info: figs/digit.pdf  used on input line 941.
+Package pdftex.def Info: figs/digit.pdf  used on input line 893.
 (pdftex.def)             Requested size: 309.56822pt x 137.5879pt.
-[110 <./figs/coins.pdf>]) [111 <./figs/digit.pdf>] (./main.aux)
+) [102 <./figs/digit.pdf>] (./main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
@@ -4080,13 +4031,13 @@ Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: 72C637D2244C32CD915000FFA796051D;1679.
  ) 
 Here is how much of TeX's memory you used:
- 56151 strings out of 467349
- 1359637 string characters out of 5401406
- 2191809 words of memory out of 5000000
- 83112 multiletter control sequences out of 15000+600000
- 677377 words of font info for 151 fonts, out of 8000000 for 9000
+ 55754 strings out of 467349
+ 1353632 string characters out of 5401406
+ 1994655 words of memory out of 5000000
+ 82888 multiletter control sequences out of 15000+600000
+ 676770 words of font info for 149 fonts, out of 8000000 for 9000
  1144 hyphenation exceptions out of 8191
- 109i,20n,118p,1194b,1699s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 109i,20n,118p,1194b,1490s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/fonts/type1/pu
 blic/amsfonts/cm/cmbx10.pfb></data/data/com.termux/files/usr/share/texlive/2026
 /texmf-dist/fonts/type1/public/amsfonts/cm/cmbx7.pfb></data/data/com.termux/fil
@@ -4124,10 +4075,10 @@ fb></data/data/com.termux/files/usr/share/texlive/2026/texmf-dist/fonts/type1/u
 rw/times/utmb8a.pfb></data/data/com.termux/files/usr/share/texlive/2026/texmf-d
 ist/fonts/type1/urw/times/utmr8a.pfb></data/data/com.termux/files/usr/share/tex
 live/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on main.pdf (111 pages, 3236643 bytes).
+Output written on main.pdf (102 pages, 3196142 bytes).
 PDF statistics:
- 3107 PDF objects out of 3580 (max. 8388607)
- 2392 compressed objects within 24 object streams
- 1245 named destinations out of 1440 (max. 500000)
- 457 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 2840 PDF objects out of 2984 (max. 8388607)
+ 2149 compressed objects within 22 object streams
+ 1091 named destinations out of 1200 (max. 500000)
+ 452 words of extra memory for PDF output out of 10000 (max. 10000000)
 

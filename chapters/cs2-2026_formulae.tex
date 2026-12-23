@@ -492,12 +492,37 @@ codes/twos.c
 \end{lstlisting}
 
 %---------------------------------------------------------------------
-\item IEEE 754 single precision. A 32-bit word with sign bit $s$, 8-bit
+\item (IEEE 754 single precision) A 32-bit word with sign bit $s$, 8-bit
 exponent $E$ and 23-bit fraction $f$ represents (for $0 < E < 255$)
 \begin{align}
 x = \brak{-1}^{s} \times \brak{1.f}_2 \times 2^{E - 127}
 \label{eq:EE26BTECH11219-ieee}
 \end{align}
+%---------------------------------------------------------------------
+\item The 32-bit IEEE 754 single precision representation of a number is
+\texttt{0xC2710000}. The number in decimal representation is
+\underline{\hspace{1.5cm}}. 
+\hfill (CS2 2026)
+
+\solution In binary,
+\begin{align}
+\texttt{0xC2710000} = 1 \ \ 10000100 \ \ 11100010000000000000000
+\end{align}
+so $s = 1$, $E = 132$ and $f=1.1110001_2 $.
+\begin{align}
+\therefore \brak{1.f}_2 =  
+1.1110001_2 = 1 + 2^{-1} + 2^{-2} + 2^{-3} + 2^{-7}
+=
+1.8828125
+\end{align}
+From \eqref{eq:EE26BTECH11219-ieee},
+\begin{align}
+x = -1.8828125 \times 2^{132 - 127} = -60.25
+\end{align}
+The following code verifies the solution.
+\begin{lstlisting}
+codes/ieee.c
+\end{lstlisting}
 
 %---------------------------------------------------------------------
 \item Cyclic Redundancy Check. For data bits $D(x)$ and a generator $G(x)$
