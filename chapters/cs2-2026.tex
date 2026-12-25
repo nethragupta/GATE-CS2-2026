@@ -764,7 +764,7 @@ Let $E_2$ be the event that among the first, second, third, and fifth coin
 tosses, there are equal number of heads and tails. The conditional
 probability $\pr{E_1 \mid E_2}$ is equal to \underline{\hspace{1.5cm}}.
 \hfill (CS2 2026)
-
+\iffalse
 \solution Let $X_i \sim \ber{\frac{1}{2}}$.
 %if toss $i$ is a head and $0$ otherwise, with
 %$\pr{X_i = 1} = \pr{X_i = 0} = \frac{1}{2}$. 
@@ -792,9 +792,23 @@ From
 \end{align}
 From \eqref{eq:EE26BTECH11219-q63-cond-s1,s2},
 \begin{align}
-	\cbrak{E_1E_2}  =  X_4 + X_6 \ge
-	X_1 +  X_3 + X_5 	
+	\cbrak{E_1E_2}  &=  \cbrak{X_4 + X_6 \ge
+	X_1 +  X_3 + X_5} 	
+	\\
+			&=  \cbrak{\underbrace{X_4 + X_6 - \brak{X_1 +  X_3 + X_5}}_{Y} \ge 0 }
 \end{align}
+From \eqref{eq:EE26BTECH11213-mgf-prod} and \eqref{eq:EE26BTECH11213-mgf-def}, substituting $p=q=\frac{1}{2}$,
+
+\begin{align}
+M_Y(z)  
+			&=\brak{\frac{1}{2}}^{5}\brak{1+z^{-1}}^2
+			\brak{1+z}^{3}
+			\\
+			&= \brak{\frac{1}{2}}^{5}\brak{z^{-2} + 5z^{-1} + 10 + 10z + 5z^2 + z^3}
+			\\
+	\therefore \pr{Y \ge 0} &= \brak{\frac{1}{2}}^{5}\brak{10+5+1} = \frac{1}{2}.
+\end{align}
+\fi
 %---------------------------------------------------------------------
 \item Consider a function $f : (0,1) \to \cbrak{0, 1}$ defined as follows.
 For a real number $r \in (0,1)$, $f(r) = 1$ if the second digit after the
